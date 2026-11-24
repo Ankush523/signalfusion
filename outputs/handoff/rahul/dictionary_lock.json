@@ -1,0 +1,18 @@
+{
+  "alias_discovery_run": "outputs/tables/aliases/strict-20261124-v2/run.json",
+  "alias_review_sha256": "a364d20806f0ac0f4b8edca589b3a1c921459e9298ed79966c69425df6a2d6bb",
+  "approved_alias_rows": 220,
+  "files": {
+    "openalex_technology_map.csv": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb",
+    "research_aliases.csv": "658249e5180c823edcf6b8b69af94f90fceac67a24936fc1b30ad5ab09e0987a",
+    "technology_dictionary.csv": "b74eef6530b0d73162da269e78f5fc362c1e168fcc01046f961cb91fb76ade10"
+  },
+  "frozen_at": "2026-11-24T22:58:34.064524+00:00",
+  "independent_human_review": false,
+  "media_rule": "Enforce context_terms and count distinct normalized URLs. No media data has been processed.",
+  "rejected_alias_rows": 6,
+  "reviewed_by": "Codex qualitative source/alias review under explicit user authorization",
+  "source_selection": "Strict subset of exact global Top 50; no wider-pool exception",
+  "technology_count": 11,
+  "version": "1.0.0"
+}

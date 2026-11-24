@@ -1,0 +1,36 @@
+{
+  "alias_proposals_reviewed": 631,
+  "csv_parquet_verification": "passed",
+  "developer_monthly_rows": 264,
+  "dictionary_version": "1.0.0",
+  "discovery_eligible_topics": 3406,
+  "evidence": {
+    "alias_discovery": "outputs/tables/aliases/strict-20261124-v2/run.json",
+    "alias_reviews": "outputs/tables/aliases/strict-20261124-v2/alias_reviews.csv",
+    "developer": "outputs/tables/github/strict-20261124/run.json",
+    "dictionary": "config/dictionary_lock.json",
+    "discovery": "outputs/tables/discovery/exact-20261124/run.json",
+    "research": "outputs/tables/research/strict-20261124/run.json",
+    "shortlist_review": "outputs/tables/discovery/exact-20261124/top50_review.csv"
+  },
+  "git_diff_check": "passed",
+  "global_top50_reproduced_independently": true,
+  "incomplete_developer_rows": 11,
+  "missing_source_hours": 2,
+  "next_step": 13,
+  "not_claimed": [
+    "Independent human/team validation",
+    "Recovery of unavailable source hours",
+    "Full original-ID deduplication for mirror records",
+    "Completion of Steps 13 onward"
+  ],
+  "observed_push_events": 15779,
+  "persistent_chroma_reopened": true,
+  "repository_mappings": 47,
+  "research_monthly_rows": 264,
+  "research_publications": 5852,
+  "reviewed_topics": 50,
+  "selected_technologies": 11,
+  "status": "steps_1_12_operationally_complete_with_documented_source_limitation",
+  "tests_passed": 22
+}

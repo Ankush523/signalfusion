@@ -25,3 +25,5 @@ data/bronze/gharchive/*.part
 data/bronze/openalex/research/**/*.json.gz
 data/bronze/openalex/research/**/*.part
 data/interim/openalex/research/**/*.jsonl
+data/cache/
+data/interim/alias_discovery/**/chroma/

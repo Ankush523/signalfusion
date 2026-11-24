@@ -69,14 +69,14 @@ def save_page(path, params, data, headers):
     part.replace(path)
 
 
-def fetch_partition(client, config, tech, month, directory):
+def fetch_partition(client, config, tech, month, directory, end_date=None):
     start = date.fromisoformat(month)
-    end = start.replace(day=calendar.monthrange(start.year, start.month)[1]).isoformat()
+    end = end_date or start.replace(day=calendar.monthrange(start.year, start.month)[1]).isoformat()
     topic = tech["topic_id"]
     if not re.fullmatch(r"T\d+", topic):
         raise ValueError("Invalid OpenAlex topic ID")
     filters = f"primary_topic.id:{topic},from_publication_date:{month},to_publication_date:{end},type:" + "|".join(config["openalex"]["types"])
-    directory = Path(directory) / tech["technology_id"] / month[:7]
+    directory = Path(directory) / tech["technology_id"] / (f'period-{month}-{end}' if end_date else month[:7])
     directory.mkdir(parents=True, exist_ok=True)
     size = int(config["openalex"]["page_size"])
     total, ids, files = None, set(), []
@@ -131,6 +131,42 @@ def fetch_partition(client, config, tech, month, directory):
         raise ValueError("Unique publication count does not match the API total")
     return {"technology_id": tech["technology_id"], "topic_id": topic, "month": month,
             "status": "complete", "publication_count": total, "page_size": size, "pages": files}
+
+
+def fetch_research_periods(config,run_name,reuse_acquisition=None):
+    """Use complete small topic-periods to avoid 24 near-empty API requests.
+
+    Month partitions refer to original period pages with an explicit local
+    publication-month filter. Derived month counts are never labeled API counts.
+    """
+    directory=config['paths']['raw']/run_name;directory.mkdir(parents=True,exist_ok=True)
+    technologies=read_csv(config['technology_map']);month_list=list(months(config['start_month'],config['end_month']))
+    last=date.fromisoformat(month_list[-1]);end=last.replace(day=calendar.monthrange(last.year,last.month)[1]).isoformat()
+    reusable={}
+    if reuse_acquisition:
+        old=json.loads(Path(reuse_acquisition).read_text())
+        for p in old['complete_partitions']:reusable[(p['technology_id'],p['topic_id'],p['month'])]=p
+    client=Client(float(config['openalex']['min_request_interval_seconds']));partitions=[]
+    for tech in technologies:
+        saved=[reusable.get((tech['technology_id'],tech['topic_id'],m)) for m in month_list]
+        if all(saved):
+            partitions.extend(saved)
+        else:
+            period=fetch_partition(client,config,tech,month_list[0],directory,end_date=end)
+            by_month={m:0 for m in month_list}
+            for page in period['pages']:
+                for work in read_page(page['path'])['response']['results']:
+                    by_month[work['publication_date'][:7]+'-01']+=1
+            if sum(by_month.values())!=period['publication_count']:raise ValueError('Period/month reconciliation failed')
+            for month in month_list:
+                partitions.append({**period,'month':month,'publication_count':by_month[month],
+                    'record_month_filter':month,'source_count_basis':'derived by publication_date from complete topic-period pages',
+                    'original_period_api_count':period['publication_count']})
+        print(f"Acquired complete topic: {tech['technology_id']} {tech['canonical_name']}",flush=True)
+        write_json(directory/'acquisition.json',{'start_month':month_list[0],'end_month':month_list[-1],
+            'technology_map_sha256':sha256(config['technology_map']),'expected_partitions':len(technologies)*24,
+            'complete_partitions':partitions,'failures':[]})
+    return directory
 
 
 def fetch_research(config, run_name):

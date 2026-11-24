@@ -19,43 +19,31 @@ SF004,sherstpasha/thefittest,Evolutionary algorithm implementation library for m
 SF004,nmichlo/ruck,Modular evolutionary algorithm library.
 SF004,morinim/ultra,C++ evolutionary algorithm framework.
 SF004,s-simoncelli/nsga-rs,Rust multi-objective evolutionary optimization framework.
-SF005,scikit-tda/scikit-tda,Installable Python topological data analysis toolkit.
-SF005,topology-tool-kit/ttk,Topological data analysis and visualization implementation.
-SF005,GUDHI/gudhi-devel,C++ and Python topological data analysis library.
-SF005,merylldindin/topologyx,Topological data analysis algorithm routines.
-SF005,tdaverse/TDAstats,Persistent homology and statistical topological analysis library.
-SF006,Trusted-AI/adversarial-robustness-toolbox,Adversarial machine learning attack and defense toolkit.
-SF006,bethgelab/foolbox,Adversarial example generation and robustness evaluation library.
-SF006,BorealisAI/advertorch,Adversarial perturbation and robustness research toolkit.
-SF006,cleverhans-lab/cleverhans,Adversarial example attack and defense reference implementations.
-SF006,igeng/AdvRobust,Adversarial machine learning attacks and defenses library.
-SF007,cv-rmvl/rmvl,Robotic manipulation and vision implementation library.
-SF007,Boey-li/AdaptiGraph,Material-adaptive learned dynamics implementation for manipulation.
-SF007,HCPLab-SYSU/TAVP,Task-aware virtual view exploration implementation for manipulation.
-SF007,martin-sedlacek/REALM,Real-to-sim robotic manipulation benchmark implementation.
-SF007,ARISE-Initiative/robosuite,Robotic manipulation simulation framework.
-SF008,pliang279/MultiBench,Multimodal representation learning benchmark with executable models.
-SF008,facebookresearch/mmf,Vision-language multimodal learning framework.
-SF008,salesforce/LAVIS,Language-vision multimodal model and evaluation library.
-SF008,allenai/allennlp,Inspect whether multimodal scope is supported; reject if only generic NLP metadata matches.
-SF008,allianceai/endgame,Unified multimodal machine learning framework; later-created cohort member is explicit.
-SF009,shap/shap,Model explanation algorithms; implementation rather than general explainability claim.
-SF009,interpretml/interpret,Interpretable machine learning and black-box explanation algorithms.
-SF009,Trusted-AI/AIX360,Machine learning model and data explainability toolkit.
-SF009,pytorch/captum,PyTorch model interpretability algorithms.
-SF009,SeldonIO/alibi,Machine learning model explanation and inspection algorithms.
-SF010,PennyLaneAI/pennylane,Quantum computing and differentiable quantum programming platform.
-SF010,qiboteam/qibo,Full-stack quantum computing framework.
-SF010,quantumlib/ReCirq,Quantum computing application and experiment implementations.
-SF010,munich-quantum-toolkit/core,Quantum computing compiler and reusable algorithm libraries.
-SF010,TuringQ/deepquantum,Quantum computing implementation library.
-SF011,MaartenGr/BERTopic,Neural topic modeling library.
-SF011,piskvorky/gensim,Topic modeling and document similarity library.
-SF011,x-tabdeveloping/turftopic,Sentence-transformer-based topic modeling library.
-SF011,maximtrp/tmplot,Topic model visualization implementation.
-SF011,pfeiferd/TopicGrouperJ,Probabilistic topic modeling algorithm implementation.
-SF012,modelscope/FunASR,Speech recognition training and inference toolkit.
-SF012,NVIDIA-NeMo/Speech,Speech recognition and synthesis framework; stable ID survives rename.
-SF012,openai/whisper,Automatic speech recognition models and inference code.
-SF012,coqui-ai/TTS,Speech synthesis models and training toolkit.
-SF012,espnet/espnet,Speech recognition and synthesis research toolkit.
+SF013,a-prokhoda/Quasicrystals,"Physical quasicrystal structure, simulation or geometry code; exclude purely decorative pattern generation."
+SF013,8me/QuasiCrystal_MC,"Physical quasicrystal structure, simulation or geometry code; exclude purely decorative pattern generation."
+SF013,CrocodileFatGithub/SCFT_BCP_Quasicrystal_2017,"Physical quasicrystal structure, simulation or geometry code; exclude purely decorative pattern generation."
+SF013,leap71/LEAP71_QuasiCrystals,"Physical quasicrystal structure, simulation or geometry code; exclude purely decorative pattern generation."
+SF014,airbus/scikit-decide,Executable automated planning algorithms/framework; exclude course notes and unrelated scheduling apps.
+SF014,plaans/aries,Executable automated planning algorithms/framework; exclude course notes and unrelated scheduling apps.
+SF014,pellierd/pddl4j,Executable automated planning algorithms/framework; exclude course notes and unrelated scheduling apps.
+SF014,miquelramirez/aptk,Executable automated planning algorithms/framework; exclude course notes and unrelated scheduling apps.
+SF015,apache/casbin,Software access-control implementation; exclude physical door/building access systems.
+SF015,nestjsx/nest-access-control,Software access-control implementation; exclude physical door/building access systems.
+SF015,OptimalBits/node_acl,Software access-control implementation; exclude physical door/building access systems.
+SF015,onury/accesscontrol,Software access-control implementation; exclude physical door/building access systems.
+SF016,joschabach/micropsi2,"Executable cognitive architecture; exclude books, reading lists and generic psychology."
+SF016,SoarGroup/Soar,"Executable cognitive architecture; exclude books, reading lists and generic psychology."
+SF016,cram2/cognitive_robot_abstract_machine,"Executable cognitive architecture; exclude books, reading lists and generic psychology."
+SF016,soartech/jsoar,"Executable cognitive architecture; exclude books, reading lists and generic psychology."
+SF017,lasrod/assurance-forge,"Safety/assurance-case construction or evaluation software, not a static safety-case document."
+SF017,jonasthewolf/gsn2x,"Safety/assurance-case construction or evaluation software, not a static safety-case document."
+SF017,Assurance-Workbench/Goal-Structuring-Notation-VSCode,"Safety/assurance-case construction or evaluation software, not a static safety-case document."
+SF017,mairob/bayesianGSN,"Safety/assurance-case construction or evaluation software, not a static safety-case document."
+SF018,broadinstitute/cromwell,"Scientific workflow execution/provenance implementation, not generic business workflow."
+SF018,hyperflow-wms/hyperflow,"Scientific workflow execution/provenance implementation, not generic business workflow."
+SF018,dockstore/dockstore,"Scientific workflow execution/provenance implementation, not generic business workflow."
+SF018,wfcommons/WfCommons,"Scientific workflow execution/provenance implementation, not generic business workflow."
+SF019,CornellDataScience/MathSearch,Mathematical/formula retrieval implementation; exclude generic search and traditional Chinese medicine formula retrieval.
+SF019,wikimedia/mediawiki-extensions-MathSearch,Mathematical/formula retrieval implementation; exclude generic search and traditional Chinese medicine formula retrieval.
+SF019,BehroozMansouri/LtRMathIR,Mathematical/formula retrieval implementation; exclude generic search and traditional Chinese medicine formula retrieval.
+SF019,usm-aiir/formula-search,Mathematical/formula retrieval implementation; exclude generic search and traditional Chinese medicine formula retrieval.

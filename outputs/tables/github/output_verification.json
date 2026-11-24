@@ -1,9 +1,13 @@
 {
+  "csv_parquet_rows": 264,
+  "dictionary_version": "1.0.0",
+  "run": "strict-20261124",
   "status": "passed",
-  "csv_parquet_rows": 288,
-  "unique_technology_months": 288,
-  "repository_map_rows": 58,
-  "complete_primary_metric_rows": 276,
-  "source_incomplete_primary_metric_rows": 12,
-  "observed_push_events": 60388
+  "technology_count": 11,
+  "verified_columns": [
+    "push_events",
+    "active_repositories",
+    "observed_push_events",
+    "observed_active_repositories"
+  ]
 }

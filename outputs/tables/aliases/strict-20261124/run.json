@@ -1,0 +1,14 @@
+{
+  "aliases_sha256": "31b5294f84a45fad2d9d9e9a3788e300990742fedebfeeda067f4855f008db1a",
+  "candidate_rows": 631,
+  "database_path": "data/interim/alias_discovery/strict-20261124/chroma",
+  "index_records": 1272,
+  "metadata_source_sha256": "f464291d4401218a41810041f29e337a3c2801c9fa55e04e027ee8647d5ee649",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "review_required": true,
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "scoring_uses_embeddings": false,
+  "source_documents": 451,
+  "technology_count": 11,
+  "technology_map_sha256": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb"
+}

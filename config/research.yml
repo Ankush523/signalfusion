@@ -4,6 +4,7 @@ end_month: '2026-10-01'
 technology_map: config/openalex_technology_map.csv
 aliases: config/research_aliases.csv
 developer_monthly: outputs/tables/github/developer_monthly.csv
+dictionary_lock: config/dictionary_lock.json
 paths:
   raw: data/bronze/openalex/research
   interim: data/interim/openalex/research

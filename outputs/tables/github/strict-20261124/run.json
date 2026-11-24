@@ -1,0 +1,42 @@
+{
+  "complete_months": 23,
+  "dictionary_sha256": "b74eef6530b0d73162da269e78f5fc362c1e168fcc01046f961cb91fb76ade10",
+  "end_month": "2026-10-01",
+  "historical_labels": false,
+  "limitations": [
+    "Retrospective assistant-reviewed fixed repository cohort; not exhaustive GitHub coverage.",
+    "Public mirror does not retain original event IDs; its counts are ingested event rows, not independently ID-deduplicated.",
+    "Original gap-hour events are deduplicated by event ID; replaced hours are excluded from mirror query.",
+    "Incomplete source months have NULL primary metrics. observed_* fields retain lower bounds.",
+    "Archive-hour witnesses establish presence, not absence of upstream capture or parser loss."
+  ],
+  "map_sha256": "364fba4152e51176156b662e9d6e971c501ae439260992dcac9f8397de0db4b3",
+  "mirror_event_ids_available": false,
+  "missing_source_hours": 2,
+  "monthly_rows": 264,
+  "observed_push_events": 15779,
+  "original_gap_cohort_events": 65,
+  "original_gap_files": 18,
+  "original_gap_raw_events": 1989405,
+  "repository_mappings": 47,
+  "source": "GH Archive via ClickHouse public mirror plus original archive gap files",
+  "source_snapshots": {
+    "data/bronze/gharchive/mirror-strict-20261124/additional_hour_coverage.json": "d0bba881805a4d7f36318d6c6db23979244467a21a523b1e5144661ba7f26e20",
+    "data/bronze/gharchive/mirror-strict-20261124/fork_gap_coverage.json": "dcb88161f9006d575229eb8eb26200f04f36951df380693296f9f6e657de5af3",
+    "data/bronze/gharchive/mirror-strict-20261124/gap_downloads.json": "bbf01628ba880b449674c32bc625667c854f19f975d9097619bb25aa646dd584",
+    "data/bronze/gharchive/mirror-strict-20261124/gap_source_availability.json": "99fb97af16e15a570bc516bb56d1d06aa3a8784e29395879a4e1a619b9d6b4c9",
+    "data/bronze/gharchive/mirror-strict-20261124/last_update.json": "953fe3ae181921d62c24fd2898fc78b4c51ea1653d3df35e4c25a93beb9ff9d1",
+    "data/bronze/gharchive/mirror-strict-20261124/loader_mv.json": "f9feefdd2fc691dca02bae709c4f6c159c9ecc24b83ef964c8f6325cdd3db345",
+    "data/bronze/gharchive/mirror-strict-20261124/public_hour_coverage.json": "78cf5ee1753a23ec9581d2d7b98071bc19860f3c09d64053ff5891f13025ae5f",
+    "data/bronze/gharchive/mirror-strict-20261124/repo_monthly_replaced_gaps.json": "08410a6c7a5695754b842048c90da20de18a379b149dc199bea81ff7af74f8d3"
+  },
+  "start_month": "2024-11-01",
+  "technologies": 11,
+  "unattributable_optional_events": [
+    {
+      "count": 3,
+      "month": "2025-12-01",
+      "type": "ForkEvent"
+    }
+  ]
+}

@@ -1,13 +1,12 @@
-technology_id,canonical_name,openalex_topic_id,scope_notes
-SF001,Cellular automata,T12162,Exact computational paradigm; media may be sparse.
-SF002,Multi-agent systems,T10456,Matches the source topic; exclude generic business agents and unrelated automation.
-SF003,Constraint programming,T11596,Narrower implementation-oriented part of constraint satisfaction; confirm research measurement scope.
-SF004,Evolutionary algorithms,T11975,Recognizable algorithm family; mature baseline rather than presumed new technology.
-SF005,Topological data analysis,T12536,Distinct method family with specific vocabulary; avoid ambiguous acronym TDA.
-SF006,Adversarial machine learning,T11689,Focus on model attacks and defenses; source also covers robustness more broadly.
-SF007,Robotic manipulation,T10653,Use manipulation/grasping projects rather than all robotics.
-SF008,Multimodal machine learning,T11714,Topic description is vision-language focused; avoid treating all multimodal AI as equivalent.
-SF009,Explainable AI,T12026,Clear methodology and software ecosystem; omit ambiguous standalone XAI.
-SF010,Quantum computing,T10682,Clear ecosystem; broad topic needs consistent research matching.
-SF011,Topic modeling,T10028,Source description includes broad NLP; verify coherence before accepting the narrowed technology.
-SF012,Speech recognition and synthesis,T10201,Composite technology; speech synthesis alias should be added only if the same research definition is adopted.
+technology_id,canonical_name,openalex_topic_id,global_discovery_rank,scope_notes
+SF001,Cellular automata,T12162,20,Explicit computational technology; existing ID retained.
+SF002,Multi-agent systems,T10456,41,Specific distributed agent software technology; existing ID retained.
+SF003,Constraint programming,T11596,47,Constraint-solving technology named in topic scope; existing ID retained.
+SF004,Evolutionary algorithms,T11975,48,Evolutionary and genetic programming methods; existing ID retained.
+SF013,Quasicrystalline materials,T11887,8,"Engineered aperiodic materials; restrict software mapping to quasicrystal structure/simulation code, not decorative tiling."
+SF014,AI planning,T10906,11,Planning systems and heuristic/temporal planning are identifiable computational technologies.
+SF015,Access control systems,T10927,23,Specific access-control policies and implementations; exclude generic trust/reputation-only discussion.
+SF016,Cognitive computing,T13062,26,Operationalize as cognitive architectures/computing systems; exclude generic semantic analysis and cultural discussion.
+SF017,Safety assurance tooling,T13295,35,Specific assurance-case and safety-case software; exclude generic risk/business compliance.
+SF018,Scientific workflow systems,T11986,37,"Description explicitly identifies scientific workflow management, provenance and reproducibility software; narrower than topic title."
+SF019,Mathematical information retrieval,T13523,50,Description identifies math-aware search and formula retrieval systems; not generic mathematics or generic search.

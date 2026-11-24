@@ -1,51 +1,46 @@
 {
-  "acquisition_sha256": "d48e9a8d59b10513d6b41beff6dc6243c1392ada27f46b007e13e8b97a0c9a08",
-  "aliases_sha256": "0a827f41131bb8a06ce2c5b5ee4bc5cc8e86ab640722f0be01887b5f3ed6fb5a",
-  "candidate_publications": 114157,
+  "acquisition_sha256": "7fb74ad3fec403052683a80d76852a0787064fd4ec1e9f9f60f6594bed01e97d",
+  "aliases_sha256": "658249e5180c823edcf6b8b69af94f90fceac67a24936fc1b30ad5ab09e0987a",
+  "candidate_publications": 21853,
   "coverage_complete": true,
-  "csv_parquet_verification": "passed",
   "deliverables": {
-    "discovery_reconciliation.csv": {
-      "path": "outputs/tables/research/discovery_reconciliation.csv",
-      "sha256": "eea0cf51d854a291ef70f5ff6877eab0854b866809cf733ab39ba384ce6688b0"
-    },
     "research_monthly.csv": {
       "path": "outputs/tables/research/research_monthly.csv",
-      "sha256": "bae8e92b998bb2458fb29bd2306c8f0079abbd24b74f92966c742affeaedba7e"
+      "sha256": "34c51072f47f80917a6c0babb8349f2ad491b9e0db21f9d66d87c0e9b49b9ec2"
     },
     "research_quality.csv": {
       "path": "outputs/tables/research/research_quality.csv",
-      "sha256": "b3b03188a6bdd3c771a3fe678c228eba3964f39540f6c2fdf2ce0510413c4b88"
+      "sha256": "a31320bcd9b88a3e7f3dca9968a29894b82c5dea98c6f4a480c0a90d37325dbd"
     },
     "research_topic_monthly.csv": {
       "path": "outputs/tables/research/research_topic_monthly.csv",
-      "sha256": "0b9b2f4d10bc756cbc23d4564ead3a48725e94e8e33886ab09156d4d72d7ad72"
+      "sha256": "e1a5012783f44413c7541f3783a2f97d877d876444eefaeac58d95a3714f76ab"
     },
     "technology_topic_map.csv": {
       "path": "outputs/tables/research/technology_topic_map.csv",
-      "sha256": "855dbe7d90999112b084c12b3d26d40ee90400c1d8d6440582265aea453007ec"
+      "sha256": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb"
     }
   },
-  "developer_monthly_sha256": "071de3387787a9a3ab6cd2d4a9a09ef87f3d06dbfff8e9e95fe2c7a63f5cea9d",
+  "developer_monthly_sha256": "bdc3d8916dc7fd78cb93f262e265377aaf0f61bcc84e4d2923fd6beb3933e27f",
+  "dictionary_version": "1.0.0",
   "end_month": "2026-10-01",
   "historical_metadata_snapshot": false,
-  "independent_python_aggregation_check": "passed",
   "limitations": [
     "Current OpenAlex metadata/classification applied to historical publication dates.",
     "Conservative text matching can miss relevant works with unavailable abstracts or unlisted terminology.",
     "Institution counts use known author affiliations; missing source affiliations are reported.",
     "Topic-only comparison table is broader than the canonical technology definitions."
   ],
-  "matched_publications": 36133,
+  "matched_publications": 5852,
   "measurement_rule": "Mapped primary topic AND approved phrase in title or abstract; article/preprint only.",
-  "monthly_rows": 288,
-  "publication_count_total": 36133,
-  "resolved_truncated_authorships": 75,
-  "source_readiness_report": "outputs/handoff/source_readiness.json",
+  "monthly_rows": 264,
+  "publication_count_total": 5852,
+  "resolved_truncated_authorships": 7,
+  "run_directory": "outputs/tables/research/strict-20261124",
   "start_month": "2024-11-01",
-  "status": "exported",
-  "technology_count": 12,
-  "tests_passed": 19,
-  "topic_map_sha256": "855dbe7d90999112b084c12b3d26d40ee90400c1d8d6440582265aea453007ec",
+  "status": "frozen_strict_top50_export",
+  "technology_count": 11,
+  "tests_passed": 22,
+  "topic_map_sha256": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb",
   "verification_report": "outputs/tables/research/output_verification.json"
 }

@@ -1,0 +1,35 @@
+{
+  "endpoint": "https://sql-clickhouse.clickhouse.com/",
+  "observed_at": "2026-11-24T23:07:51.989970+00:00",
+  "query": "SELECT repo_id,event_type,count() AS n FROM github.github_events WHERE repo_id IN ('100869457','1072413008','1107735865','1125421107','1145489863','1213953484','1224591740','1284322507','134340876','143149238','15365897','188016086','1923647','21206914','2205591','229239355','2708082','276228291','27819640','300368593','328264439','33383826','34136406','362946965','3713238','4087963','408803820','533026324','567695954','6495461','6528689','678989654','680120071','68128662','697431443','783509054','797078380','806048701','817875389','821405654','8291006','875378461','87617508','882615260','92934796','939242211','951864099') AND file_time='2024-11-01 00:00:00' AND event_type IN ('PushEvent','PullRequestEvent','ForkEvent','IssuesEvent','WatchEvent') GROUP BY repo_id,event_type ORDER BY repo_id,event_type",
+  "response": {
+    "data": [
+      {
+        "event_type": "WatchEvent",
+        "n": "2",
+        "repo_id": "680120071"
+      }
+    ],
+    "meta": [
+      {
+        "name": "repo_id",
+        "type": "LowCardinality(String)"
+      },
+      {
+        "name": "event_type",
+        "type": "Enum8('CommitCommentEvent' = 1, 'CreateEvent' = 2, 'DeleteEvent' = 3, 'ForkEvent' = 4, 'GollumEvent' = 5, 'IssueCommentEvent' = 6, 'IssuesEvent' = 7, 'MemberEvent' = 8, 'PublicEvent' = 9, 'PullRequestEvent' = 10, 'PullRequestReviewCommentEvent' = 11, 'PushEvent' = 12, 'ReleaseEvent' = 13, 'SponsorshipEvent' = 14, 'WatchEvent' = 15, 'GistEvent' = 16, 'FollowEvent' = 17, 'DownloadEvent' = 18, 'PullRequestReviewEvent' = 19, 'ForkApplyEvent' = 20, 'Event' = 21, 'TeamAddEvent' = 22, 'DiscussionEvent' = 23)"
+      },
+      {
+        "name": "n",
+        "type": "UInt64"
+      }
+    ],
+    "rows": 1,
+    "statistics": {
+      "bytes_read": 22044199,
+      "elapsed": 0.060998766,
+      "rows_read": 4548791
+    }
+  },
+  "strict_overflow_checks": true
+}

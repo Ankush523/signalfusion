@@ -1,0 +1,68 @@
+{
+  "end_month": "2026-10-01",
+  "field_prefilter": false,
+  "limitation": "Exports are frozen contributor inputs, not independently re-fetched API responses. Omitted topic-quarter groups are interpreted as zero, as in grouped OpenAlex exports.",
+  "metadata_sha256": "f464291d4401218a41810041f29e337a3c2801c9fa55e04e027ee8647d5ee649",
+  "metadata_topics": 4516,
+  "source_kind": "user_supplied_complete_primary_topic_quarter_exports",
+  "sources": [
+    {
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/openalex/madeleine/Q1_topics.csv",
+      "publication_count": 2545367,
+      "quarter": "Q1",
+      "rows": 4399,
+      "sha256": "091a88967a085598106ce60bd14a29e5c0ff436e2c7474f7ab4fd77c655349bd"
+    },
+    {
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/openalex/madeleine/Q2_topics.csv",
+      "publication_count": 1423808,
+      "quarter": "Q2",
+      "rows": 4391,
+      "sha256": "fd6e93ed1a56d0253796f8d3e81c652af83b4000f50e0831a7761354cee2add4"
+    },
+    {
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/openalex/madeleine/Q3_topics.csv",
+      "publication_count": 1663111,
+      "quarter": "Q3",
+      "rows": 4392,
+      "sha256": "79fe39eb388c2635dd3642e94d119cc5c0be615680fbf4c426e7baf896108c6c"
+    },
+    {
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/openalex/madeleine/Q4_topics.csv",
+      "publication_count": 1560334,
+      "quarter": "Q4",
+      "rows": 4388,
+      "sha256": "31bf2f37464036b26a867a79dbbc3a5d7c24828554072b6a2df6dca19dce6376"
+    },
+    {
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/openalex/madeleine/Q5_topics.csv",
+      "publication_count": 2865893,
+      "quarter": "Q5",
+      "rows": 4401,
+      "sha256": "dd5270f0323bc635f99489ca73ada4a9e45f9d49317c67bfdc50f68d55324348"
+    },
+    {
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/openalex/madeleine/Q6_topics.csv",
+      "publication_count": 1904448,
+      "quarter": "Q6",
+      "rows": 4395,
+      "sha256": "077f8db791342891fa9fff3b5018aa507ef4c42cc8ca6a5ee0734b9a97241c17"
+    },
+    {
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/openalex/madeleine/Q7_topics.csv",
+      "publication_count": 2177926,
+      "quarter": "Q7",
+      "rows": 4393,
+      "sha256": "921ce4e62f0f678ad2595a522756ee9b127ae072f35594df90f77bf3258305e1"
+    },
+    {
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/openalex/madeleine/Q8_topics.csv",
+      "publication_count": 2037900,
+      "quarter": "Q8",
+      "rows": 4394,
+      "sha256": "e08bdbfbc54a5019b3bf012d8beab58f130ca73da9e9c004d91451578574033c"
+    }
+  ],
+  "start_month": "2024-11-01",
+  "topic_universe": 4516
+}

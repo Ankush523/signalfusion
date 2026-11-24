@@ -1,5 +1,6 @@
 {
-  "developer_sha256": "071de3387787a9a3ab6cd2d4a9a09ef87f3d06dbfff8e9e95fe2c7a63f5cea9d",
+  "developer_sha256": "bdc3d8916dc7fd78cb93f262e265377aaf0f61bcc84e4d2923fd6beb3933e27f",
+  "dictionary_version": "1.0.0",
   "incomplete_developer_primary_rows": [
     {
       "month": "2025-06-01",
@@ -24,42 +25,37 @@
     {
       "month": "2025-06-01",
       "reason": "incomplete_source",
-      "technology_id": "SF005"
+      "technology_id": "SF013"
     },
     {
       "month": "2025-06-01",
       "reason": "incomplete_source",
-      "technology_id": "SF006"
+      "technology_id": "SF014"
     },
     {
       "month": "2025-06-01",
       "reason": "incomplete_source",
-      "technology_id": "SF007"
+      "technology_id": "SF015"
     },
     {
       "month": "2025-06-01",
       "reason": "incomplete_source",
-      "technology_id": "SF008"
+      "technology_id": "SF016"
     },
     {
       "month": "2025-06-01",
       "reason": "incomplete_source",
-      "technology_id": "SF009"
+      "technology_id": "SF017"
     },
     {
       "month": "2025-06-01",
       "reason": "incomplete_source",
-      "technology_id": "SF010"
+      "technology_id": "SF018"
     },
     {
       "month": "2025-06-01",
       "reason": "incomplete_source",
-      "technology_id": "SF011"
-    },
-    {
-      "month": "2025-06-01",
-      "reason": "incomplete_source",
-      "technology_id": "SF012"
+      "technology_id": "SF019"
     }
   ],
   "media_required_columns": [
@@ -69,11 +65,12 @@
     "distinct_sources"
   ],
   "media_requirement": "Count distinct normalized article URLs; same technology IDs and complete-month calendar.",
-  "monthly_rows_per_source": 288,
+  "monthly_rows_per_source": 264,
   "research_counts_complete": true,
   "research_developer_calendars_match": true,
-  "research_sha256": "bae8e92b998bb2458fb29bd2306c8f0079abbd24b74f92966c742affeaedba7e",
+  "research_sha256": "34c51072f47f80917a6c0babb8349f2ad491b9e0db21f9d66d87c0e9b49b9ec2",
   "scoring_note": "Exclude or explicitly handle developer source-incomplete rows. Never fill unknown activity with zero.",
   "status": "awaiting_media_source",
-  "technology_count": 12
+  "steps_1_12_evidence": "outputs/handoff/steps_1_12_status.json",
+  "technology_count": 11
 }

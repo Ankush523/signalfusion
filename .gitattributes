@@ -1,0 +1,3 @@
+# Preserve bytes in checksum-verified source data and frozen CSV configurations.
+# CSV cell whitespace is data; do not rewrite it or flag it as code whitespace.
+*.csv -text whitespace=-blank-at-eol,cr-at-eol

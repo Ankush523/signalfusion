@@ -1,13 +1,12 @@
 technology_id,canonical_name,topic_id,topic_name,source_rank,measurement_rule,scope_notes
-SF001,Cellular automata,T12162,Cellular Automata and Applications,14,primary_topic_and_title_or_abstract_alias,Exact computational paradigm; media may be sparse.
-SF002,Multi-agent systems,T10456,Multi-Agent Systems and Negotiation,25,primary_topic_and_title_or_abstract_alias,Matches the source topic; exclude generic business agents and unrelated automation.
-SF003,Constraint programming,T11596,Constraint Satisfaction and Optimization,29,primary_topic_and_title_or_abstract_alias,Narrower implementation-oriented part of constraint satisfaction; confirm research measurement scope.
-SF004,Evolutionary algorithms,T11975,Evolutionary Algorithms and Applications,30,primary_topic_and_title_or_abstract_alias,Recognizable algorithm family; mature baseline rather than presumed new technology.
-SF005,Topological data analysis,T12536,Topological and Geometric Data Analysis,37,primary_topic_and_title_or_abstract_alias,Distinct method family with specific vocabulary; avoid ambiguous acronym TDA.
-SF006,Adversarial machine learning,T11689,Adversarial Robustness in Machine Learning,42,primary_topic_and_title_or_abstract_alias,Focus on model attacks and defenses; source also covers robustness more broadly.
-SF007,Robotic manipulation,T10653,Robot Manipulation and Learning,46,primary_topic_and_title_or_abstract_alias,Use manipulation/grasping projects rather than all robotics.
-SF008,Multimodal machine learning,T11714,Multimodal Machine Learning Applications,54,primary_topic_and_title_or_abstract_alias,Topic description is vision-language focused; avoid treating all multimodal AI as equivalent.
-SF009,Explainable AI,T12026,Explainable Artificial Intelligence (XAI),56,primary_topic_and_title_or_abstract_alias,Clear methodology and software ecosystem; omit ambiguous standalone XAI.
-SF010,Quantum computing,T10682,Quantum Computing Algorithms and Architecture,60,primary_topic_and_title_or_abstract_alias,Clear ecosystem; broad topic needs consistent research matching.
-SF011,Topic modeling,T10028,Topic Modeling,65,primary_topic_and_title_or_abstract_alias,Source description includes broad NLP; verify coherence before accepting the narrowed technology.
-SF012,Speech recognition and synthesis,T10201,Speech Recognition and Synthesis,117,primary_topic_and_title_or_abstract_alias,Composite technology; speech synthesis alias should be added only if the same research definition is adopted.
+SF001,Cellular automata,T12162,Cellular Automata and Applications,20,primary_topic_and_title_or_abstract_alias,Explicit computational technology; existing ID retained.
+SF002,Multi-agent systems,T10456,Multi-Agent Systems and Negotiation,41,primary_topic_and_title_or_abstract_alias,Specific distributed agent software technology; existing ID retained.
+SF003,Constraint programming,T11596,Constraint Satisfaction and Optimization,47,primary_topic_and_title_or_abstract_alias,Constraint-solving technology named in topic scope; existing ID retained.
+SF004,Evolutionary algorithms,T11975,Evolutionary Algorithms and Applications,48,primary_topic_and_title_or_abstract_alias,Evolutionary and genetic programming methods; existing ID retained.
+SF013,Quasicrystalline materials,T11887,Quasicrystal Structures and Properties,8,primary_topic_and_title_or_abstract_alias,"Engineered aperiodic materials; restrict software mapping to quasicrystal structure/simulation code, not decorative tiling."
+SF014,AI planning,T10906,AI-based Problem Solving and Planning,11,primary_topic_and_title_or_abstract_alias,Planning systems and heuristic/temporal planning are identifiable computational technologies.
+SF015,Access control systems,T10927,Access Control and Trust,23,primary_topic_and_title_or_abstract_alias,Specific access-control policies and implementations; exclude generic trust/reputation-only discussion.
+SF016,Cognitive computing,T13062,Cognitive Computing and Networks,26,primary_topic_and_title_or_abstract_alias,Operationalize as cognitive architectures/computing systems; exclude generic semantic analysis and cultural discussion.
+SF017,Safety assurance tooling,T13295,Safety Systems Engineering in Autonomy,35,primary_topic_and_title_or_abstract_alias,Specific assurance-case and safety-case software; exclude generic risk/business compliance.
+SF018,Scientific workflow systems,T11986,Scientific Computing and Data Management,37,primary_topic_and_title_or_abstract_alias,"Description explicitly identifies scientific workflow management, provenance and reproducibility software; narrower than topic title."
+SF019,Mathematical information retrieval,T13523,"Mathematics, Computing, and Information Processing",50,primary_topic_and_title_or_abstract_alias,Description identifies math-aware search and formula retrieval systems; not generic mathematics or generic search.

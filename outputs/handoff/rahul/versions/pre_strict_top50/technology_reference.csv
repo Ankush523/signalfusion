@@ -1,0 +1,13 @@
+technology_id,canonical_name,openalex_topic_id,scope_notes
+SF001,Cellular automata,T12162,Exact computational paradigm; media may be sparse.
+SF002,Multi-agent systems,T10456,Matches the source topic; exclude generic business agents and unrelated automation.
+SF003,Constraint programming,T11596,Narrower implementation-oriented part of constraint satisfaction; confirm research measurement scope.
+SF004,Evolutionary algorithms,T11975,Recognizable algorithm family; mature baseline rather than presumed new technology.
+SF005,Topological data analysis,T12536,Distinct method family with specific vocabulary; avoid ambiguous acronym TDA.
+SF006,Adversarial machine learning,T11689,Focus on model attacks and defenses; source also covers robustness more broadly.
+SF007,Robotic manipulation,T10653,Use manipulation/grasping projects rather than all robotics.
+SF008,Multimodal machine learning,T11714,Topic description is vision-language focused; avoid treating all multimodal AI as equivalent.
+SF009,Explainable AI,T12026,Clear methodology and software ecosystem; omit ambiguous standalone XAI.
+SF010,Quantum computing,T10682,Clear ecosystem; broad topic needs consistent research matching.
+SF011,Topic modeling,T10028,Source description includes broad NLP; verify coherence before accepting the narrowed technology.
+SF012,Speech recognition and synthesis,T10201,Composite technology; speech synthesis alias should be added only if the same research definition is adopted.

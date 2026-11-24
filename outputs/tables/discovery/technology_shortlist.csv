@@ -1,0 +1,12 @@
+technology_id,canonical_name,source_topic_id,source_topic_name,source_rank,status,rationale
+SF001,Cellular automata,T12162,Cellular Automata and Applications,20,frozen_v1.0.0_strict_global_top50,Explicit computational technology; existing ID retained.
+SF002,Multi-agent systems,T10456,Multi-Agent Systems and Negotiation,41,frozen_v1.0.0_strict_global_top50,Specific distributed agent software technology; existing ID retained.
+SF003,Constraint programming,T11596,Constraint Satisfaction and Optimization,47,frozen_v1.0.0_strict_global_top50,Constraint-solving technology named in topic scope; existing ID retained.
+SF004,Evolutionary algorithms,T11975,Evolutionary Algorithms and Applications,48,frozen_v1.0.0_strict_global_top50,Evolutionary and genetic programming methods; existing ID retained.
+SF013,Quasicrystalline materials,T11887,Quasicrystal Structures and Properties,8,frozen_v1.0.0_strict_global_top50,"Engineered aperiodic materials; restrict software mapping to quasicrystal structure/simulation code, not decorative tiling."
+SF014,AI planning,T10906,AI-based Problem Solving and Planning,11,frozen_v1.0.0_strict_global_top50,Planning systems and heuristic/temporal planning are identifiable computational technologies.
+SF015,Access control systems,T10927,Access Control and Trust,23,frozen_v1.0.0_strict_global_top50,Specific access-control policies and implementations; exclude generic trust/reputation-only discussion.
+SF016,Cognitive computing,T13062,Cognitive Computing and Networks,26,frozen_v1.0.0_strict_global_top50,Operationalize as cognitive architectures/computing systems; exclude generic semantic analysis and cultural discussion.
+SF017,Safety assurance tooling,T13295,Safety Systems Engineering in Autonomy,35,frozen_v1.0.0_strict_global_top50,Specific assurance-case and safety-case software; exclude generic risk/business compliance.
+SF018,Scientific workflow systems,T11986,Scientific Computing and Data Management,37,frozen_v1.0.0_strict_global_top50,"Description explicitly identifies scientific workflow management, provenance and reproducibility software; narrower than topic title."
+SF019,Mathematical information retrieval,T13523,"Mathematics, Computing, and Information Processing",50,frozen_v1.0.0_strict_global_top50,Description identifies math-aware search and formula retrieval systems; not generic mathematics or generic search.

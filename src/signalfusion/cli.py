@@ -37,17 +37,31 @@ def main():
     acquisition.add_argument("--directory", default="data/bronze/gharchive/mirror")
     research_fetch = commands.add_parser("fetch-research")
     research_fetch.add_argument("--run", required=True)
+    research_fetch.add_argument('--periods',action='store_true')
+    research_fetch.add_argument('--reuse-acquisition')
     research_build = commands.add_parser("research-monthly")
     research_build.add_argument("--acquisition", required=True)
     research_build.add_argument("--run", required=True)
+    discovery = commands.add_parser('discover-topics')
+    discovery.add_argument('--run',required=True)
+    discovery.add_argument('--discovery-config',default='config/discovery.yml')
+    aliases=commands.add_parser('discover-aliases')
+    aliases.add_argument('--acquisition',required=True)
+    aliases.add_argument('--run',required=True)
     smoke = commands.add_parser("spark-smoke")
     smoke.add_argument("--archive", help="Optionally validate a real downloaded archive")
     smoke.add_argument("--report", default="outputs/tables/github/archive_smoke.json")
     args = parser.parse_args()
-    if args.command in ("fetch-research", "research-monthly"):
+    if args.command=='discover-topics':
+        from signalfusion.discovery.openalex_topics import load_config as load_discovery_config
+        config=load_discovery_config(args.discovery_config)
+    elif args.command in ("fetch-research", "research-monthly",'discover-aliases'):
         config = load_research_config("config/research.yml" if args.config == "config/developer.yml" else args.config)
     else:
         config = load_config(args.config)
+    if config.get('dictionary_lock') and args.command in ('build-repo-map','developer-monthly','developer-mirror','research-monthly'):
+        from signalfusion.matching.dictionary import verify_freeze
+        verify_freeze(config['dictionary_lock'])
     if args.command == "discover-repos":
         from signalfusion.ingest.github_repos import discover
         print(discover(config, args.run, proposed=args.proposed, resume=args.resume))
@@ -67,8 +81,11 @@ def main():
         from signalfusion.ingest.gharchive_mirror import acquire
         print(acquire(config, args.repo_map, args.directory))
     elif args.command == "fetch-research":
-        from signalfusion.ingest.openalex import fetch_research
-        print(fetch_research(config, args.run))
+        from signalfusion.ingest.openalex import fetch_research,fetch_research_periods
+        print(fetch_research_periods(config,args.run,args.reuse_acquisition) if args.periods else fetch_research(config, args.run))
+    elif args.command=='discover-aliases':
+        from signalfusion.matching.chroma_aliases import run
+        print(run(config,args.acquisition,args.run))
     else:
         from signalfusion.spark import session
         spark = session(config)
@@ -99,6 +116,9 @@ def main():
             elif args.command == "research-monthly":
                 from signalfusion.transform.research_monthly import run
                 print(run(spark, config, args.acquisition, args.run))
+            elif args.command=='discover-topics':
+                from signalfusion.discovery.rank_topics import run
+                print(run(spark,config,args.run))
             else:
                 from signalfusion.transform.developer_monthly import run
                 print(run(spark, config, args.repo_map, args.coverage, args.run))

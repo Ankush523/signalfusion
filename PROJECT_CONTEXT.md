@@ -896,3 +896,19 @@ Start only with:
 - generate the Top 50 candidate-topic table.
 
 **Do not begin GH Archive or GDELT until the OpenAlex discovery pipeline works end to end.**
+
+---
+
+## 26. Current implementation checkpoint
+
+Steps 1–12 have been implemented and rerun against a strict subset of the
+corrected global Top 50, as explicitly selected by Ankush. The authoritative
+scope is now 11 technologies, with dictionary v1.0.0 and 264 rows in each monthly
+research/developer table. Prior 12-technology outputs are versioned history.
+
+See `docs/steps_1_12.md` and `outputs/handoff/steps_1_12_status.json` for evidence,
+source limitations, and reproduction. Reviews here are assistant qualitative
+reviews; independent team validation and Step 23 are not claimed complete.
+June 2025 developer counts remain source-incomplete because two original archive
+hours are unavailable. Step 13 waits for Rahul's GDELT data using the updated
+handoff. Steps 13 onward have not been performed.

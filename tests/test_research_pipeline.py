@@ -98,9 +98,11 @@ def test_research_export_end_to_end_and_incomplete_acquisition_rejected(spark,tm
     save_page(source,{"select":SELECT},{"results":data},{})
     december=raw / "dec.json.gz";save_page(december,{}, {"results":[]},{})
     manifest={"technology_map_sha256":sha256(config["technology_map"]),"failures":[],"complete_partitions":[
-        {"technology_id":"X","topic_id":"T1","month":"2024-11-01","publication_count":2,"pages":[{"path":str(source),"sha256":sha256(source)}]},
-        {"technology_id":"X","topic_id":"T1","month":"2024-12-01","publication_count":0,"pages":[{"path":str(december),"sha256":sha256(december)}]}]}
+        {"technology_id":"X","topic_id":"T1","month":"2024-11-01","record_month_filter":"2024-11-01","publication_count":2,"pages":[{"path":str(source),"sha256":sha256(source)}]},
+        {"technology_id":"X","topic_id":"T1","month":"2024-12-01","record_month_filter":"2024-12-01","publication_count":0,"pages":[{"path":str(source),"sha256":sha256(source)}]}]}
     write_json(raw/"acquisition.json",manifest)
+    # Step 10 must build before Step 12 exists; cross-source checks are separate.
+    config['developer_monthly'].unlink()
     output=run(spark,config,raw,"fixture")
     rows=read_csv(output/"research_monthly.csv")
     assert [r['publication_count'] for r in rows]==['1','0']

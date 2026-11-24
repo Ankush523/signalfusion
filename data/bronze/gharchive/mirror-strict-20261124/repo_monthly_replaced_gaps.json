@@ -1,0 +1,5248 @@
+{
+  "endpoint": "https://sql-clickhouse.clickhouse.com/",
+  "observed_at": "2026-11-24T22:59:19.361685+00:00",
+  "query": "SELECT repo_id,toStartOfMonth(created_at) AS month,countIf(event_type='PushEvent') AS push_events,countIf(event_type='PullRequestEvent') AS pull_request_events,countIf(event_type='ForkEvent') AS fork_events,countIf(event_type='IssuesEvent') AS issue_events,countIf(event_type='WatchEvent') AS watch_events FROM github.github_events WHERE repo_id IN ('1923647','2205591','2708082','3713238','4087963','6495461','6528689','8291006','15365897','21206914','27819640','33383826','34136406','68128662','87617508','92934796','100869457','134340876','143149238','188016086','229239355','276228291','300368593','328264439','362946965','408803820','533026324','567695954','678989654','680120071','697431443','783509054','797078380','806048701','817875389','821405654','875378461','882615260','939242211','951864099','1072413008','1107735865','1125421107','1145489863','1213953484','1224591740','1284322507') AND created_at>='2024-11-01' AND created_at<'2026-11-01' AND file_time NOT IN ('2025-04-15 19:00:00','2025-04-16 00:00:00','2025-04-16 02:00:00','2025-04-16 10:00:00','2025-04-16 12:00:00','2025-08-07 19:00:00','2025-08-27 16:00:00','2025-09-08 15:00:00','2025-09-08 17:00:00','2025-09-08 18:00:00','2025-09-08 19:00:00','2025-09-08 20:00:00','2025-09-08 21:00:00','2025-09-08 22:00:00','2025-09-08 23:00:00','2025-09-11 16:00:00','2025-09-11 17:00:00','2025-12-06 17:00:00') AND event_type IN ('PushEvent','PullRequestEvent','ForkEvent','IssuesEvent','WatchEvent') GROUP BY repo_id,month ORDER BY repo_id,month",
+  "response": {
+    "data": [
+      {
+        "fork_events": "2",
+        "issue_events": "3",
+        "month": "2024-11-01",
+        "pull_request_events": "9",
+        "push_events": "32",
+        "repo_id": "100869457",
+        "watch_events": "8"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "14",
+        "month": "2024-12-01",
+        "pull_request_events": "30",
+        "push_events": "56",
+        "repo_id": "100869457",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "9",
+        "month": "2025-01-01",
+        "pull_request_events": "27",
+        "push_events": "87",
+        "repo_id": "100869457",
+        "watch_events": "6"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "7",
+        "month": "2025-02-01",
+        "pull_request_events": "28",
+        "push_events": "102",
+        "repo_id": "100869457",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-03-01",
+        "pull_request_events": "3",
+        "push_events": "28",
+        "repo_id": "100869457",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "40",
+        "month": "2025-04-01",
+        "pull_request_events": "48",
+        "push_events": "165",
+        "repo_id": "100869457",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "3",
+        "month": "2025-05-01",
+        "pull_request_events": "39",
+        "push_events": "189",
+        "repo_id": "100869457",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2025-06-01",
+        "pull_request_events": "5",
+        "push_events": "35",
+        "repo_id": "100869457",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "4",
+        "month": "2025-07-01",
+        "pull_request_events": "3",
+        "push_events": "14",
+        "repo_id": "100869457",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2025-08-01",
+        "pull_request_events": "20",
+        "push_events": "50",
+        "repo_id": "100869457",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "10",
+        "month": "2025-09-01",
+        "pull_request_events": "17",
+        "push_events": "56",
+        "repo_id": "100869457",
+        "watch_events": "6"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "3",
+        "month": "2025-10-01",
+        "pull_request_events": "12",
+        "push_events": "42",
+        "repo_id": "100869457",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "100869457",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-12-01",
+        "pull_request_events": "3",
+        "push_events": "44",
+        "repo_id": "100869457",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "7",
+        "month": "2026-01-01",
+        "pull_request_events": "13",
+        "push_events": "88",
+        "repo_id": "100869457",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "6",
+        "month": "2026-02-01",
+        "pull_request_events": "12",
+        "push_events": "42",
+        "repo_id": "100869457",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-03-01",
+        "pull_request_events": "2",
+        "push_events": "55",
+        "repo_id": "100869457",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2026-04-01",
+        "pull_request_events": "6",
+        "push_events": "108",
+        "repo_id": "100869457",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "81",
+        "repo_id": "100869457",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "1",
+        "push_events": "89",
+        "repo_id": "100869457",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "2",
+        "push_events": "32",
+        "repo_id": "100869457",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "100869457",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "3",
+        "push_events": "2",
+        "repo_id": "100869457",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "0",
+        "push_events": "6",
+        "repo_id": "100869457",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "10",
+        "month": "2025-12-01",
+        "pull_request_events": "53",
+        "push_events": "36",
+        "repo_id": "1107735865",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "2",
+        "month": "2026-01-01",
+        "pull_request_events": "50",
+        "push_events": "25",
+        "repo_id": "1107735865",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2026-02-01",
+        "pull_request_events": "36",
+        "push_events": "25",
+        "repo_id": "1107735865",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2026-03-01",
+        "pull_request_events": "11",
+        "push_events": "9",
+        "repo_id": "1107735865",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "12",
+        "push_events": "20",
+        "repo_id": "1107735865",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "2",
+        "push_events": "12",
+        "repo_id": "1107735865",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "1",
+        "push_events": "28",
+        "repo_id": "1107735865",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "14",
+        "repo_id": "1107735865",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "1107735865",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2026-09-01",
+        "pull_request_events": "13",
+        "push_events": "5",
+        "repo_id": "1107735865",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "4",
+        "push_events": "7",
+        "repo_id": "1107735865",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "8",
+        "repo_id": "1125421107",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "22",
+        "repo_id": "1125421107",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "10",
+        "push_events": "31",
+        "repo_id": "1213953484",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "32",
+        "month": "2026-05-01",
+        "pull_request_events": "12",
+        "push_events": "72",
+        "repo_id": "1213953484",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "1213953484",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "19",
+        "repo_id": "1213953484",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-08-01",
+        "pull_request_events": "4",
+        "push_events": "36",
+        "repo_id": "1213953484",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "4",
+        "push_events": "8",
+        "repo_id": "1213953484",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "1213953484",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "6",
+        "repo_id": "1224591740",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2026-05-01",
+        "pull_request_events": "8",
+        "push_events": "39",
+        "repo_id": "1224591740",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "16",
+        "repo_id": "1224591740",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "2",
+        "push_events": "3",
+        "repo_id": "1224591740",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "1284322507",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "9",
+        "repo_id": "1284322507",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "1284322507",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2026-09-01",
+        "pull_request_events": "7",
+        "push_events": "5",
+        "repo_id": "1284322507",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "3",
+        "push_events": "13",
+        "repo_id": "1284322507",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "6"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "2",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "134340876",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "134340876",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2024-11-01",
+        "pull_request_events": "1",
+        "push_events": "3",
+        "repo_id": "15365897",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "15365897",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "15365897",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "13",
+        "repo_id": "15365897",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-03-01",
+        "pull_request_events": "1",
+        "push_events": "8",
+        "repo_id": "15365897",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "8",
+        "month": "2025-04-01",
+        "pull_request_events": "5",
+        "push_events": "21",
+        "repo_id": "15365897",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "6",
+        "month": "2025-05-01",
+        "pull_request_events": "8",
+        "push_events": "26",
+        "repo_id": "15365897",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "4",
+        "month": "2025-06-01",
+        "pull_request_events": "1",
+        "push_events": "17",
+        "repo_id": "15365897",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2025-07-01",
+        "pull_request_events": "1",
+        "push_events": "7",
+        "repo_id": "15365897",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "1",
+        "push_events": "3",
+        "repo_id": "15365897",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "1",
+        "push_events": "2",
+        "repo_id": "15365897",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2025-10-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "15365897",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "15365897",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "1",
+        "push_events": "2",
+        "repo_id": "15365897",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "1",
+        "push_events": "4",
+        "repo_id": "15365897",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "15365897",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "15365897",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "15365897",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "15365897",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "15365897",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "15365897",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "15365897",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2024-11-01",
+        "pull_request_events": "12",
+        "push_events": "35",
+        "repo_id": "188016086",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "7",
+        "push_events": "19",
+        "repo_id": "188016086",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-01-01",
+        "pull_request_events": "3",
+        "push_events": "29",
+        "repo_id": "188016086",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "188016086",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "4",
+        "push_events": "25",
+        "repo_id": "188016086",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "4",
+        "push_events": "17",
+        "repo_id": "188016086",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-05-01",
+        "pull_request_events": "6",
+        "push_events": "38",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "23",
+        "push_events": "58",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "2",
+        "push_events": "2",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "1",
+        "push_events": "5",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "3",
+        "push_events": "17",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-10-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "12",
+        "repo_id": "188016086",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "188016086",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "4",
+        "push_events": "11",
+        "repo_id": "188016086",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-02-01",
+        "pull_request_events": "1",
+        "push_events": "3",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "1",
+        "push_events": "13",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-04-01",
+        "pull_request_events": "3",
+        "push_events": "19",
+        "repo_id": "188016086",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "7",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "24",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "13",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "1",
+        "push_events": "3",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "188016086",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "1923647",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "6",
+        "month": "2024-11-01",
+        "pull_request_events": "2",
+        "push_events": "1",
+        "repo_id": "21206914",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "4",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "21206914",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "4",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "12",
+        "repo_id": "21206914",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "4",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "21206914",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "4",
+        "issue_events": "9",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "10",
+        "repo_id": "21206914",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "10",
+        "month": "2025-04-01",
+        "pull_request_events": "1",
+        "push_events": "7",
+        "repo_id": "21206914",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "5",
+        "month": "2025-05-01",
+        "pull_request_events": "3",
+        "push_events": "6",
+        "repo_id": "21206914",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "21206914",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-07-01",
+        "pull_request_events": "2",
+        "push_events": "8",
+        "repo_id": "21206914",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2025-08-01",
+        "pull_request_events": "2",
+        "push_events": "10",
+        "repo_id": "21206914",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2025-09-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "21206914",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-10-01",
+        "pull_request_events": "1",
+        "push_events": "2",
+        "repo_id": "21206914",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "21206914",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "1",
+        "push_events": "2",
+        "repo_id": "21206914",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "21206914",
+        "watch_events": "9"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "21206914",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "21206914",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "14",
+        "repo_id": "21206914",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "12",
+        "repo_id": "21206914",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "21206914",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "21206914",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2024-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2205591",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2024-11-01",
+        "pull_request_events": "8",
+        "push_events": "3",
+        "repo_id": "229239355",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "17",
+        "push_events": "7",
+        "repo_id": "229239355",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "23",
+        "push_events": "16",
+        "repo_id": "229239355",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-02-01",
+        "pull_request_events": "10",
+        "push_events": "7",
+        "repo_id": "229239355",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2025-03-01",
+        "pull_request_events": "9",
+        "push_events": "7",
+        "repo_id": "229239355",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "20",
+        "push_events": "12",
+        "repo_id": "229239355",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "229239355",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "4",
+        "push_events": "2",
+        "repo_id": "229239355",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "6",
+        "push_events": "10",
+        "repo_id": "229239355",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "2",
+        "push_events": "1",
+        "repo_id": "229239355",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "6",
+        "push_events": "0",
+        "repo_id": "229239355",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-10-01",
+        "pull_request_events": "3",
+        "push_events": "3",
+        "repo_id": "229239355",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-11-01",
+        "pull_request_events": "6",
+        "push_events": "4",
+        "repo_id": "229239355",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "1",
+        "push_events": "2",
+        "repo_id": "229239355",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "2",
+        "push_events": "0",
+        "repo_id": "229239355",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "229239355",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "1",
+        "push_events": "9",
+        "repo_id": "229239355",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "1",
+        "push_events": "1",
+        "repo_id": "229239355",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "229239355",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "1",
+        "push_events": "6",
+        "repo_id": "229239355",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "229239355",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "229239355",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "229239355",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "4",
+        "issue_events": "7",
+        "month": "2024-11-01",
+        "pull_request_events": "4",
+        "push_events": "5",
+        "repo_id": "2708082",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "3",
+        "month": "2024-12-01",
+        "pull_request_events": "2",
+        "push_events": "0",
+        "repo_id": "2708082",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "3",
+        "month": "2025-01-01",
+        "pull_request_events": "23",
+        "push_events": "15",
+        "repo_id": "2708082",
+        "watch_events": "8"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "7",
+        "month": "2025-02-01",
+        "pull_request_events": "16",
+        "push_events": "16",
+        "repo_id": "2708082",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "14",
+        "push_events": "18",
+        "repo_id": "2708082",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "2",
+        "push_events": "8",
+        "repo_id": "2708082",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-05-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "2708082",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2708082",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "2708082",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "7",
+        "push_events": "15",
+        "repo_id": "2708082",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "2708082",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-10-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "2708082",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "2708082",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "2708082",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "2",
+        "push_events": "8",
+        "repo_id": "2708082",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2026-02-01",
+        "pull_request_events": "1",
+        "push_events": "2",
+        "repo_id": "2708082",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "1",
+        "push_events": "3",
+        "repo_id": "2708082",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "10",
+        "repo_id": "2708082",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "7",
+        "repo_id": "2708082",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "2708082",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "2708082",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "2708082",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "1",
+        "push_events": "3",
+        "repo_id": "2708082",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2024-11-01",
+        "pull_request_events": "6",
+        "push_events": "20",
+        "repo_id": "276228291",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "1",
+        "push_events": "4",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-01-01",
+        "pull_request_events": "4",
+        "push_events": "12",
+        "repo_id": "276228291",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-02-01",
+        "pull_request_events": "8",
+        "push_events": "53",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "1",
+        "month": "2025-03-01",
+        "pull_request_events": "14",
+        "push_events": "16",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-04-01",
+        "pull_request_events": "6",
+        "push_events": "44",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "4",
+        "push_events": "9",
+        "repo_id": "276228291",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "6",
+        "push_events": "8",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2025-07-01",
+        "pull_request_events": "11",
+        "push_events": "23",
+        "repo_id": "276228291",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-08-01",
+        "pull_request_events": "17",
+        "push_events": "55",
+        "repo_id": "276228291",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-09-01",
+        "pull_request_events": "9",
+        "push_events": "27",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-10-01",
+        "pull_request_events": "2",
+        "push_events": "4",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "1",
+        "push_events": "14",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-12-01",
+        "pull_request_events": "3",
+        "push_events": "4",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "10",
+        "push_events": "17",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-02-01",
+        "pull_request_events": "1",
+        "push_events": "16",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "1",
+        "push_events": "16",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "1",
+        "push_events": "11",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "4",
+        "push_events": "14",
+        "repo_id": "276228291",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "11",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "276228291",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2024-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "27819640",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "300368593",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "7",
+        "month": "2024-11-01",
+        "pull_request_events": "15",
+        "push_events": "73",
+        "repo_id": "33383826",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "9",
+        "month": "2024-12-01",
+        "pull_request_events": "28",
+        "push_events": "61",
+        "repo_id": "33383826",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2025-01-01",
+        "pull_request_events": "19",
+        "push_events": "36",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "6",
+        "month": "2025-02-01",
+        "pull_request_events": "12",
+        "push_events": "28",
+        "repo_id": "33383826",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "8",
+        "month": "2025-03-01",
+        "pull_request_events": "15",
+        "push_events": "35",
+        "repo_id": "33383826",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "7",
+        "month": "2025-04-01",
+        "pull_request_events": "18",
+        "push_events": "42",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2025-05-01",
+        "pull_request_events": "20",
+        "push_events": "24",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "3",
+        "month": "2025-06-01",
+        "pull_request_events": "16",
+        "push_events": "21",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-07-01",
+        "pull_request_events": "8",
+        "push_events": "16",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "7",
+        "month": "2025-08-01",
+        "pull_request_events": "11",
+        "push_events": "24",
+        "repo_id": "33383826",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-09-01",
+        "pull_request_events": "14",
+        "push_events": "32",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "17",
+        "month": "2025-10-01",
+        "pull_request_events": "11",
+        "push_events": "23",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-11-01",
+        "pull_request_events": "4",
+        "push_events": "16",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-12-01",
+        "pull_request_events": "23",
+        "push_events": "18",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "6",
+        "month": "2026-01-01",
+        "pull_request_events": "17",
+        "push_events": "17",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2026-02-01",
+        "pull_request_events": "2",
+        "push_events": "4",
+        "repo_id": "33383826",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-03-01",
+        "pull_request_events": "9",
+        "push_events": "7",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "3",
+        "month": "2026-04-01",
+        "pull_request_events": "5",
+        "push_events": "14",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "10",
+        "push_events": "28",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-06-01",
+        "pull_request_events": "2",
+        "push_events": "21",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "13",
+        "repo_id": "33383826",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "8",
+        "push_events": "1",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "33383826",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2024-11-01",
+        "pull_request_events": "13",
+        "push_events": "40",
+        "repo_id": "34136406",
+        "watch_events": "8"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2024-12-01",
+        "pull_request_events": "153",
+        "push_events": "60",
+        "repo_id": "34136406",
+        "watch_events": "10"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "3",
+        "month": "2025-01-01",
+        "pull_request_events": "17",
+        "push_events": "60",
+        "repo_id": "34136406",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2025-02-01",
+        "pull_request_events": "34",
+        "push_events": "112",
+        "repo_id": "34136406",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "4",
+        "month": "2025-03-01",
+        "pull_request_events": "20",
+        "push_events": "59",
+        "repo_id": "34136406",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2025-04-01",
+        "pull_request_events": "23",
+        "push_events": "41",
+        "repo_id": "34136406",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "4",
+        "month": "2025-05-01",
+        "pull_request_events": "44",
+        "push_events": "101",
+        "repo_id": "34136406",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2025-06-01",
+        "pull_request_events": "9",
+        "push_events": "37",
+        "repo_id": "34136406",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "4",
+        "month": "2025-07-01",
+        "pull_request_events": "12",
+        "push_events": "31",
+        "repo_id": "34136406",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2025-08-01",
+        "pull_request_events": "9",
+        "push_events": "27",
+        "repo_id": "34136406",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "3",
+        "month": "2025-09-01",
+        "pull_request_events": "3",
+        "push_events": "27",
+        "repo_id": "34136406",
+        "watch_events": "7"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-10-01",
+        "pull_request_events": "2",
+        "push_events": "40",
+        "repo_id": "34136406",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "19",
+        "repo_id": "34136406",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-12-01",
+        "pull_request_events": "9",
+        "push_events": "33",
+        "repo_id": "34136406",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "1",
+        "push_events": "18",
+        "repo_id": "34136406",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "5",
+        "push_events": "15",
+        "repo_id": "34136406",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "1",
+        "push_events": "11",
+        "repo_id": "34136406",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "34136406",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "2",
+        "push_events": "18",
+        "repo_id": "34136406",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "13",
+        "repo_id": "34136406",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "34136406",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "34136406",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "34136406",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "3713238",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "3713238",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "3713238",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "1",
+        "push_events": "1",
+        "repo_id": "3713238",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "3713238",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "2",
+        "push_events": "0",
+        "repo_id": "3713238",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "3713238",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "4087963",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "408803820",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "1",
+        "push_events": "1",
+        "repo_id": "408803820",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "533026324",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "533026324",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "6",
+        "repo_id": "567695954",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "567695954",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "8",
+        "repo_id": "567695954",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "567695954",
+        "watch_events": "15"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "24",
+        "repo_id": "567695954",
+        "watch_events": "7"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "16",
+        "repo_id": "567695954",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "567695954",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "567695954",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "0",
+        "push_events": "9",
+        "repo_id": "567695954",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "567695954",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "7",
+        "repo_id": "567695954",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "6",
+        "repo_id": "567695954",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "567695954",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "567695954",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "567695954",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "567695954",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "567695954",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-11-01",
+        "pull_request_events": "0",
+        "push_events": "15",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "10",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "32",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "30",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "8",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "10",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "21",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "8",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "8",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-10-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "15",
+        "repo_id": "6495461",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "9",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "0",
+        "push_events": "11",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "7",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "7",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "6",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "9",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "6495461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2024-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "6528689",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "6528689",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "6528689",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "6528689",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "6528689",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "6528689",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "0",
+        "push_events": "6",
+        "repo_id": "6528689",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "29",
+        "repo_id": "6528689",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "6528689",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "21",
+        "push_events": "32",
+        "repo_id": "6528689",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "20",
+        "month": "2024-11-01",
+        "pull_request_events": "18",
+        "push_events": "35",
+        "repo_id": "678989654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "8",
+        "month": "2024-12-01",
+        "pull_request_events": "12",
+        "push_events": "38",
+        "repo_id": "678989654",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "9",
+        "month": "2025-01-01",
+        "pull_request_events": "10",
+        "push_events": "60",
+        "repo_id": "678989654",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "3",
+        "month": "2025-02-01",
+        "pull_request_events": "4",
+        "push_events": "17",
+        "repo_id": "678989654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "5",
+        "month": "2025-03-01",
+        "pull_request_events": "3",
+        "push_events": "3",
+        "repo_id": "678989654",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2025-04-01",
+        "pull_request_events": "2",
+        "push_events": "2",
+        "repo_id": "678989654",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2025-05-01",
+        "pull_request_events": "6",
+        "push_events": "19",
+        "repo_id": "678989654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2025-06-01",
+        "pull_request_events": "2",
+        "push_events": "1",
+        "repo_id": "678989654",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "13",
+        "month": "2025-07-01",
+        "pull_request_events": "15",
+        "push_events": "80",
+        "repo_id": "678989654",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "20",
+        "month": "2025-08-01",
+        "pull_request_events": "18",
+        "push_events": "85",
+        "repo_id": "678989654",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "3",
+        "month": "2025-09-01",
+        "pull_request_events": "6",
+        "push_events": "37",
+        "repo_id": "678989654",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "4",
+        "month": "2025-10-01",
+        "pull_request_events": "3",
+        "push_events": "10",
+        "repo_id": "678989654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "8",
+        "month": "2025-11-01",
+        "pull_request_events": "1",
+        "push_events": "4",
+        "repo_id": "678989654",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "3",
+        "month": "2025-12-01",
+        "pull_request_events": "4",
+        "push_events": "9",
+        "repo_id": "678989654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-01-01",
+        "pull_request_events": "1",
+        "push_events": "4",
+        "repo_id": "678989654",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "678989654",
+        "watch_events": "6"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "9",
+        "repo_id": "678989654",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-04-01",
+        "pull_request_events": "4",
+        "push_events": "8",
+        "repo_id": "678989654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "5",
+        "repo_id": "678989654",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "1",
+        "push_events": "7",
+        "repo_id": "678989654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "678989654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "678989654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "323",
+        "issue_events": "258",
+        "month": "2024-11-01",
+        "pull_request_events": "343",
+        "push_events": "638",
+        "repo_id": "680120071",
+        "watch_events": "2442"
+      },
+      {
+        "fork_events": "252",
+        "issue_events": "308",
+        "month": "2024-12-01",
+        "pull_request_events": "376",
+        "push_events": "830",
+        "repo_id": "680120071",
+        "watch_events": "1476"
+      },
+      {
+        "fork_events": "369",
+        "issue_events": "238",
+        "month": "2025-01-01",
+        "pull_request_events": "391",
+        "push_events": "870",
+        "repo_id": "680120071",
+        "watch_events": "1993"
+      },
+      {
+        "fork_events": "340",
+        "issue_events": "491",
+        "month": "2025-02-01",
+        "pull_request_events": "384",
+        "push_events": "707",
+        "repo_id": "680120071",
+        "watch_events": "1797"
+      },
+      {
+        "fork_events": "378",
+        "issue_events": "263",
+        "month": "2025-03-01",
+        "pull_request_events": "291",
+        "push_events": "505",
+        "repo_id": "680120071",
+        "watch_events": "1916"
+      },
+      {
+        "fork_events": "288",
+        "issue_events": "141",
+        "month": "2025-04-01",
+        "pull_request_events": "238",
+        "push_events": "179",
+        "repo_id": "680120071",
+        "watch_events": "1381"
+      },
+      {
+        "fork_events": "249",
+        "issue_events": "86",
+        "month": "2025-05-01",
+        "pull_request_events": "117",
+        "push_events": "113",
+        "repo_id": "680120071",
+        "watch_events": "1242"
+      },
+      {
+        "fork_events": "162",
+        "issue_events": "128",
+        "month": "2025-06-01",
+        "pull_request_events": "69",
+        "push_events": "77",
+        "repo_id": "680120071",
+        "watch_events": "812"
+      },
+      {
+        "fork_events": "194",
+        "issue_events": "50",
+        "month": "2025-07-01",
+        "pull_request_events": "85",
+        "push_events": "104",
+        "repo_id": "680120071",
+        "watch_events": "909"
+      },
+      {
+        "fork_events": "118",
+        "issue_events": "30",
+        "month": "2025-08-01",
+        "pull_request_events": "50",
+        "push_events": "41",
+        "repo_id": "680120071",
+        "watch_events": "657"
+      },
+      {
+        "fork_events": "128",
+        "issue_events": "24",
+        "month": "2025-09-01",
+        "pull_request_events": "18",
+        "push_events": "28",
+        "repo_id": "680120071",
+        "watch_events": "603"
+      },
+      {
+        "fork_events": "12",
+        "issue_events": "4",
+        "month": "2025-10-01",
+        "pull_request_events": "13",
+        "push_events": "6",
+        "repo_id": "680120071",
+        "watch_events": "362"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "9",
+        "month": "2025-11-01",
+        "pull_request_events": "4",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "371"
+      },
+      {
+        "fork_events": "71",
+        "issue_events": "3",
+        "month": "2025-12-01",
+        "pull_request_events": "7",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "431"
+      },
+      {
+        "fork_events": "58",
+        "issue_events": "3",
+        "month": "2026-01-01",
+        "pull_request_events": "11",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "392"
+      },
+      {
+        "fork_events": "43",
+        "issue_events": "13",
+        "month": "2026-02-01",
+        "pull_request_events": "11",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "304"
+      },
+      {
+        "fork_events": "49",
+        "issue_events": "13",
+        "month": "2026-03-01",
+        "pull_request_events": "19",
+        "push_events": "6",
+        "repo_id": "680120071",
+        "watch_events": "338"
+      },
+      {
+        "fork_events": "37",
+        "issue_events": "16",
+        "month": "2026-04-01",
+        "pull_request_events": "13",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "227"
+      },
+      {
+        "fork_events": "18",
+        "issue_events": "5",
+        "month": "2026-05-01",
+        "pull_request_events": "7",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "105"
+      },
+      {
+        "fork_events": "9",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "4",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "32"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2026-07-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "9"
+      },
+      {
+        "fork_events": "11",
+        "issue_events": "1",
+        "month": "2026-09-01",
+        "pull_request_events": "16",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "56"
+      },
+      {
+        "fork_events": "5",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "680120071",
+        "watch_events": "10"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "13"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "18"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "6"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "7"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-10-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "7",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "68128662",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "17",
+        "repo_id": "68128662",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "68128662",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "9",
+        "push_events": "2",
+        "repo_id": "68128662",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "2",
+        "push_events": "0",
+        "repo_id": "68128662",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-11-01",
+        "pull_request_events": "0",
+        "push_events": "14",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "15",
+        "repo_id": "697431443",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "7",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "62",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "33",
+        "repo_id": "697431443",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "19",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "15",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "13",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "697431443",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-10-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "17",
+        "repo_id": "697431443",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-01-01",
+        "pull_request_events": "0",
+        "push_events": "43",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-02-01",
+        "pull_request_events": "1",
+        "push_events": "29",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "30",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "14",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "27",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "12",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "11",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "0",
+        "push_events": "4",
+        "repo_id": "697431443",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "783509054",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "783509054",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "783509054",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "783509054",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-10-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "783509054",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "783509054",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "783509054",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "783509054",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "3",
+        "push_events": "4",
+        "repo_id": "797078380",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "8",
+        "push_events": "12",
+        "repo_id": "797078380",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "797078380",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "797078380",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "797078380",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "1",
+        "push_events": "4",
+        "repo_id": "797078380",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "7",
+        "repo_id": "797078380",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "4",
+        "month": "2025-05-01",
+        "pull_request_events": "1",
+        "push_events": "32",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "12",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "6",
+        "month": "2025-08-01",
+        "pull_request_events": "0",
+        "push_events": "24",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-10-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "7",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "13",
+        "repo_id": "806048701",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "2",
+        "push_events": "24",
+        "repo_id": "817875389",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "2",
+        "push_events": "14",
+        "repo_id": "817875389",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "817875389",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "817875389",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "817875389",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "817875389",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-07-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "817875389",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "817875389",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "817875389",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-09-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "817875389",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "1",
+        "month": "2024-11-01",
+        "pull_request_events": "33",
+        "push_events": "101",
+        "repo_id": "821405654",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "1",
+        "month": "2024-12-01",
+        "pull_request_events": "14",
+        "push_events": "32",
+        "repo_id": "821405654",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "2",
+        "month": "2025-01-01",
+        "pull_request_events": "16",
+        "push_events": "58",
+        "repo_id": "821405654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "2",
+        "month": "2025-02-01",
+        "pull_request_events": "24",
+        "push_events": "53",
+        "repo_id": "821405654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2025-03-01",
+        "pull_request_events": "11",
+        "push_events": "30",
+        "repo_id": "821405654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "21",
+        "month": "2025-04-01",
+        "pull_request_events": "40",
+        "push_events": "56",
+        "repo_id": "821405654",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "2",
+        "month": "2025-05-01",
+        "pull_request_events": "8",
+        "push_events": "35",
+        "repo_id": "821405654",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "2",
+        "month": "2025-06-01",
+        "pull_request_events": "26",
+        "push_events": "62",
+        "repo_id": "821405654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "7",
+        "month": "2025-07-01",
+        "pull_request_events": "46",
+        "push_events": "104",
+        "repo_id": "821405654",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-08-01",
+        "pull_request_events": "9",
+        "push_events": "20",
+        "repo_id": "821405654",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-09-01",
+        "pull_request_events": "15",
+        "push_events": "56",
+        "repo_id": "821405654",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2025-10-01",
+        "pull_request_events": "5",
+        "push_events": "18",
+        "repo_id": "821405654",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-11-01",
+        "pull_request_events": "7",
+        "push_events": "30",
+        "repo_id": "821405654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "2",
+        "month": "2025-12-01",
+        "pull_request_events": "6",
+        "push_events": "44",
+        "repo_id": "821405654",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-01-01",
+        "pull_request_events": "12",
+        "push_events": "72",
+        "repo_id": "821405654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2026-02-01",
+        "pull_request_events": "10",
+        "push_events": "31",
+        "repo_id": "821405654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2026-03-01",
+        "pull_request_events": "6",
+        "push_events": "32",
+        "repo_id": "821405654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "31",
+        "push_events": "44",
+        "repo_id": "821405654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "7",
+        "push_events": "30",
+        "repo_id": "821405654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "13",
+        "repo_id": "821405654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "26",
+        "repo_id": "821405654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "821405654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-09-01",
+        "pull_request_events": "3",
+        "push_events": "9",
+        "repo_id": "821405654",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "1",
+        "push_events": "10",
+        "repo_id": "821405654",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "8291006",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "2",
+        "push_events": "5",
+        "repo_id": "8291006",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "8291006",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "8291006",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "8291006",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "8291006",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "8291006",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "8291006",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "32",
+        "month": "2026-01-01",
+        "pull_request_events": "14",
+        "push_events": "131",
+        "repo_id": "875378461",
+        "watch_events": "10"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "75",
+        "month": "2026-02-01",
+        "pull_request_events": "101",
+        "push_events": "412",
+        "repo_id": "875378461",
+        "watch_events": "11"
+      },
+      {
+        "fork_events": "73",
+        "issue_events": "93",
+        "month": "2026-03-01",
+        "pull_request_events": "60",
+        "push_events": "542",
+        "repo_id": "875378461",
+        "watch_events": "464"
+      },
+      {
+        "fork_events": "22",
+        "issue_events": "44",
+        "month": "2026-04-01",
+        "pull_request_events": "31",
+        "push_events": "372",
+        "repo_id": "875378461",
+        "watch_events": "128"
+      },
+      {
+        "fork_events": "10",
+        "issue_events": "35",
+        "month": "2026-05-01",
+        "pull_request_events": "48",
+        "push_events": "624",
+        "repo_id": "875378461",
+        "watch_events": "18"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "16",
+        "month": "2026-06-01",
+        "pull_request_events": "23",
+        "push_events": "588",
+        "repo_id": "875378461",
+        "watch_events": "10"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "3",
+        "month": "2026-07-01",
+        "pull_request_events": "10",
+        "push_events": "430",
+        "repo_id": "875378461",
+        "watch_events": "7"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "1",
+        "month": "2026-08-01",
+        "pull_request_events": "8",
+        "push_events": "187",
+        "repo_id": "875378461",
+        "watch_events": "6"
+      },
+      {
+        "fork_events": "4",
+        "issue_events": "18",
+        "month": "2026-09-01",
+        "pull_request_events": "160",
+        "push_events": "122",
+        "repo_id": "875378461",
+        "watch_events": "18"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "4",
+        "month": "2026-10-01",
+        "pull_request_events": "33",
+        "push_events": "195",
+        "repo_id": "875378461",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "15",
+        "issue_events": "11",
+        "month": "2024-11-01",
+        "pull_request_events": "4",
+        "push_events": "2",
+        "repo_id": "87617508",
+        "watch_events": "126"
+      },
+      {
+        "fork_events": "10",
+        "issue_events": "2",
+        "month": "2024-12-01",
+        "pull_request_events": "2",
+        "push_events": "2",
+        "repo_id": "87617508",
+        "watch_events": "136"
+      },
+      {
+        "fork_events": "5",
+        "issue_events": "4",
+        "month": "2025-01-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "87617508",
+        "watch_events": "150"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "1",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "87617508",
+        "watch_events": "116"
+      },
+      {
+        "fork_events": "14",
+        "issue_events": "3",
+        "month": "2025-03-01",
+        "pull_request_events": "4",
+        "push_events": "2",
+        "repo_id": "87617508",
+        "watch_events": "157"
+      },
+      {
+        "fork_events": "4",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "7",
+        "push_events": "2",
+        "repo_id": "87617508",
+        "watch_events": "142"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "6",
+        "month": "2025-05-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "87617508",
+        "watch_events": "128"
+      },
+      {
+        "fork_events": "5",
+        "issue_events": "6",
+        "month": "2025-06-01",
+        "pull_request_events": "4",
+        "push_events": "2",
+        "repo_id": "87617508",
+        "watch_events": "94"
+      },
+      {
+        "fork_events": "6",
+        "issue_events": "10",
+        "month": "2025-07-01",
+        "pull_request_events": "8",
+        "push_events": "1",
+        "repo_id": "87617508",
+        "watch_events": "98"
+      },
+      {
+        "fork_events": "6",
+        "issue_events": "21",
+        "month": "2025-08-01",
+        "pull_request_events": "18",
+        "push_events": "10",
+        "repo_id": "87617508",
+        "watch_events": "93"
+      },
+      {
+        "fork_events": "4",
+        "issue_events": "12",
+        "month": "2025-09-01",
+        "pull_request_events": "22",
+        "push_events": "14",
+        "repo_id": "87617508",
+        "watch_events": "81"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "4",
+        "month": "2025-10-01",
+        "pull_request_events": "2",
+        "push_events": "3",
+        "repo_id": "87617508",
+        "watch_events": "47"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "16",
+        "month": "2025-11-01",
+        "pull_request_events": "10",
+        "push_events": "31",
+        "repo_id": "87617508",
+        "watch_events": "64"
+      },
+      {
+        "fork_events": "7",
+        "issue_events": "35",
+        "month": "2025-12-01",
+        "pull_request_events": "24",
+        "push_events": "46",
+        "repo_id": "87617508",
+        "watch_events": "68"
+      },
+      {
+        "fork_events": "4",
+        "issue_events": "63",
+        "month": "2026-01-01",
+        "pull_request_events": "55",
+        "push_events": "69",
+        "repo_id": "87617508",
+        "watch_events": "66"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "3",
+        "month": "2026-02-01",
+        "pull_request_events": "2",
+        "push_events": "4",
+        "repo_id": "87617508",
+        "watch_events": "31"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "3",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "87617508",
+        "watch_events": "28"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2026-04-01",
+        "pull_request_events": "1",
+        "push_events": "4",
+        "repo_id": "87617508",
+        "watch_events": "13"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "87617508",
+        "watch_events": "10"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "87617508",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "87617508",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "87617508",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "2",
+        "month": "2026-09-01",
+        "pull_request_events": "3",
+        "push_events": "0",
+        "repo_id": "87617508",
+        "watch_events": "9"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-10-01",
+        "pull_request_events": "0",
+        "push_events": "1",
+        "repo_id": "87617508",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-11-01",
+        "pull_request_events": "2",
+        "push_events": "7",
+        "repo_id": "882615260",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2024-12-01",
+        "pull_request_events": "0",
+        "push_events": "2",
+        "repo_id": "882615260",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-01-01",
+        "pull_request_events": "4",
+        "push_events": "22",
+        "repo_id": "882615260",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2024-11-01",
+        "pull_request_events": "10",
+        "push_events": "4",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "11",
+        "month": "2024-12-01",
+        "pull_request_events": "16",
+        "push_events": "10",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-01-01",
+        "pull_request_events": "5",
+        "push_events": "0",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "5",
+        "month": "2025-02-01",
+        "pull_request_events": "14",
+        "push_events": "15",
+        "repo_id": "92934796",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "6",
+        "month": "2025-03-01",
+        "pull_request_events": "15",
+        "push_events": "7",
+        "repo_id": "92934796",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "13",
+        "month": "2025-04-01",
+        "pull_request_events": "13",
+        "push_events": "47",
+        "repo_id": "92934796",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "2",
+        "push_events": "0",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-06-01",
+        "pull_request_events": "2",
+        "push_events": "2",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-07-01",
+        "pull_request_events": "1",
+        "push_events": "2",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "3",
+        "push_events": "4",
+        "repo_id": "92934796",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-09-01",
+        "pull_request_events": "18",
+        "push_events": "17",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "4",
+        "month": "2025-10-01",
+        "pull_request_events": "13",
+        "push_events": "11",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "1",
+        "push_events": "0",
+        "repo_id": "92934796",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2026-01-01",
+        "pull_request_events": "24",
+        "push_events": "7",
+        "repo_id": "92934796",
+        "watch_events": "1"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "10",
+        "push_events": "0",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "2",
+        "push_events": "3",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "1",
+        "push_events": "2",
+        "repo_id": "92934796",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-02-01",
+        "pull_request_events": "0",
+        "push_events": "12",
+        "repo_id": "939242211",
+        "watch_events": "4"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "2",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "109",
+        "repo_id": "939242211",
+        "watch_events": "7"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2025-04-01",
+        "pull_request_events": "6",
+        "push_events": "67",
+        "repo_id": "939242211",
+        "watch_events": "10"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "0",
+        "month": "2025-05-01",
+        "pull_request_events": "0",
+        "push_events": "85",
+        "repo_id": "939242211",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "7",
+        "issue_events": "8",
+        "month": "2025-06-01",
+        "pull_request_events": "9",
+        "push_events": "142",
+        "repo_id": "939242211",
+        "watch_events": "17"
+      },
+      {
+        "fork_events": "3",
+        "issue_events": "3",
+        "month": "2025-07-01",
+        "pull_request_events": "9",
+        "push_events": "67",
+        "repo_id": "939242211",
+        "watch_events": "15"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "1",
+        "month": "2025-08-01",
+        "pull_request_events": "1",
+        "push_events": "32",
+        "repo_id": "939242211",
+        "watch_events": "12"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "4",
+        "month": "2025-09-01",
+        "pull_request_events": "0",
+        "push_events": "57",
+        "repo_id": "939242211",
+        "watch_events": "9"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-10-01",
+        "pull_request_events": "0",
+        "push_events": "50",
+        "repo_id": "939242211",
+        "watch_events": "6"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-11-01",
+        "pull_request_events": "1",
+        "push_events": "55",
+        "repo_id": "939242211",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-12-01",
+        "pull_request_events": "0",
+        "push_events": "6",
+        "repo_id": "939242211",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "2",
+        "issue_events": "0",
+        "month": "2026-01-01",
+        "pull_request_events": "3",
+        "push_events": "39",
+        "repo_id": "939242211",
+        "watch_events": "6"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-02-01",
+        "pull_request_events": "0",
+        "push_events": "12",
+        "repo_id": "939242211",
+        "watch_events": "5"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-03-01",
+        "pull_request_events": "0",
+        "push_events": "27",
+        "repo_id": "939242211",
+        "watch_events": "10"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-04-01",
+        "pull_request_events": "0",
+        "push_events": "63",
+        "repo_id": "939242211",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-05-01",
+        "pull_request_events": "0",
+        "push_events": "47",
+        "repo_id": "939242211",
+        "watch_events": "2"
+      },
+      {
+        "fork_events": "1",
+        "issue_events": "0",
+        "month": "2026-06-01",
+        "pull_request_events": "0",
+        "push_events": "36",
+        "repo_id": "939242211",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-07-01",
+        "pull_request_events": "0",
+        "push_events": "12",
+        "repo_id": "939242211",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2026-08-01",
+        "pull_request_events": "0",
+        "push_events": "3",
+        "repo_id": "939242211",
+        "watch_events": "0"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-03-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "951864099",
+        "watch_events": "3"
+      },
+      {
+        "fork_events": "0",
+        "issue_events": "0",
+        "month": "2025-08-01",
+        "pull_request_events": "0",
+        "push_events": "0",
+        "repo_id": "951864099",
+        "watch_events": "1"
+      }
+    ],
+    "meta": [
+      {
+        "name": "repo_id",
+        "type": "LowCardinality(String)"
+      },
+      {
+        "name": "month",
+        "type": "Date"
+      },
+      {
+        "name": "push_events",
+        "type": "UInt64"
+      },
+      {
+        "name": "pull_request_events",
+        "type": "UInt64"
+      },
+      {
+        "name": "fork_events",
+        "type": "UInt64"
+      },
+      {
+        "name": "issue_events",
+        "type": "UInt64"
+      },
+      {
+        "name": "watch_events",
+        "type": "UInt64"
+      }
+    ],
+    "rows": 578,
+    "statistics": {
+      "bytes_read": 52203284,
+      "elapsed": 0.518804128,
+      "rows_read": 4467649
+    }
+  },
+  "strict_overflow_checks": true
+}

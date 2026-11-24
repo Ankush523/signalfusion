@@ -1,0 +1,9 @@
+technology_id,canonical_name,topic_id,reason
+SF005,Topological data analysis,T12536,Outside exact global Top 50; old version retained.
+SF006,Adversarial machine learning,T11689,Outside exact global Top 50; old version retained.
+SF007,Robotic manipulation,T10653,Outside exact global Top 50; old version retained.
+SF008,Multimodal machine learning,T11714,Outside exact global Top 50; old version retained.
+SF009,Explainable AI,T12026,Outside exact global Top 50; old version retained.
+SF010,Quantum computing,T10682,Outside exact global Top 50; old version retained.
+SF011,Topic modeling,T10028,Outside exact global Top 50; old version retained.
+SF012,Speech recognition and synthesis,T10201,Outside exact global Top 50; old version retained.

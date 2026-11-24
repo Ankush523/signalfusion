@@ -1,0 +1,12 @@
+{
+  "all_topics": 4516,
+  "annual_growth_rule": "year2 > year1",
+  "eligible_topics": 3406,
+  "field_prefilter": false,
+  "positive_yoy_quarters_min": 3,
+  "ranking": "growth_pct descending, topic_id ascending for ties",
+  "top50_rows": 50,
+  "year1_min": 50,
+  "year2_min": 100,
+  "zero_baseline_quarter_growth_counted": true
+}

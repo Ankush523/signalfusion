@@ -52,6 +52,8 @@ def prepare(config, acquisition_path, run_name):
                     raise ValueError("OpenAlex source page checksum changed")
                 snapshot = read_page(source_file)
                 for work in snapshot["response"]["results"]:
+                    if partition.get('record_month_filter') and work['publication_date'][:7]+'-01'!=partition['record_month_filter']:
+                        continue
                     if work["id"] in identifiers:
                         raise ValueError("Duplicate work ID across source partitions")
                     identifiers.add(work["id"])
@@ -123,10 +125,10 @@ def run(spark, config, acquisition_path, run_name):
         F.sum(F.when(F.col("abstract_status") == "missing", 1).otherwise(0)).alias("missing_abstracts"),
         F.sum(F.when(F.size("institution_ids") == 0, 1).otherwise(0)).alias("publications_without_institution"))
     quality = calendar.join(quality, ["technology_id", "month"], "left").fillna(0).orderBy("technology_id", "month")
-    developer_keys = {(row["technology_id"], row["month"]) for row in read_csv(config["developer_monthly"])}
+    expected_keys = {(tech, month) for tech in ids for month in months(config["start_month"], config["end_month"])}
     rows = [row.asDict() for row in monthly.collect()]
-    if {(row["technology_id"], str(row["month"])) for row in rows} != developer_keys:
-        raise ValueError("Research and developer technology-month calendars differ")
+    if {(row["technology_id"], str(row["month"])) for row in rows} != expected_keys or len(rows)!=len(expected_keys):
+        raise ValueError("Research technology-month calendar is incomplete")
     silver = config["paths"]["silver"] / run_name
     matched.write.partitionBy("month").parquet(str(silver / "matched_publications"))
     unmatched.write.partitionBy("month").parquet(str(silver / "unmatched_publications"))
@@ -142,7 +144,8 @@ def run(spark, config, acquisition_path, run_name):
     write_json(output / "run.json", {**preparation, "technology_count": len(ids), "monthly_rows": len(rows),
         "start_month": config["start_month"], "end_month": config["end_month"],
         "publication_count_total": sum(row["publication_count"] for row in rows),
-        "topic_map_sha256": sha256(config["technology_map"]), "developer_monthly_sha256": sha256(config["developer_monthly"]),
+        "topic_map_sha256": sha256(config["technology_map"]),
+        "cross_source_alignment": "Validate separately with source_readiness after both sources exist; Step 10 does not depend on Step 12.",
         "measurement_rule": "Mapped primary topic AND approved phrase in title or abstract; article/preprint only.",
         "coverage_complete": True, "historical_metadata_snapshot": False,
         "limitations": ["Current OpenAlex metadata/classification applied to historical publication dates.",

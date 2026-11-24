@@ -21,6 +21,8 @@ def load_config(path):
         raise ValueError("Only complete historical months are permitted")
     for key in ("dictionary", "repository_reviews"):
         data[key] = root / data[key]
+    if data.get('dictionary_lock'):
+        data['dictionary_lock']=root/data['dictionary_lock']
     data["paths"] = {key: root / value for key, value in data["paths"].items()}
     return data
 
@@ -46,5 +48,7 @@ def load_research_config(path):
         raise ValueError("Research window must contain only complete historical months")
     for key in ("technology_map", "aliases", "developer_monthly"):
         data[key] = root / data[key]
+    if data.get('dictionary_lock'):
+        data['dictionary_lock']=root/data['dictionary_lock']
     data["paths"] = {key: root / value for key, value in data["paths"].items()}
     return data

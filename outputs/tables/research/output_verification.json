@@ -1,9 +1,11 @@
 {
-  "candidate_publications": 114157,
-  "csv_parquet_rows": 288,
-  "matched_publications": 36133,
-  "research_developer_calendar_match": true,
+  "csv_parquet_rows": 264,
+  "dictionary_version": "1.0.0",
+  "run": "strict-20261124",
   "status": "passed",
-  "unique_publication_ids": true,
-  "unmatched_publications": 78024
+  "technology_count": 11,
+  "verified_columns": [
+    "publication_count",
+    "unique_institutions"
+  ]
 }
