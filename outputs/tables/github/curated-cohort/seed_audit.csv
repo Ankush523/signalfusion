@@ -1,0 +1,3 @@
+technology_id,repository_full_name,reason,review_notes
+SF001,gollygang/ready,no_approved_metadata_alias,Cellular automata simulation environment; verify metadata match before admission.
+SF008,allenai/allennlp,no_approved_metadata_alias,Inspect whether multimodal scope is supported; reject if only generic NLP metadata matches.

@@ -1,5 +1,11 @@
 # GitHub and GH Archive developer pipeline
 
+**Current delivery:** the user authorized proceeding with the working scope.
+The repository map and historical monthly CSVs are now exported. Read the
+[data handoff](../data/github_handoff.md) for authoritative paths, the 58-repo
+cohort, source-gap treatment, and mirror acquisition/reproduction. The sections
+below describe the original direct-archive workflow and review controls.
+
 This work follows Ankush's explicit request to proceed with Rahul's GitHub tasks
 while the OpenAlex methodology reconciliation is deferred. Supplied discovery
 outputs remain unchanged. No final technology selection has been assumed.
@@ -9,18 +15,20 @@ outputs remain unchanged. No final technology selection has been assumed.
 - `outputs/tables/github/proposed_technology_shortlist.csv`: 12 proposed
   technologies with original OpenAlex topic IDs, review-pool ranks, growth
   values, and scope concerns. Seven come from the supplied Top 50; five come
-  from the supplied 150-row review pool. All are pending review.
-- `config/technology_dictionary.csv`: proposed GitHub-only aliases, all pending.
-  These are deliberately conservative phrases, not an exhaustive alias list.
+  from the supplied 150-row review pool. The authorized working version is now
+  `outputs/tables/github/technology_shortlist.csv`.
+- `config/technology_dictionary.csv`: reviewed GitHub-only working aliases.
+  This is not an exhaustive alias list or a cross-source dictionary.
 - `config/github_repository_reviews.csv`: review decisions keyed by stable
-  GitHub repository ID and technology ID. Initially header-only.
+  GitHub repository ID and technology ID, with assistant-review evidence.
 - Configurable REST repository discovery, hourly archive acquisition, PySpark
   event filtering, Parquet output, and monthly CSV export.
 - Tests covering matching, approvals, coverage, duplicates, UTC boundaries,
   zero filling, and a complete synthetic month through the production pipeline.
 
-No full historical developer CSV exists until the shortlist/aliases and
-repository mappings are reviewed and the complete historical input is acquired.
+The direct-archive command requires complete original input. The delivered
+historical export uses the separate mirror backend and original-gap repair,
+with incomplete source months marked unknown rather than fabricated.
 Test fixtures are synthetic and stay in pytest temporary directories.
 
 ## Setup

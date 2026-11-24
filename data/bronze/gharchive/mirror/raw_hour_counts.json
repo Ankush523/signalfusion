@@ -1,0 +1,34 @@
+{
+  "endpoint": "https://sql-clickhouse.clickhouse.com/",
+  "observed_at": "2026-11-24T21:40:00.297647+00:00",
+  "query": "SELECT event_type,count() AS n FROM github.events WHERE event_type IN ('PublicEvent','ForkEvent') AND file_time='2024-11-01 00:00:00' GROUP BY event_type",
+  "response": {
+    "data": [
+      {
+        "event_type": "ForkEvent",
+        "n": "1520"
+      },
+      {
+        "event_type": "PublicEvent",
+        "n": "500"
+      }
+    ],
+    "meta": [
+      {
+        "name": "event_type",
+        "type": "Enum8('CommitCommentEvent' = 1, 'CreateEvent' = 2, 'DeleteEvent' = 3, 'ForkEvent' = 4, 'GollumEvent' = 5, 'IssueCommentEvent' = 6, 'IssuesEvent' = 7, 'MemberEvent' = 8, 'PublicEvent' = 9, 'PullRequestEvent' = 10, 'PullRequestReviewCommentEvent' = 11, 'PushEvent' = 12, 'ReleaseEvent' = 13, 'SponsorshipEvent' = 14, 'WatchEvent' = 15, 'GistEvent' = 16, 'FollowEvent' = 17, 'DownloadEvent' = 18, 'PullRequestReviewEvent' = 19, 'ForkApplyEvent' = 20, 'Event' = 21, 'TeamAddEvent' = 22)"
+      },
+      {
+        "name": "n",
+        "type": "UInt64"
+      }
+    ],
+    "rows": 2,
+    "statistics": {
+      "bytes_read": 822518598,
+      "elapsed": 1.130034397,
+      "rows_read": 204129319
+    }
+  },
+  "strict_overflow_checks": true
+}

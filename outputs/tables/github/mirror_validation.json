@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "c91c89a137e898061552c20e4ad4c973f711a3281acbffc891b2a4265d3c8f87",
+  "checked_events": 9,
+  "checked_repo_event_pairs": 5,
+  "original_duplicate_ids": 0,
+  "scope": "One complete original hour compared against mirror for all 58 cohort repositories and 5 event types. Does not prove absence of mirror duplicates throughout the full historical period.",
+  "source_archive": "data/bronze/gharchive/2024-11-01-0.json.gz",
+  "status": "passed"
+}

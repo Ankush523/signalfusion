@@ -12,6 +12,9 @@ def main():
     discover.add_argument("--run", required=True)
     discover.add_argument("--proposed", action="store_true", help="Generate review candidates from pending aliases")
     discover.add_argument("--resume", action="store_true", help="Reuse saved search pages after an interrupted run")
+    seeds = commands.add_parser("seed-repos")
+    seeds.add_argument("--seeds", default="config/github_repository_seeds.csv")
+    seeds.add_argument("--run", required=True)
     build = commands.add_parser("build-repo-map")
     build.add_argument("--candidates", required=True)
     sample = commands.add_parser("review-sample")
@@ -25,6 +28,13 @@ def main():
     monthly.add_argument("--repo-map", required=True)
     monthly.add_argument("--coverage", nargs="+", required=True)
     monthly.add_argument("--run", required=True)
+    mirror = commands.add_parser("developer-mirror")
+    mirror.add_argument("--repo-map", required=True)
+    mirror.add_argument("--mirror-directory", default="data/bronze/gharchive/mirror")
+    mirror.add_argument("--run", required=True)
+    acquisition = commands.add_parser("fetch-mirror")
+    acquisition.add_argument("--repo-map", required=True)
+    acquisition.add_argument("--directory", default="data/bronze/gharchive/mirror")
     smoke = commands.add_parser("spark-smoke")
     smoke.add_argument("--archive", help="Optionally validate a real downloaded archive")
     smoke.add_argument("--report", default="outputs/tables/github/archive_smoke.json")
@@ -33,6 +43,9 @@ def main():
     if args.command == "discover-repos":
         from signalfusion.ingest.github_repos import discover
         print(discover(config, args.run, proposed=args.proposed, resume=args.resume))
+    elif args.command == "seed-repos":
+        from signalfusion.ingest.github_repos import seed_candidates
+        print(seed_candidates(config, args.seeds, args.run))
     elif args.command == "build-repo-map":
         from signalfusion.ingest.github_repos import build_reviewed_map
         print(build_reviewed_map(config, args.candidates))
@@ -42,6 +55,9 @@ def main():
     elif args.command == "download-archive":
         from signalfusion.ingest.gharchive import download
         print(download(config, args.start, args.end))
+    elif args.command == "fetch-mirror":
+        from signalfusion.ingest.gharchive_mirror import acquire
+        print(acquire(config, args.repo_map, args.directory))
     else:
         from signalfusion.spark import session
         spark = session(config)
@@ -66,6 +82,9 @@ def main():
                     if not count or invalid_count:
                         raise ValueError("Archive smoke test failed; inspect report")
                 print("Spark smoke test passed")
+            elif args.command == "developer-mirror":
+                from signalfusion.transform.mirror_developer_monthly import run
+                print(run(spark, config, args.repo_map, args.mirror_directory, args.run))
             else:
                 from signalfusion.transform.developer_monthly import run
                 print(run(spark, config, args.repo_map, args.coverage, args.run))

@@ -204,3 +204,73 @@ def test_invalid_events_and_utc_date_boundaries(spark, tmp_path):
     assert [r.id for r in valid.collect()] == ["1"]
     assert invalid.count() == 2
     raw.unpersist()
+
+
+def test_mirror_rejects_partial_query_results(tmp_path, monkeypatch):
+    from signalfusion.ingest.gharchive_mirror import query
+    class Response:
+        ok = True
+        def json(self):
+            return {"rows": 1, "data": [{"n": 10}], "exception": "query reached its limit"}
+    monkeypatch.setattr("requests.get", lambda *args, **kwargs: Response())
+    with pytest.raises(ValueError, match="partial"):
+        query("SELECT count()", tmp_path / "not_accepted.json")
+    assert not (tmp_path / "not_accepted.json").exists()
+
+
+def test_mirror_replacement_aggregation_and_incomplete_month(spark):
+    from pyspark.sql import functions as F
+    from signalfusion.transform.mirror_developer_monthly import combine_repo_months, technology_months
+    remote = [{"repo_id": "10", "month": "2025-05-01", "push_events": "2", "pull_request_events": "0", "fork_events": "0", "issue_events": "0", "watch_events": "0"}]
+    patch = spark.createDataFrame([
+        ("patch1", 10, "PushEvent", "2025-05-02T00:00:00Z"),
+        ("patch1", 10, "PushEvent", "2025-05-02T00:00:00Z"),
+        ("patch2", 20, "PushEvent", "2025-05-02T00:00:00Z"),
+        ("patch3", 10, "PushEvent", "2025-06-01T00:00:00Z")],
+        "id string,repo_id long,type string,created_at string").withColumn("timestamp", F.to_timestamp("created_at"))
+    repo = combine_repo_months(spark, remote, patch)
+    mapping = spark.createDataFrame([(10, "X"), (20, "X")], "repo_id long,technology_id string")
+    coverage = [{"month": "2025-05-01", "coverage_status": "complete", "missing_archive_hours": 0},
+                {"month": "2025-06-01", "coverage_status": "incomplete_source", "missing_archive_hours": 2}]
+    monthly = technology_months(spark, repo, mapping, ["X", "Z"], ["2025-05-01", "2025-06-01"], coverage)
+    result = {(r.technology_id,str(r.month)):r for r in monthly.collect()}
+    assert result[("X","2025-05-01")].push_events == 4
+    assert result[("X","2025-05-01")].active_repositories == 2
+    assert result[("Z","2025-05-01")].push_events == 0
+    assert result[("X","2025-06-01")].push_events is None
+    assert result[("X","2025-06-01")].observed_push_events == 1
+    assert result[("Z","2025-06-01")].push_events is None
+    flagged = technology_months(spark, repo, mapping, ["X"], ["2025-05-01", "2025-06-01"], coverage,
+                               [{"month": "2025-05-01", "type": "ForkEvent", "count": 3}])
+    may = next(r for r in flagged.collect() if str(r.month) == "2025-05-01")
+    assert may.push_events == 4
+    assert may.fork_events is None
+    assert may.observed_fork_events == 0
+    assert "lack repository IDs" in may.optional_metric_warnings
+    with pytest.raises(ValueError, match="Duplicate repository-month"):
+        combine_repo_months(spark, remote + remote, patch)
+
+
+def test_mirror_acquisition_and_export_without_gap_files(spark, tmp_path, monkeypatch):
+    from signalfusion.ingest.gharchive_mirror import acquire
+    from signalfusion.transform.mirror_developer_monthly import run
+    from signalfusion.io import read_csv
+    config = {"start_month": "2025-02-01", "end_month": "2025-02-01", "dictionary": tmp_path / "aliases.csv",
+              "paths": {name: tmp_path / name for name in ["archive_raw", "outputs", "repo_map", "events", "monthly"]}}
+    write_csv(config["dictionary"], [{"technology_id": "FIXTURE", "canonical_name": "Fixture", "alias": "fixture", "source_scope": "github", "approved": "yes"}],
+              ["technology_id", "canonical_name", "alias", "source_scope", "approved"])
+    map_path = tmp_path / "map.csv"
+    write_csv(map_path, [{"repo_id": "10", "technology_id": "FIXTURE", "reviewed_by": "Fixture reviewer", "reviewed_at": "2026-11-24T00:00:00Z"}],
+              ["repo_id", "technology_id", "reviewed_by", "reviewed_at"])
+    hours = [h.strftime("%Y-%m-%d %H:%M:%S") for h in expected_hours("2025-02-01", "2025-03-01")]
+    def fake_query(sql, snapshot_path):
+        data = [] if sql.startswith("SELECT repo_id") else [{"month": "2025-02-01", "archive_hours": hours}]
+        write_json(snapshot_path, {"query": sql, "strict_overflow_checks": True, "response": {"data": data}})
+        return data
+    monkeypatch.setattr("signalfusion.ingest.gharchive_mirror.query", fake_query)
+    directory = acquire(config, map_path, tmp_path / "snapshots")
+    result = run(spark, config, map_path, directory, "no-gap-fixture")
+    rows = read_csv(result / "developer_monthly.csv")
+    assert len(rows) == 1 and rows[0]["push_events"] == "0"
+    assert rows[0]["coverage_status"] == "complete"
+    assert json.loads((result / "run.json").read_text())["original_gap_files"] == 0

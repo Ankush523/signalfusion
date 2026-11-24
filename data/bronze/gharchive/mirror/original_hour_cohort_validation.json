@@ -1,0 +1,55 @@
+{
+  "endpoint": "https://sql-clickhouse.clickhouse.com/",
+  "observed_at": "2026-11-24T21:50:23.025539+00:00",
+  "query": "SELECT repo_id,event_type,count() AS n FROM github.github_events WHERE repo_id IN ('100869457','1034180695','1121117739','1135471716','114054873','1224591740','125381318','1284322507','129452930','129936360','130141540','1349775','138686533','138831170','15365897','154626012','159734547','172687028','174304137','184704903','196340907','200722670','204734444','231343120','241307936','246951354','265612440','2708082','297672263','300368593','328264439','344649485','370406553','408803820','471024398','528238131','537603333','567695954','569959091','58957002','6528689','678989654','679366183','680120071','68254498','697431443','724528545','74505259','797078380','806048701','817413864','817875389','821405654','827525109','83953525','875378461','939242211','94331757') AND file_time='2024-11-01 00:00:00' AND event_type IN ('PushEvent','PullRequestEvent','ForkEvent','IssuesEvent','WatchEvent') GROUP BY repo_id,event_type ORDER BY repo_id,event_type",
+  "response": {
+    "data": [
+      {
+        "event_type": "WatchEvent",
+        "n": "1",
+        "repo_id": "154626012"
+      },
+      {
+        "event_type": "PullRequestEvent",
+        "n": "1",
+        "repo_id": "200722670"
+      },
+      {
+        "event_type": "WatchEvent",
+        "n": "2",
+        "repo_id": "265612440"
+      },
+      {
+        "event_type": "WatchEvent",
+        "n": "3",
+        "repo_id": "537603333"
+      },
+      {
+        "event_type": "WatchEvent",
+        "n": "2",
+        "repo_id": "680120071"
+      }
+    ],
+    "meta": [
+      {
+        "name": "repo_id",
+        "type": "LowCardinality(String)"
+      },
+      {
+        "name": "event_type",
+        "type": "Enum8('CommitCommentEvent' = 1, 'CreateEvent' = 2, 'DeleteEvent' = 3, 'ForkEvent' = 4, 'GollumEvent' = 5, 'IssueCommentEvent' = 6, 'IssuesEvent' = 7, 'MemberEvent' = 8, 'PublicEvent' = 9, 'PullRequestEvent' = 10, 'PullRequestReviewCommentEvent' = 11, 'PushEvent' = 12, 'ReleaseEvent' = 13, 'SponsorshipEvent' = 14, 'WatchEvent' = 15, 'GistEvent' = 16, 'FollowEvent' = 17, 'DownloadEvent' = 18, 'PullRequestReviewEvent' = 19, 'ForkApplyEvent' = 20, 'Event' = 21, 'TeamAddEvent' = 22, 'DiscussionEvent' = 23)"
+      },
+      {
+        "name": "n",
+        "type": "UInt64"
+      }
+    ],
+    "rows": 5,
+    "statistics": {
+      "bytes_read": 30222352,
+      "elapsed": 0.068046407,
+      "rows_read": 6200006
+    }
+  },
+  "strict_overflow_checks": true
+}

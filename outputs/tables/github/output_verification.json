@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "csv_parquet_rows": 288,
+  "unique_technology_months": 288,
+  "repository_map_rows": 58,
+  "complete_primary_metric_rows": 276,
+  "source_incomplete_primary_metric_rows": 12,
+  "observed_push_events": 60388
+}

@@ -26,3 +26,14 @@ Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for the methodology and
 | `outputs/tables/` | Supplied discovery results and future generated tables |
 | `outputs/charts/`, `outputs/case_studies/` | Future analytical outputs |
 | `docs/` | Architecture, data handoffs, report, and presentation |
+
+## GitHub developer data
+
+The [GitHub data handoff](docs/data/github_handoff.md) contains 58 assistant-reviewed
+repository mappings and 288 technology-month rows for the user-authorized working
+scope, November 2024 through October 2026.
+
+Use `outputs/tables/github/github_repo_map.csv`, `developer_monthly.csv`, and
+`archive_coverage.csv`. Two source hours are unavailable, so June 2025 primary
+metrics are null and available counts are retained in `observed_*` as lower bounds.
+The pipeline and its Silver/Gold Parquet outputs are documented in the handoff.

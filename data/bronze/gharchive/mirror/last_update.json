@@ -1,0 +1,25 @@
+{
+  "endpoint": "https://sql-clickhouse.clickhouse.com/",
+  "observed_at": "2026-11-24T21:14:59.791009+00:00",
+  "query": "SELECT max(max_date) AS last_event FROM github.last_update",
+  "response": {
+    "data": [
+      {
+        "last_event": "2026-11-24 19:59:57"
+      }
+    ],
+    "meta": [
+      {
+        "name": "last_event",
+        "type": "SimpleAggregateFunction(max, DateTime)"
+      }
+    ],
+    "rows": 1,
+    "statistics": {
+      "bytes_read": 83332,
+      "elapsed": 0.00372818,
+      "rows_read": 20833
+    }
+  },
+  "strict_overflow_checks": true
+}

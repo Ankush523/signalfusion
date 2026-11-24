@@ -1,0 +1,47 @@
+{
+  "complete_months": 23,
+  "dictionary_sha256": "a0397056e4db6b0378a79430baeeffddc36af06e954448fe2b2620721d03618c",
+  "end_month": "2026-10-01",
+  "historical_labels": false,
+  "limitations": [
+    "Retrospective assistant-reviewed fixed repository cohort; not exhaustive GitHub coverage.",
+    "Public mirror does not retain original event IDs; its counts are ingested event rows, not independently ID-deduplicated.",
+    "Original gap-hour events are deduplicated by event ID; replaced hours are excluded from mirror query.",
+    "Incomplete source months have NULL primary metrics. observed_* fields retain lower bounds.",
+    "Archive-hour witnesses establish presence, not absence of upstream capture or parser loss."
+  ],
+  "map_sha256": "5a4f3c82b69a4c52e1a4194c23389e3942ff6cc9d3ea51fa38c564bab36a5423",
+  "mirror_event_ids_available": false,
+  "missing_source_hours": 2,
+  "monthly_rows": 288,
+  "observed_push_events": 60388,
+  "original_gap_cohort_events": 368,
+  "original_gap_files": 18,
+  "original_gap_raw_events": 1989405,
+  "repository_mappings": 58,
+  "source": "GH Archive via ClickHouse public mirror plus original archive gap files",
+  "source_snapshots": {
+    "data/bronze/gharchive/mirror/additional_hour_coverage.json": "d0bba881805a4d7f36318d6c6db23979244467a21a523b1e5144661ba7f26e20",
+    "data/bronze/gharchive/mirror/cpmpy_dates.json": "0c3be51e66f027ebe76f46e996a1ac9d1fd7f37a8accba2a3b3c83e985d3f781",
+    "data/bronze/gharchive/mirror/fork_gap_coverage.json": "dcb88161f9006d575229eb8eb26200f04f36951df380693296f9f6e657de5af3",
+    "data/bronze/gharchive/mirror/gap_downloads.json": "bbf01628ba880b449674c32bc625667c854f19f975d9097619bb25aa646dd584",
+    "data/bronze/gharchive/mirror/gap_source_availability.json": "99fb97af16e15a570bc516bb56d1d06aa3a8784e29395879a4e1a619b9d6b4c9",
+    "data/bronze/gharchive/mirror/hour_coverage_union.json": "b0fc8652ea4dfd3d0d4b2415a61da3b057a0720b9475dfb4ceaa544d093d93c0",
+    "data/bronze/gharchive/mirror/last_update.json": "953fe3ae181921d62c24fd2898fc78b4c51ea1653d3df35e4c25a93beb9ff9d1",
+    "data/bronze/gharchive/mirror/loader_mv.json": "f9feefdd2fc691dca02bae709c4f6c159c9ecc24b83ef964c8f6325cdd3db345",
+    "data/bronze/gharchive/mirror/original_hour_cohort_validation.json": "59a86442e4b3b663c7dc6dd5a32fc5fec0a52f069163751f81607964e06e6136",
+    "data/bronze/gharchive/mirror/public_hour_coverage.json": "78cf5ee1753a23ec9581d2d7b98071bc19860f3c09d64053ff5891f13025ae5f",
+    "data/bronze/gharchive/mirror/raw_hour_counts.json": "9697878d15aa49e2f4e77af561b00808d276afd2535dd686103bd03baeff5c4a",
+    "data/bronze/gharchive/mirror/repo_monthly.json": "f0035f291a958857bf311ed9c9f859d4ed94f2d20fe48d8fbde25f3ef64497e4",
+    "data/bronze/gharchive/mirror/repo_monthly_replaced_gaps.json": "b6064041d6164f7a8248d4ee165661ddd41a96b0571a8babd443e1bb2b037c35"
+  },
+  "start_month": "2024-11-01",
+  "technologies": 12,
+  "unattributable_optional_events": [
+    {
+      "count": 3,
+      "month": "2025-12-01",
+      "type": "ForkEvent"
+    }
+  ]
+}

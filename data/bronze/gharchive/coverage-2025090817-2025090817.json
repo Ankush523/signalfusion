@@ -1,0 +1,14 @@
+{
+  "end_exclusive": "2025-09-08T18:00:00+00:00",
+  "hours": [
+    {
+      "bytes": 22168130,
+      "hour": "2025-09-08T17:00:00+00:00",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gharchive/2025-09-08-17.json.gz",
+      "sha256": "89a19da0b9e1f4e5866ae6dd564b3cc9a85ce6f61e4bdeca81a15320ba59a294",
+      "status": "complete",
+      "url": "https://data.gharchive.org/2025-09-08-17.json.gz"
+    }
+  ],
+  "start": "2025-09-08T17:00:00+00:00"
+}

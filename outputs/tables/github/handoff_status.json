@@ -1,170 +1,74 @@
 {
-  "observed_at": "2026-11-24T16:46:46.179472+00:00",
-  "candidate_matches": 2033,
-  "unique_candidate_repositories": 2016,
-  "review_sample_rows": 60,
-  "approved_technologies": 0,
-  "approved_repository_mappings": 0,
-  "search_queries": 12,
-  "queries_with_truncated_results": 12,
-  "technology_candidates": [
+  "complete_months": 23,
+  "dictionary_sha256": "a0397056e4db6b0378a79430baeeffddc36af06e954448fe2b2620721d03618c",
+  "end_month": "2026-10-01",
+  "historical_labels": false,
+  "limitations": [
+    "Retrospective assistant-reviewed fixed repository cohort; not exhaustive GitHub coverage.",
+    "Public mirror does not retain original event IDs; its counts are ingested event rows, not independently ID-deduplicated.",
+    "Original gap-hour events are deduplicated by event ID; replaced hours are excluded from mirror query.",
+    "Incomplete source months have NULL primary metrics. observed_* fields retain lower bounds.",
+    "Archive-hour witnesses establish presence, not absence of upstream capture or parser loss."
+  ],
+  "map_sha256": "5a4f3c82b69a4c52e1a4194c23389e3942ff6cc9d3ea51fa38c564bab36a5423",
+  "mirror_event_ids_available": false,
+  "missing_source_hours": 2,
+  "monthly_rows": 288,
+  "observed_push_events": 60388,
+  "original_gap_cohort_events": 368,
+  "original_gap_files": 18,
+  "original_gap_raw_events": 1989405,
+  "repository_mappings": 58,
+  "source": "GH Archive via ClickHouse public mirror plus original archive gap files",
+  "source_snapshots": {
+    "data/bronze/gharchive/mirror/additional_hour_coverage.json": "d0bba881805a4d7f36318d6c6db23979244467a21a523b1e5144661ba7f26e20",
+    "data/bronze/gharchive/mirror/cpmpy_dates.json": "0c3be51e66f027ebe76f46e996a1ac9d1fd7f37a8accba2a3b3c83e985d3f781",
+    "data/bronze/gharchive/mirror/fork_gap_coverage.json": "dcb88161f9006d575229eb8eb26200f04f36951df380693296f9f6e657de5af3",
+    "data/bronze/gharchive/mirror/gap_downloads.json": "bbf01628ba880b449674c32bc625667c854f19f975d9097619bb25aa646dd584",
+    "data/bronze/gharchive/mirror/gap_source_availability.json": "99fb97af16e15a570bc516bb56d1d06aa3a8784e29395879a4e1a619b9d6b4c9",
+    "data/bronze/gharchive/mirror/hour_coverage_union.json": "b0fc8652ea4dfd3d0d4b2415a61da3b057a0720b9475dfb4ceaa544d093d93c0",
+    "data/bronze/gharchive/mirror/last_update.json": "953fe3ae181921d62c24fd2898fc78b4c51ea1653d3df35e4c25a93beb9ff9d1",
+    "data/bronze/gharchive/mirror/loader_mv.json": "f9feefdd2fc691dca02bae709c4f6c159c9ecc24b83ef964c8f6325cdd3db345",
+    "data/bronze/gharchive/mirror/original_hour_cohort_validation.json": "59a86442e4b3b663c7dc6dd5a32fc5fec0a52f069163751f81607964e06e6136",
+    "data/bronze/gharchive/mirror/public_hour_coverage.json": "78cf5ee1753a23ec9581d2d7b98071bc19860f3c09d64053ff5891f13025ae5f",
+    "data/bronze/gharchive/mirror/raw_hour_counts.json": "9697878d15aa49e2f4e77af561b00808d276afd2535dd686103bd03baeff5c4a",
+    "data/bronze/gharchive/mirror/repo_monthly.json": "f0035f291a958857bf311ed9c9f859d4ed94f2d20fe48d8fbde25f3ef64497e4",
+    "data/bronze/gharchive/mirror/repo_monthly_replaced_gaps.json": "b6064041d6164f7a8248d4ee165661ddd41a96b0571a8babd443e1bb2b037c35"
+  },
+  "start_month": "2024-11-01",
+  "technologies": 12,
+  "unattributable_optional_events": [
     {
-      "technology_id": "SF001",
-      "canonical_name": "Cellular automata",
-      "source_topic_id": "T12162",
-      "source_topic_name": "Cellular Automata and Applications",
-      "source_rank": "14",
-      "growth_pct": "338.6792452830189",
-      "year1_pubs": "212",
-      "year2_pubs": "930",
-      "status": "pending",
-      "rationale": "Exact computational paradigm; media may be sparse.",
-      "repository_candidate_matches": 193
-    },
-    {
-      "technology_id": "SF002",
-      "canonical_name": "Multi-agent systems",
-      "source_topic_id": "T10456",
-      "source_topic_name": "Multi-Agent Systems and Negotiation",
-      "source_rank": "25",
-      "growth_pct": "219.7443181818182",
-      "year1_pubs": "704",
-      "year2_pubs": "2251",
-      "status": "pending",
-      "rationale": "Matches the source topic; exclude generic business agents and unrelated automation.",
-      "repository_candidate_matches": 98
-    },
-    {
-      "technology_id": "SF003",
-      "canonical_name": "Constraint programming",
-      "source_topic_id": "T11596",
-      "source_topic_name": "Constraint Satisfaction and Optimization",
-      "source_rank": "29",
-      "growth_pct": "193.75",
-      "year1_pubs": "208",
-      "year2_pubs": "611",
-      "status": "pending",
-      "rationale": "Narrower implementation-oriented part of constraint satisfaction; confirm research measurement scope.",
-      "repository_candidate_matches": 186
-    },
-    {
-      "technology_id": "SF004",
-      "canonical_name": "Evolutionary algorithms",
-      "source_topic_id": "T11975",
-      "source_topic_name": "Evolutionary Algorithms and Applications",
-      "source_rank": "30",
-      "growth_pct": "187.7384196185286",
-      "year1_pubs": "367",
-      "year2_pubs": "1056",
-      "status": "pending",
-      "rationale": "Recognizable algorithm family; mature baseline rather than presumed new technology.",
-      "repository_candidate_matches": 132
-    },
-    {
-      "technology_id": "SF005",
-      "canonical_name": "Topological data analysis",
-      "source_topic_id": "T12536",
-      "source_topic_name": "Topological and Geometric Data Analysis",
-      "source_rank": "37",
-      "growth_pct": "176.56477438136827",
-      "year1_pubs": "687",
-      "year2_pubs": "1900",
-      "status": "pending",
-      "rationale": "Distinct method family with specific vocabulary; avoid ambiguous acronym TDA.",
-      "repository_candidate_matches": 197
-    },
-    {
-      "technology_id": "SF006",
-      "canonical_name": "Adversarial machine learning",
-      "source_topic_id": "T11689",
-      "source_topic_name": "Adversarial Robustness in Machine Learning",
-      "source_rank": "42",
-      "growth_pct": "156.66175024582105",
-      "year1_pubs": "4068",
-      "year2_pubs": "10441",
-      "status": "pending",
-      "rationale": "Focus on model attacks and defenses; source also covers robustness more broadly.",
-      "repository_candidate_matches": 199
-    },
-    {
-      "technology_id": "SF007",
-      "canonical_name": "Robotic manipulation",
-      "source_topic_id": "T10653",
-      "source_topic_name": "Robot Manipulation and Learning",
-      "source_rank": "46",
-      "growth_pct": "154.0681362725451",
-      "year1_pubs": "2495",
-      "year2_pubs": "6339",
-      "status": "pending",
-      "rationale": "Use manipulation/grasping projects rather than all robotics.",
-      "repository_candidate_matches": 108
-    },
-    {
-      "technology_id": "SF008",
-      "canonical_name": "Multimodal machine learning",
-      "source_topic_id": "T11714",
-      "source_topic_name": "Multimodal Machine Learning Applications",
-      "source_rank": "54",
-      "growth_pct": "139.0936839633717",
-      "year1_pubs": "4259",
-      "year2_pubs": "10183",
-      "status": "pending",
-      "rationale": "Topic description is vision-language focused; avoid treating all multimodal AI as equivalent.",
-      "repository_candidate_matches": 199
-    },
-    {
-      "technology_id": "SF009",
-      "canonical_name": "Explainable AI",
-      "source_topic_id": "T12026",
-      "source_topic_name": "Explainable Artificial Intelligence (XAI)",
-      "source_rank": "56",
-      "growth_pct": "137.77650100545821",
-      "year1_pubs": "3481",
-      "year2_pubs": "8277",
-      "status": "pending",
-      "rationale": "Clear methodology and software ecosystem; omit ambiguous standalone XAI.",
-      "repository_candidate_matches": 206
-    },
-    {
-      "technology_id": "SF010",
-      "canonical_name": "Quantum computing",
-      "source_topic_id": "T10682",
-      "source_topic_name": "Quantum Computing Algorithms and Architecture",
-      "source_rank": "60",
-      "growth_pct": "132.78236914600552",
-      "year1_pubs": "5808",
-      "year2_pubs": "13520",
-      "status": "pending",
-      "rationale": "Clear ecosystem; broad topic needs consistent research matching.",
-      "repository_candidate_matches": 193
-    },
-    {
-      "technology_id": "SF011",
-      "canonical_name": "Topic modeling",
-      "source_topic_id": "T10028",
-      "source_topic_name": "Topic Modeling",
-      "source_rank": "65",
-      "growth_pct": "127.11101585940848",
-      "year1_pubs": "9332",
-      "year2_pubs": "21194",
-      "status": "pending",
-      "rationale": "Source description includes broad NLP; verify coherence before accepting the narrowed technology.",
-      "repository_candidate_matches": 121
-    },
-    {
-      "technology_id": "SF012",
-      "canonical_name": "Speech recognition and synthesis",
-      "source_topic_id": "T10201",
-      "source_topic_name": "Speech Recognition and Synthesis",
-      "source_rank": "117",
-      "growth_pct": "79.31182795698925",
-      "year1_pubs": "2325",
-      "year2_pubs": "4169",
-      "status": "pending",
-      "rationale": "Composite technology; speech synthesis alias should be added only if the same research definition is adopted.",
-      "repository_candidate_matches": 201
+      "count": 3,
+      "month": "2025-12-01",
+      "type": "ForkEvent"
     }
   ],
-  "final_developer_monthly_generated": false,
-  "reason": "Technology/alias review, repository relevance review, and complete archive backfill are pending."
+  "status": "exported_with_explicit_source_gaps",
+  "tests_passed": 14,
+  "deliverables": {
+    "github_repo_map.csv": {
+      "path": "outputs/tables/github/github_repo_map.csv",
+      "sha256": "5a4f3c82b69a4c52e1a4194c23389e3942ff6cc9d3ea51fa38c564bab36a5423"
+    },
+    "developer_monthly.csv": {
+      "path": "outputs/tables/github/developer_monthly.csv",
+      "sha256": "071de3387787a9a3ab6cd2d4a9a09ef87f3d06dbfff8e9e95fe2c7a63f5cea9d"
+    },
+    "archive_coverage.csv": {
+      "path": "outputs/tables/github/archive_coverage.csv",
+      "sha256": "05a6fca5c4d9fbcd1bd64f7586b422a052640d572a80c8fc03230fda842a8cee"
+    },
+    "repository_monthly.csv": {
+      "path": "outputs/tables/github/repository_monthly.csv",
+      "sha256": "a3fdd1b7ffa40f5079011ad001ad40d3af4b9e9b4a9e9f3eb5b6407d3a30b5eb"
+    },
+    "technology_shortlist.csv": {
+      "path": "outputs/tables/github/technology_shortlist.csv",
+      "sha256": "c037ff05fc2a9b05d75fb809b3afc27ec9f5b439ebc65812d8a0f7b6545ad661"
+    }
+  },
+  "run_directory": "outputs/tables/github/historical-20261124-v2",
+  "verification_report": "outputs/tables/github/output_verification.json",
+  "mirror_validation_report": "outputs/tables/github/mirror_validation.json"
 }

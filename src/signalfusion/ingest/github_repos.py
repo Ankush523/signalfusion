@@ -19,6 +19,56 @@ MAP_COLUMNS = ["repo_id", "technology_id", "canonical_name", "full_name", "html_
                "reviewed_by", "reviewed_at", "review_notes"]
 
 
+def seed_candidates(config, seeds_csv, run_name):
+    """Resolve explicitly curated seed repos; persist metadata, never approve."""
+    aliases = load_aliases(config["dictionary"])
+    if not run_name or Path(run_name).name != run_name:
+        raise ValueError("run_name must be a single directory name")
+    raw = config["paths"]["github_raw"] / run_name
+    output = config["paths"]["outputs"] / run_name
+    raw.mkdir(parents=True, exist_ok=True)
+    output.mkdir(parents=True, exist_ok=True)
+    cached = {}
+    for path in config["paths"]["github_raw"].glob("*/query-*.json"):
+        snapshot = json.loads(path.read_text())
+        for repo in snapshot["response"]["items"]:
+            cached[repo["full_name"].casefold()] = (repo, snapshot["observed_at"], str(path))
+    client = requests.Session()
+    client.headers.update({"Accept": "application/vnd.github+json", "User-Agent": "SignalFusion-research"})
+    if os.environ.get("GITHUB_TOKEN"):
+        client.headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+    rows, audit = [], []
+    for index, seed in enumerate(read_csv(seeds_csv)):
+        name = seed["repository_full_name"]
+        file = raw / f"seed-{index:03}.json"
+        if file.exists():
+            snapshot = json.loads(file.read_text())
+            if snapshot["requested_name"] != name:
+                raise ValueError("Seed list changed during resume; use a new run name")
+            repo, observed, source = snapshot["response"], snapshot["observed_at"], str(file)
+        elif name.casefold() in cached:
+            repo, observed, source = cached[name.casefold()]
+        else:
+            response = client.get("https://api.github.com/repos/" + name, timeout=60)
+            response.raise_for_status()
+            repo = response.json()
+            observed, source = datetime.now(timezone.utc).isoformat(), str(file)
+            write_json(file, {"requested_name": name, "observed_at": observed, "response": repo})
+            time.sleep(1)
+        matches = [m for m in match_repository(repo, aliases) if m["technology_id"] == seed["technology_id"]]
+        if not matches or repo.get("fork"):
+            audit.append({**seed, "reason": "fork" if repo.get("fork") else "no_approved_metadata_alias"})
+        for match in matches if not repo.get("fork") else []:
+            rows.append({**match, "repo_id": str(repo["id"]), "full_name": repo["full_name"],
+                         "html_url": repo["html_url"], "description": repo.get("description") or "",
+                         "topics": ";".join(repo.get("topics") or []), "created_at": repo["created_at"],
+                         "metadata_observed_at": observed, "source_file": source,
+                         "review_status": "pending", "review_notes": seed["review_notes"]})
+    write_csv(output / "repository_candidates.csv", rows, CANDIDATE_COLUMNS)
+    write_csv(output / "seed_audit.csv", audit, ["technology_id", "repository_full_name", "reason", "review_notes"])
+    return output
+
+
 def discover(config, run_name, proposed=False, resume=False):
     if not run_name or Path(run_name).name != run_name:
         raise ValueError("run_name must be a single directory name")
