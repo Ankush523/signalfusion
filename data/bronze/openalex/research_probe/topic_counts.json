@@ -1,0 +1,171 @@
+{
+  "params": {
+    "filter": "primary_topic.id:T12162|T10456|T11596|T11975|T12536|T11689|T10653|T11714|T12026|T10682|T10028|T10201,from_publication_date:2024-11-01,to_publication_date:2026-10-31,type:article|preprint",
+    "group_by": "primary_topic.id",
+    "per_page": 100
+  },
+  "response": {
+    "meta": {
+      "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+      "count": 114157,
+      "db_response_time_ms": 19,
+      "page": 1,
+      "per_page": 100,
+      "groups_count": 12,
+      "x_query": {
+        "oql": "get the count of works from 2024-11-01 through 2026-10-31 where topic is (T10028 or T10201 or T10456 or T10653 or T10682 or T11596 or T11689 or T11714 or T11975 or T12026 or T12162 or T12536) and type is ([article](article) or [preprint](preprint)) by topic",
+        "x_new_oql": "get the count of works from 2024-11-01 through 2026-10-31 where topic is (T10028 or T10201 or T10456 or T10653 or T10682 or T11596 or T11689 or T11714 or T11975 or T12026 or T12162 or T12536) and type is ([article](article) or [preprint](preprint)) by topic",
+        "oqo": {
+          "get_rows": "works",
+          "filter_rows": [
+            {
+              "column_id": "from_publication_date",
+              "value": "2024-11-01"
+            },
+            {
+              "column_id": "to_publication_date",
+              "value": "2026-10-31"
+            },
+            {
+              "join": "or",
+              "filters": [
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T10028"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T10201"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T10456"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T10653"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T10682"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T11596"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T11689"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T11714"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T11975"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T12026"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T12162"
+                },
+                {
+                  "column_id": "primary_topic.id",
+                  "value": "T12536"
+                }
+              ]
+            },
+            {
+              "join": "or",
+              "filters": [
+                {
+                  "column_id": "type",
+                  "value": "article"
+                },
+                {
+                  "column_id": "type",
+                  "value": "preprint"
+                }
+              ]
+            }
+          ],
+          "group_by": [
+            {
+              "column_id": "primary_topic.id"
+            }
+          ]
+        },
+        "url": "/works?filter=from_publication_date:2024-11-01,to_publication_date:2026-10-31,primary_topic.id:T10028|T10201|T10456|T10653|T10682|T11596|T11689|T11714|T11975|T12026|T12162|T12536,type:article|preprint&group_by=primary_topic.id&per_page=100",
+        "order": "most works first",
+        "order_default": true
+      },
+      "cost_usd": 0.0001
+    },
+    "group_by": [
+      {
+        "key": "https://openalex.org/T10028",
+        "key_display_name": "Topic Modeling",
+        "count": 30384
+      },
+      {
+        "key": "https://openalex.org/T10682",
+        "key_display_name": "Quantum Computing Algorithms and Architecture",
+        "count": 19214
+      },
+      {
+        "key": "https://openalex.org/T11689",
+        "key_display_name": "Adversarial Robustness in Machine Learning",
+        "count": 14482
+      },
+      {
+        "key": "https://openalex.org/T11714",
+        "key_display_name": "Multimodal Machine Learning Applications",
+        "count": 14395
+      },
+      {
+        "key": "https://openalex.org/T12026",
+        "key_display_name": "Explainable Artificial Intelligence (XAI)",
+        "count": 11728
+      },
+      {
+        "key": "https://openalex.org/T10653",
+        "key_display_name": "Robot Manipulation and Learning",
+        "count": 8619
+      },
+      {
+        "key": "https://openalex.org/T10201",
+        "key_display_name": "Speech Recognition and Synthesis",
+        "count": 6481
+      },
+      {
+        "key": "https://openalex.org/T10456",
+        "key_display_name": "Multi-Agent Systems and Negotiation",
+        "count": 2924
+      },
+      {
+        "key": "https://openalex.org/T12536",
+        "key_display_name": "Topological and Geometric Data Analysis",
+        "count": 2572
+      },
+      {
+        "key": "https://openalex.org/T11975",
+        "key_display_name": "Evolutionary Algorithms and Applications",
+        "count": 1416
+      },
+      {
+        "key": "https://openalex.org/T12162",
+        "key_display_name": "Cellular Automata and Applications",
+        "count": 1128
+      },
+      {
+        "key": "https://openalex.org/T11596",
+        "key_display_name": "Constraint Satisfaction and Optimization",
+        "count": 814
+      }
+    ]
+  }
+}

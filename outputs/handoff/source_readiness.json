@@ -1,0 +1,79 @@
+{
+  "developer_sha256": "071de3387787a9a3ab6cd2d4a9a09ef87f3d06dbfff8e9e95fe2c7a63f5cea9d",
+  "incomplete_developer_primary_rows": [
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF001"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF002"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF003"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF004"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF005"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF006"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF007"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF008"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF009"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF010"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF011"
+    },
+    {
+      "month": "2025-06-01",
+      "reason": "incomplete_source",
+      "technology_id": "SF012"
+    }
+  ],
+  "media_required_columns": [
+    "technology_id",
+    "month",
+    "unique_articles",
+    "distinct_sources"
+  ],
+  "media_requirement": "Count distinct normalized article URLs; same technology IDs and complete-month calendar.",
+  "monthly_rows_per_source": 288,
+  "research_counts_complete": true,
+  "research_developer_calendars_match": true,
+  "research_sha256": "bae8e92b998bb2458fb29bd2306c8f0079abbd24b74f92966c742affeaedba7e",
+  "scoring_note": "Exclude or explicitly handle developer source-incomplete rows. Never fill unknown activity with zero.",
+  "status": "awaiting_media_source",
+  "technology_count": 12
+}

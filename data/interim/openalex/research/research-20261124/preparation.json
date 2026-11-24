@@ -1,0 +1,384 @@
+{
+  "acquisition_sha256": "d48e9a8d59b10513d6b41beff6dc6243c1392ada27f46b007e13e8b97a0c9a08",
+  "aliases_sha256": "0a827f41131bb8a06ce2c5b5ee4bc5cc8e86ab640722f0be01887b5f3ed6fb5a",
+  "authorship_sources": [
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4405766390.json.gz",
+      "sha256": "1a6b6229f9ca1c2033bad3e7a9273176fa8d60d5c5bd6c43ada55ed773530c25",
+      "work_id": "https://openalex.org/W4405766390"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4417299422.json.gz",
+      "sha256": "c42d3dfa77bc6fd2c857af8f3c76850229888fa1047d2c0782ca1defc6b0ddab",
+      "work_id": "https://openalex.org/W4417299422"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4409015946.json.gz",
+      "sha256": "cf971f866e589c4f047940b85a296d65a54b63325ab096dbc51e98b883145783",
+      "work_id": "https://openalex.org/W4409015946"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4414968801.json.gz",
+      "sha256": "d823b39e52a49ad59aa1a9615e164b2cfbf5f63e915d3945a98a0fb51c18bf84",
+      "work_id": "https://openalex.org/W4414968801"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7155518926.json.gz",
+      "sha256": "f8e0912ac49eb7766fd06bd17df1265d5340965f7838fd2fcb5bcb1c74d967cf",
+      "work_id": "https://openalex.org/W7155518926"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7224930290.json.gz",
+      "sha256": "242fbab38ce5e6e54439c2bb70203403b7a049a0028b1ff88c1c08468644873d",
+      "work_id": "https://openalex.org/W7224930290"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4415110524.json.gz",
+      "sha256": "3c5557f37e725690fe734a37a802aa61d58172bbf1dc7e59465c312a848a2d0f",
+      "work_id": "https://openalex.org/W4415110524"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4417515183.json.gz",
+      "sha256": "12738bd3c805536add69d86d455e2af6acee07db0f110b587d31b22be2d0db3d",
+      "work_id": "https://openalex.org/W4417515183"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4415936194.json.gz",
+      "sha256": "094d19b76c15df4df4725890b1b93fadbe4b4d0f8c78c75cb6edb909955fec7d",
+      "work_id": "https://openalex.org/W4415936194"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416023405.json.gz",
+      "sha256": "850d7b7c37d912a7ad5dec6e8bf213e11794a3a4e7f680ff7a34be738069bf7f",
+      "work_id": "https://openalex.org/W4416023405"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7127380112.json.gz",
+      "sha256": "d6b73374bc764782c26064503e03f43e81cacdf7133ae840d067eb5c35f862c1",
+      "work_id": "https://openalex.org/W7127380112"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7128094515.json.gz",
+      "sha256": "8a325cb3f05541e409406f415c02c9ed4bd1f18f6948913787686ad0dee1e09d",
+      "work_id": "https://openalex.org/W7128094515"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7141194057.json.gz",
+      "sha256": "7cd47f45a6b9f23b5bc29c95e80be95c9ee21aac6ec78ebfb832a700b3d2b34f",
+      "work_id": "https://openalex.org/W7141194057"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7157559812.json.gz",
+      "sha256": "d2343a5fe07eb2aba7b7457ae2c8686c4c121bb33606dc12e725d731dd5c8f1e",
+      "work_id": "https://openalex.org/W7157559812"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7160331451.json.gz",
+      "sha256": "7b1ed340cc5fe6f87baeb23086c7804b3ed065a39190649f197dd3f02b07eedc",
+      "work_id": "https://openalex.org/W7160331451"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7163380451.json.gz",
+      "sha256": "5d7bfcdf008cbac7ed8d508606ae0d9f9b3f8c09c029e7da85796d5a756610a5",
+      "work_id": "https://openalex.org/W7163380451"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7167604932.json.gz",
+      "sha256": "28bd2378555b79cbd3c002737e051afdd2f079442b467168bf51208a1c9efd62",
+      "work_id": "https://openalex.org/W7167604932"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7203456069.json.gz",
+      "sha256": "22477eadf8415033838fa3ae23562c3d06f02ea9d255563deae94a414b10f4f0",
+      "work_id": "https://openalex.org/W7203456069"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7221822215.json.gz",
+      "sha256": "245ac9fc4c9e6a1e6ca5093434d60db8dc33099358cc6a415f411dbe7a2d4776",
+      "work_id": "https://openalex.org/W7221822215"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7223995980.json.gz",
+      "sha256": "96bffcc6cc4f76f775bc0a7bde73c77b6dc400440a41de980a0b076d005868ec",
+      "work_id": "https://openalex.org/W7223995980"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4410580333.json.gz",
+      "sha256": "df1e642a881ff1dfd44532496b9103cd4af8882c8d4ed55d5071708be12003fd",
+      "work_id": "https://openalex.org/W4410580333"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4405183524.json.gz",
+      "sha256": "525771b502536e20b6bcc2c0511160421ab67d5b62c3fe91e8b2a1a0d5eff70b",
+      "work_id": "https://openalex.org/W4405183524"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4407957966.json.gz",
+      "sha256": "76e011b24b7f2acc88f46bb1b8886a3da65e5bb108a22b5889f206efcb9cf3af",
+      "work_id": "https://openalex.org/W4407957966"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4408109527.json.gz",
+      "sha256": "4de707e0314b9a0f2a07ea3b876814c6ff309b09fdcc3592f0ea0b00637b1874",
+      "work_id": "https://openalex.org/W4408109527"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4410741913.json.gz",
+      "sha256": "40aee8c9a29044156dd8a80ce9214ccea91f74dc47a4e273819da55e35d648ea",
+      "work_id": "https://openalex.org/W4410741913"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4415301229.json.gz",
+      "sha256": "9fd4f324936f5883f8289c6af56bff747d65a60756e36180e1d40717e43bad55",
+      "work_id": "https://openalex.org/W4415301229"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416247101.json.gz",
+      "sha256": "26b721889b1f3f89d367701549d633e0f0fd3e4eb997cc03d2fa20f4b74c0cd7",
+      "work_id": "https://openalex.org/W4416247101"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7116702366.json.gz",
+      "sha256": "ae6a0e8d3fc6c6a8a6b1d36d257d57d1fc67e803111d6c915d5a3fcce4596d14",
+      "work_id": "https://openalex.org/W7116702366"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4417200385.json.gz",
+      "sha256": "fdcbb2ac0961c29f103a148a0498aed08da195203dbf936f7ebec881bf846001",
+      "work_id": "https://openalex.org/W4417200385"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4415029217.json.gz",
+      "sha256": "d8b341c51c127c179569c0fee549da42e7a1a19e36d1aa814d5a3da65af2e462",
+      "work_id": "https://openalex.org/W4415029217"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7164834178.json.gz",
+      "sha256": "c53af3cbe6a1dad4d34849ed061b6111f25d2a7914a70127e73e0554206e6652",
+      "work_id": "https://openalex.org/W7164834178"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7165026787.json.gz",
+      "sha256": "8356adf3e60e9578ff861d48a43f2d7fc251c55efd9df1a2c8bb5946ced69cfd",
+      "work_id": "https://openalex.org/W7165026787"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7167210079.json.gz",
+      "sha256": "d102d7b1d97f8acf00c738c1691d0ad8ecea89f04667708ae39960a8377cb8b8",
+      "work_id": "https://openalex.org/W7167210079"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416191573.json.gz",
+      "sha256": "65dfa35fd217f0581d81fccb1e3959a87685f40b2a81644d20fe79af427d06f7",
+      "work_id": "https://openalex.org/W4416191573"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4417464801.json.gz",
+      "sha256": "f8ca3a3c513f5b36ed6e67127884d4e8e7424d9fe3e75de984fe91f7b54cc5e7",
+      "work_id": "https://openalex.org/W4417464801"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4404354211.json.gz",
+      "sha256": "b61a31dd1323914fd0371dcc94894361e7e392f3459ef7471b411bf8c95200d4",
+      "work_id": "https://openalex.org/W4404354211"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4405903187.json.gz",
+      "sha256": "c2a9fba22c34b2a784323a5c825c9cf3d56aefc2ca87c82dc5d46dd4d2950959",
+      "work_id": "https://openalex.org/W4405903187"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4417228580.json.gz",
+      "sha256": "0877ddb45ad13f33aa5479124e2365f85f2e98c52a33dd3a2ec2cb75be60e3d1",
+      "work_id": "https://openalex.org/W4417228580"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4417166438.json.gz",
+      "sha256": "51e5a72348f7d1c61734597edf950bae843b1c505467a1221e5d141f05cdae7e",
+      "work_id": "https://openalex.org/W4417166438"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416063600.json.gz",
+      "sha256": "c0ced7008c858e81d999e5f23e2b23da07a9812008654d4cac7ae84e4b286b3e",
+      "work_id": "https://openalex.org/W4416063600"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416445253.json.gz",
+      "sha256": "3a4d213c87db8d7d4e0c000ddabca7190ff4ece592172770650880ab05255ecc",
+      "work_id": "https://openalex.org/W4416445253"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4417357103.json.gz",
+      "sha256": "9b8f87260236048641448451d3106f71a52d3386ed65e5bb18da35bd47a0acc6",
+      "work_id": "https://openalex.org/W4417357103"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4415109214.json.gz",
+      "sha256": "dd859c50fb9ce305cb66eff2dc02204f3771edd253f27f6faeea964e1e41b1ef",
+      "work_id": "https://openalex.org/W4415109214"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416280652.json.gz",
+      "sha256": "eba0643ce5a8d33ea150988d76f6404371c50f953a3e28958bc61dda0095901b",
+      "work_id": "https://openalex.org/W4416280652"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4415194046.json.gz",
+      "sha256": "49ddae97e0082d7acb7410b99c9043f384147c87466827a469f7f263bb7fb978",
+      "work_id": "https://openalex.org/W4415194046"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416050145.json.gz",
+      "sha256": "9624dc87d18548436ee443ba75f5e017d301aded3fbe422ccf06a495ee145f27",
+      "work_id": "https://openalex.org/W4416050145"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4415987149.json.gz",
+      "sha256": "6618350fccb2e7cebdd437fa67544380f0970b732393ce0c65fd067a280f291d",
+      "work_id": "https://openalex.org/W4415987149"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416691570.json.gz",
+      "sha256": "720517b5db9d4e1e0591c2003bd7de20afd2b51b1537b8ccb6f6ded864e4776f",
+      "work_id": "https://openalex.org/W4416691570"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4414281281.json.gz",
+      "sha256": "a849c4c4821e6c298073629f9207fd9aef9b6190950a0afd09253797447051e6",
+      "work_id": "https://openalex.org/W4414281281"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416268551.json.gz",
+      "sha256": "66778cbda75cbfafd6d394d7527358307cad839dcf93a30cf3e92667fbd54d35",
+      "work_id": "https://openalex.org/W4416268551"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4416377251.json.gz",
+      "sha256": "fb0b59f3a08549366c2340bf39bf73e8423fdbde7206dd4d1418af147be48be9",
+      "work_id": "https://openalex.org/W4416377251"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4417006854.json.gz",
+      "sha256": "9fef68d5dc1c342207681885b0fbfee75c94cb663324d04a4f3f9c43da7dbcef",
+      "work_id": "https://openalex.org/W4417006854"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7117305506.json.gz",
+      "sha256": "8c147e9e71ddd25f313202ea7eca64ccbd47b399ee956844437d9697dd158a91",
+      "work_id": "https://openalex.org/W7117305506"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7117311976.json.gz",
+      "sha256": "88fabdbcb82388ad81c22d4d4ff0d281026ee07aef484fa8aa4d4631881f563a",
+      "work_id": "https://openalex.org/W7117311976"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7119523234.json.gz",
+      "sha256": "8d9a44b8260e633220a2d1c6f9d372ef66ba4a5ec27f7d2987bf7b8cf5132bb5",
+      "work_id": "https://openalex.org/W7119523234"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7118867773.json.gz",
+      "sha256": "9d5410abcb84e5963ea7a53cc7838efd4dc4b4bf2ca9b8eff9e335a21bcb7bed",
+      "work_id": "https://openalex.org/W7118867773"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7124165156.json.gz",
+      "sha256": "6cd53160ad8d935ed32207483baf3fcb7c4c254a218b516c8110ba3ae55f212f",
+      "work_id": "https://openalex.org/W7124165156"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4406840771.json.gz",
+      "sha256": "0e9783b315596c03eeb393ff65eb731eae176d16c4006c7c0c5e0817e65b2cef",
+      "work_id": "https://openalex.org/W4406840771"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7128744620.json.gz",
+      "sha256": "881c01962b76c7c88c6f105f167794fc74538a06d76d957c79cf30bfc7994b04",
+      "work_id": "https://openalex.org/W7128744620"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7154499146.json.gz",
+      "sha256": "f42a454c491b572c9b85c98da65136383a0583c9208f43129a24892a44b9ddc7",
+      "work_id": "https://openalex.org/W7154499146"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7165385035.json.gz",
+      "sha256": "f29a76ed00a358bcc627e958164b3e4c4a9f3fb9820881c564f18e64965fd77e",
+      "work_id": "https://openalex.org/W7165385035"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7162509801.json.gz",
+      "sha256": "c115fece5cd4a9f957972d3fed59b6a73e4d2e0a474ea6a4601a48fe82d3155a",
+      "work_id": "https://openalex.org/W7162509801"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7164944187.json.gz",
+      "sha256": "d360b6174a227a1729f32fb2064fcf0505fd57f1dc2eac310155443435025ab7",
+      "work_id": "https://openalex.org/W7164944187"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7164921163.json.gz",
+      "sha256": "dbbeecd6f371d1bba2068efd15210aed4c487b0e34cd104a32198f343ad81e91",
+      "work_id": "https://openalex.org/W7164921163"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7171552453.json.gz",
+      "sha256": "5e62bc8947e5620f1dcb4e2884ce1346f880192cc531e78e96af15e3571f815a",
+      "work_id": "https://openalex.org/W7171552453"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7223063000.json.gz",
+      "sha256": "f889f51ace3d6020a84508d55c62971bcbb3ef32a4a8a16cb3134ff7c4e3db21",
+      "work_id": "https://openalex.org/W7223063000"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7223218618.json.gz",
+      "sha256": "9caf464a85ca1c77cf8156b8067ce399d312ebcf1cc37cc469793c34fee62ed8",
+      "work_id": "https://openalex.org/W7223218618"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7223417630.json.gz",
+      "sha256": "adecf6e61a8c319b558b935a00ed223a01127f0cce9ec734c444b86a510e70a1",
+      "work_id": "https://openalex.org/W7223417630"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7224751515.json.gz",
+      "sha256": "947f428ede001cd999b9102478d3f0ff2c267caf13f2d80ca76ad0a391eaf0ed",
+      "work_id": "https://openalex.org/W7224751515"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4407758949.json.gz",
+      "sha256": "e21c70faf28a59a897c3c33dc3c69a32920602568578cd9944f3e8f7a0e5e633",
+      "work_id": "https://openalex.org/W4407758949"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4415310554.json.gz",
+      "sha256": "0ae1702a43152995f7f6a0067c785e6137917c2e08c2493b81d41eb67700641b",
+      "work_id": "https://openalex.org/W4415310554"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W4415202956.json.gz",
+      "sha256": "f74364bfd998a3a4fa74f37717a76d2d65fd6caf95f2614b3f7f4f61967f3445",
+      "work_id": "https://openalex.org/W4415202956"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7128773640.json.gz",
+      "sha256": "56e877d320310f85695a2bc305739f70eeb413a5dd45a13d705c2c130c81b6f8",
+      "work_id": "https://openalex.org/W7128773640"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7141059517.json.gz",
+      "sha256": "f2a81b68813e6d2aa7ac97c3b6f4be76fe92155fd9d2444fedac2e6abca05432",
+      "work_id": "https://openalex.org/W7141059517"
+    },
+    {
+      "path": "data/bronze/openalex/research/research-20261124/full_authorships/W7162308433.json.gz",
+      "sha256": "0e39592e807fcb5428aa54373a988ffdacadc692cb948e8cacc1663b55ae323e",
+      "work_id": "https://openalex.org/W7162308433"
+    }
+  ],
+  "candidate_publications": 114157,
+  "matched_publications": 36133,
+  "resolved_truncated_authorships": 75
+}

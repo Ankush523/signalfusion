@@ -37,3 +37,15 @@ Use `outputs/tables/github/github_repo_map.csv`, `developer_monthly.csv`, and
 `archive_coverage.csv`. Two source hours are unavailable, so June 2025 primary
 metrics are null and available counts are retained in `observed_*` as lower bounds.
 The pipeline and its Silver/Gold Parquet outputs are documented in the handoff.
+
+## Research monthly data
+
+The [research handoff](docs/data/research_handoff.md) provides
+`outputs/tables/research/research_monthly.csv`: publication and distinct
+institution counts for the same 12 technologies and 24 months as GitHub.
+The 288-row table has been generated from complete OpenAlex publication snapshots.
+A broader topic comparison table and matching/data-quality audits are included.
+
+Source ownership is Ankush: GitHub/GH Archive; Madeleine: research;
+Rahul: GDELT. The media source is now the remaining input for a three-source join.
+Rahul's reference files and blank template are in `outputs/handoff/rahul/`.

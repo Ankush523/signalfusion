@@ -788,9 +788,15 @@ Do not build the dashboard before the scoring pipeline works.
 
 ## 22. Team ownership
 
+Ownership updated by Ankush on November 24, 2026. The methodology and other
+project requirements remain unchanged.
+
 ### Ankush Dutta (ad7822)
 
 Own:
+- GitHub repository identification;
+- GH Archive pipeline;
+- developer metrics;
 - PySpark integration;
 - unified monthly Gold table;
 - normalization;
@@ -807,15 +813,14 @@ Own:
 - OpenAlex discovery;
 - Top 50 topic-growth analysis;
 - candidate review;
-- GDELT pipeline;
+- OpenAlex monthly research metrics;
 - business interpretation.
 
 ### Rahul Radhakrishna (rr5324)
 
 Own:
-- GitHub repository identification;
-- GH Archive pipeline;
-- developer metrics;
+- GDELT pipeline;
+- monthly media metrics;
 - ChromaDB / alias support;
 - visualization support.
 

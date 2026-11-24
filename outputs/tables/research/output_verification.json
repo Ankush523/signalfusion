@@ -1,0 +1,9 @@
+{
+  "candidate_publications": 114157,
+  "csv_parquet_rows": 288,
+  "matched_publications": 36133,
+  "research_developer_calendar_match": true,
+  "status": "passed",
+  "unique_publication_ids": true,
+  "unmatched_publications": 78024
+}

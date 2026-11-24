@@ -1,7 +1,7 @@
 """Explicit batch commands; discovery never auto-approves a repository."""
 import argparse
 
-from signalfusion.config import load_config
+from signalfusion.config import load_config, load_research_config
 
 
 def main():
@@ -35,11 +35,19 @@ def main():
     acquisition = commands.add_parser("fetch-mirror")
     acquisition.add_argument("--repo-map", required=True)
     acquisition.add_argument("--directory", default="data/bronze/gharchive/mirror")
+    research_fetch = commands.add_parser("fetch-research")
+    research_fetch.add_argument("--run", required=True)
+    research_build = commands.add_parser("research-monthly")
+    research_build.add_argument("--acquisition", required=True)
+    research_build.add_argument("--run", required=True)
     smoke = commands.add_parser("spark-smoke")
     smoke.add_argument("--archive", help="Optionally validate a real downloaded archive")
     smoke.add_argument("--report", default="outputs/tables/github/archive_smoke.json")
     args = parser.parse_args()
-    config = load_config(args.config)
+    if args.command in ("fetch-research", "research-monthly"):
+        config = load_research_config("config/research.yml" if args.config == "config/developer.yml" else args.config)
+    else:
+        config = load_config(args.config)
     if args.command == "discover-repos":
         from signalfusion.ingest.github_repos import discover
         print(discover(config, args.run, proposed=args.proposed, resume=args.resume))
@@ -58,6 +66,9 @@ def main():
     elif args.command == "fetch-mirror":
         from signalfusion.ingest.gharchive_mirror import acquire
         print(acquire(config, args.repo_map, args.directory))
+    elif args.command == "fetch-research":
+        from signalfusion.ingest.openalex import fetch_research
+        print(fetch_research(config, args.run))
     else:
         from signalfusion.spark import session
         spark = session(config)
@@ -85,6 +96,9 @@ def main():
             elif args.command == "developer-mirror":
                 from signalfusion.transform.mirror_developer_monthly import run
                 print(run(spark, config, args.repo_map, args.mirror_directory, args.run))
+            elif args.command == "research-monthly":
+                from signalfusion.transform.research_monthly import run
+                print(run(spark, config, args.acquisition, args.run))
             else:
                 from signalfusion.transform.developer_monthly import run
                 print(run(spark, config, args.repo_map, args.coverage, args.run))
