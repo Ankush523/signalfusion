@@ -1,0 +1,304 @@
+{
+  "description": "Original supplied files copied without content changes. Dates and methodology are inferred from the supplied notebook, not independently verified against OpenAlex.",
+  "files": [
+    {
+      "original_filename": "Q1_topics.csv",
+      "source_path": "/Users/ankush/Downloads/Q1_topics.csv",
+      "repository_path": "data/bronze/openalex/madeleine/Q1_topics.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "quarterly_primary_topic_export",
+      "bytes": 225543,
+      "sha256": "091a88967a085598106ce60bd14a29e5c0ff436e2c7474f7ab4fd77c655349bd",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "quarter",
+        "papers"
+      ],
+      "rows": 4399
+    },
+    {
+      "original_filename": "Q2_topics.csv",
+      "source_path": "/Users/ankush/Downloads/Q2_topics.csv",
+      "repository_path": "data/bronze/openalex/madeleine/Q2_topics.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "quarterly_primary_topic_export",
+      "bytes": 223962,
+      "sha256": "fd6e93ed1a56d0253796f8d3e81c652af83b4000f50e0831a7761354cee2add4",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "quarter",
+        "papers"
+      ],
+      "rows": 4391
+    },
+    {
+      "original_filename": "Q3_topics.csv",
+      "source_path": "/Users/ankush/Downloads/Q3_topics.csv",
+      "repository_path": "data/bronze/openalex/madeleine/Q3_topics.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "quarterly_primary_topic_export",
+      "bytes": 224274,
+      "sha256": "79fe39eb388c2635dd3642e94d119cc5c0be615680fbf4c426e7baf896108c6c",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "quarter",
+        "papers"
+      ],
+      "rows": 4392
+    },
+    {
+      "original_filename": "Q4_topics.csv",
+      "source_path": "/Users/ankush/Downloads/Q4_topics.csv",
+      "repository_path": "data/bronze/openalex/madeleine/Q4_topics.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "quarterly_primary_topic_export",
+      "bytes": 223918,
+      "sha256": "31bf2f37464036b26a867a79dbbc3a5d7c24828554072b6a2df6dca19dce6376",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "quarter",
+        "papers"
+      ],
+      "rows": 4388
+    },
+    {
+      "original_filename": "Q5_topics.csv",
+      "source_path": "/Users/ankush/Downloads/Q5_topics.csv",
+      "repository_path": "data/bronze/openalex/madeleine/Q5_topics.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "quarterly_primary_topic_export",
+      "bytes": 225794,
+      "sha256": "dd5270f0323bc635f99489ca73ada4a9e45f9d49317c67bfdc50f68d55324348",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "quarter",
+        "papers"
+      ],
+      "rows": 4401
+    },
+    {
+      "original_filename": "Q6_topics.csv",
+      "source_path": "/Users/ankush/Downloads/Q6_topics.csv",
+      "repository_path": "data/bronze/openalex/madeleine/Q6_topics.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "quarterly_primary_topic_export",
+      "bytes": 224688,
+      "sha256": "077f8db791342891fa9fff3b5018aa507ef4c42cc8ca6a5ee0734b9a97241c17",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "quarter",
+        "papers"
+      ],
+      "rows": 4395
+    },
+    {
+      "original_filename": "Q7_topics.csv",
+      "source_path": "/Users/ankush/Downloads/Q7_topics.csv",
+      "repository_path": "data/bronze/openalex/madeleine/Q7_topics.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "quarterly_primary_topic_export",
+      "bytes": 224786,
+      "sha256": "921ce4e62f0f678ad2595a522756ee9b127ae072f35594df90f77bf3258305e1",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "quarter",
+        "papers"
+      ],
+      "rows": 4393
+    },
+    {
+      "original_filename": "Q8_topics.csv",
+      "source_path": "/Users/ankush/Downloads/Q8_topics.csv",
+      "repository_path": "data/bronze/openalex/madeleine/Q8_topics.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "quarterly_primary_topic_export",
+      "bytes": 224716,
+      "sha256": "e08bdbfbc54a5019b3bf012d8beab58f130ca73da9e9c004d91451578574033c",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "quarter",
+        "papers"
+      ],
+      "rows": 4394
+    },
+    {
+      "original_filename": "topic_metadata.csv",
+      "source_path": "/Users/ankush/Downloads/topic_metadata.csv",
+      "repository_path": "data/bronze/openalex/madeleine/topic_metadata.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "topic_metadata_export",
+      "bytes": 2217348,
+      "sha256": "f464291d4401218a41810041f29e337a3c2801c9fa55e04e027ee8647d5ee649",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "description",
+        "field",
+        "subfield",
+        "domain"
+      ],
+      "rows": 4516
+    },
+    {
+      "original_filename": "technology_topic_metadata.csv",
+      "source_path": "/Users/ankush/Downloads/technology_topic_metadata.csv",
+      "repository_path": "data/interim/openalex/madeleine/technology_topic_metadata.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "field_filtered_metadata",
+      "bytes": 1166581,
+      "sha256": "aaa79a16dbc583b603ac213b63c0496f1c530e6e4c969285f27d251798d343c4",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "description",
+        "field",
+        "subfield",
+        "domain"
+      ],
+      "rows": 2381
+    },
+    {
+      "original_filename": "all_quarterly_tech_counts.csv",
+      "source_path": "/Users/ankush/Downloads/all_quarterly_tech_counts.csv",
+      "repository_path": "data/interim/openalex/madeleine/all_quarterly_tech_counts.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "field_filtered_quarterly_counts",
+      "bytes": 9013845,
+      "sha256": "25bfef09828e71e2b4dd3768789b140f6160d185e84d3dcbefd4e16d18f07412",
+      "columns": [
+        "topic_id",
+        "topic_name",
+        "quarter",
+        "papers",
+        "field",
+        "subfield",
+        "description"
+      ],
+      "rows": 18771
+    },
+    {
+      "original_filename": "technology_topic_growth.csv",
+      "source_path": "/Users/ankush/Downloads/technology_topic_growth.csv",
+      "repository_path": "outputs/tables/openalex/madeleine/technology_topic_growth.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "supplied_growth_table",
+      "bytes": 1429813,
+      "sha256": "c5226c178fe2816c83a50ded71a4661a4810ebdb36b8fa2eba91cd1698952d0e",
+      "columns": [
+        "topic_id",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "Q7",
+        "Q8",
+        "topic_name",
+        "field",
+        "subfield",
+        "description",
+        "year1",
+        "year2",
+        "absolute_growth",
+        "growth_pct",
+        "Q5_yoy",
+        "Q6_yoy",
+        "Q7_yoy",
+        "Q8_yoy",
+        "positive_yoy_quarters"
+      ],
+      "rows": 2353
+    },
+    {
+      "original_filename": "top50_field_candidates.csv",
+      "source_path": "/Users/ankush/Downloads/top50_field_candidates.csv",
+      "repository_path": "outputs/tables/openalex/madeleine/top50_field_candidates.csv",
+      "contributor": "Madeleine Pelli",
+      "role": "supplied_top50",
+      "bytes": 29618,
+      "sha256": "f6add82705bd2125ae498f3503baa2cff19bfa7bb55d987090b4f709e003e833",
+      "columns": [
+        "rank",
+        "topic_id",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "Q7",
+        "Q8",
+        "topic_name",
+        "field",
+        "subfield",
+        "description",
+        "year1",
+        "year2",
+        "absolute_growth",
+        "growth_pct",
+        "Q5_yoy",
+        "Q6_yoy",
+        "Q7_yoy",
+        "Q8_yoy",
+        "positive_yoy_quarters"
+      ],
+      "rows": 50
+    },
+    {
+      "original_filename": "technology_review_pool (1).csv",
+      "source_path": "/Users/ankush/Downloads/technology_review_pool (1).csv",
+      "repository_path": "outputs/tables/openalex/madeleine/technology_review_pool (1).csv",
+      "contributor": "Madeleine Pelli",
+      "role": "manual_review_pool",
+      "bytes": 90251,
+      "sha256": "95d9ec4aebe035481e8a6b605cbd41106ceb9dbdcf156bc097a749ca641e9639",
+      "columns": [
+        "rank",
+        "topic_id",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "Q7",
+        "Q8",
+        "topic_name",
+        "field",
+        "subfield",
+        "description",
+        "year1",
+        "year2",
+        "absolute_growth",
+        "growth_pct",
+        "Q5_yoy",
+        "Q6_yoy",
+        "Q7_yoy",
+        "Q8_yoy",
+        "positive_yoy_quarters",
+        "is_technology",
+        "review_notes"
+      ],
+      "rows": 150
+    },
+    {
+      "original_filename": "FinalProjectMP.ipynb",
+      "source_path": "/Users/ankush/Downloads/FinalProjectMP.ipynb",
+      "repository_path": "notebooks/exploration/FinalProjectMP.ipynb",
+      "contributor": "Madeleine Pelli",
+      "role": "exploratory_notebook",
+      "bytes": 96826,
+      "sha256": "b35df4e5ae740b8ad037fff2e4bc856d08e64e6b612b86fa99f3c3c105a1fe8e",
+      "cells": 15
+    }
+  ]
+}

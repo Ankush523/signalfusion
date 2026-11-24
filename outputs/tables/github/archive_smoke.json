@@ -1,0 +1,25 @@
+{
+  "archive": "data/bronze/gharchive/2024-11-01-0.json.gz",
+  "events_by_type": {
+    "CommitCommentEvent": 93,
+    "CreateEvent": 32365,
+    "DeleteEvent": 6882,
+    "ForkEvent": 1520,
+    "GollumEvent": 252,
+    "IssueCommentEvent": 7965,
+    "IssuesEvent": 2400,
+    "MemberEvent": 425,
+    "PublicEvent": 500,
+    "PullRequestEvent": 14397,
+    "PullRequestReviewCommentEvent": 1480,
+    "PullRequestReviewEvent": 2982,
+    "PushEvent": 119355,
+    "ReleaseEvent": 1381,
+    "WatchEvent": 5572
+  },
+  "invalid_events": 0,
+  "raw_events": 197569,
+  "scope": "One-hour ingestion smoke check; not monthly technology metrics",
+  "sha256": "c91c89a137e898061552c20e4ad4c973f711a3281acbffc891b2a4265d3c8f87",
+  "status": "passed"
+}

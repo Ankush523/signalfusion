@@ -1,0 +1,77 @@
+"""Explicit batch commands; discovery never auto-approves a repository."""
+import argparse
+
+from signalfusion.config import load_config
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", default="config/developer.yml")
+    commands = parser.add_subparsers(dest="command", required=True)
+    discover = commands.add_parser("discover-repos")
+    discover.add_argument("--run", required=True)
+    discover.add_argument("--proposed", action="store_true", help="Generate review candidates from pending aliases")
+    discover.add_argument("--resume", action="store_true", help="Reuse saved search pages after an interrupted run")
+    build = commands.add_parser("build-repo-map")
+    build.add_argument("--candidates", required=True)
+    sample = commands.add_parser("review-sample")
+    sample.add_argument("--candidates", required=True)
+    sample.add_argument("--output", required=True)
+    sample.add_argument("--per-technology", type=int, default=5)
+    download = commands.add_parser("download-archive")
+    download.add_argument("--start", required=True, help="UTC hour, e.g. 2024-11-01T00:00:00")
+    download.add_argument("--end", required=True, help="Exclusive UTC end hour")
+    monthly = commands.add_parser("developer-monthly")
+    monthly.add_argument("--repo-map", required=True)
+    monthly.add_argument("--coverage", nargs="+", required=True)
+    monthly.add_argument("--run", required=True)
+    smoke = commands.add_parser("spark-smoke")
+    smoke.add_argument("--archive", help="Optionally validate a real downloaded archive")
+    smoke.add_argument("--report", default="outputs/tables/github/archive_smoke.json")
+    args = parser.parse_args()
+    config = load_config(args.config)
+    if args.command == "discover-repos":
+        from signalfusion.ingest.github_repos import discover
+        print(discover(config, args.run, proposed=args.proposed, resume=args.resume))
+    elif args.command == "build-repo-map":
+        from signalfusion.ingest.github_repos import build_reviewed_map
+        print(build_reviewed_map(config, args.candidates))
+    elif args.command == "review-sample":
+        from signalfusion.evaluation.github_review import review_sample
+        print(f"Wrote {review_sample(args.candidates, args.output, args.per_technology)} review rows")
+    elif args.command == "download-archive":
+        from signalfusion.ingest.gharchive import download
+        print(download(config, args.start, args.end))
+    else:
+        from signalfusion.spark import session
+        spark = session(config)
+        try:
+            if args.command == "spark-smoke":
+                assert spark.range(10).groupBy().sum().first()[0] == 45
+                if args.archive:
+                    from pyspark.sql import functions as F
+                    from signalfusion.transform.developer_monthly import EVENT_SCHEMA, prepare_events
+                    from signalfusion.io import sha256, write_json
+                    raw = (spark.read.schema(EVENT_SCHEMA).json(args.archive)
+                           .withColumn("source_file", F.input_file_name()).cache())
+                    count = raw.count()
+                    valid, invalid = prepare_events(raw, "2011-01-01", "2100-01-01")
+                    invalid_count = invalid.count()
+                    write_json(args.report, {"archive": args.archive, "sha256": sha256(args.archive),
+                        "raw_events": count, "invalid_events": invalid_count,
+                        "events_by_type": {r.type: r['count'] for r in valid.groupBy("type").count().collect()},
+                        "status": "passed" if count and not invalid_count else "failed",
+                        "scope": "One-hour ingestion smoke check; not monthly technology metrics"})
+                    raw.unpersist()
+                    if not count or invalid_count:
+                        raise ValueError("Archive smoke test failed; inspect report")
+                print("Spark smoke test passed")
+            else:
+                from signalfusion.transform.developer_monthly import run
+                print(run(spark, config, args.repo_map, args.coverage, args.run))
+        finally:
+            spark.stop()
+
+
+if __name__ == "__main__":
+    main()

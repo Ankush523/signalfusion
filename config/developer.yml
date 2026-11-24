@@ -1,0 +1,21 @@
+# Matches the historical window in Madeleine's supplied notebook.
+start_month: '2024-11-01'
+end_month: '2026-10-01'
+dictionary: config/technology_dictionary.csv
+repository_reviews: config/github_repository_reviews.csv
+paths:
+  github_raw: data/bronze/github
+  archive_raw: data/bronze/gharchive
+  repo_map: data/silver/github_repo_map
+  events: data/silver/github_events
+  monthly: data/gold/developer_monthly
+  outputs: outputs/tables/github
+github:
+  # Current repository metadata is retrospective; never claim historical labels.
+  max_pages: 2
+  per_page: 100
+  include_forks: false
+  request_interval_seconds: 7
+spark:
+  master: local[2]
+  shuffle_partitions: 4

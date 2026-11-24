@@ -1,0 +1,13 @@
+technology_id,canonical_name,alias,source_scope,approved,context_terms,notes
+SF001,Cellular automata,cellular automata,github,pending,,PROPOSAL ONLY. Source OpenAlex T12162; review pool rank 14. Exact computational paradigm; media may be sparse.
+SF002,Multi-agent systems,multi agent systems,github,pending,,PROPOSAL ONLY. Source OpenAlex T10456; review pool rank 25. Matches the source topic; exclude generic business agents and unrelated automation.
+SF003,Constraint programming,constraint programming,github,pending,,PROPOSAL ONLY. Source OpenAlex T11596; review pool rank 29. Narrower implementation-oriented part of constraint satisfaction; confirm research measurement scope.
+SF004,Evolutionary algorithms,evolutionary algorithms,github,pending,,PROPOSAL ONLY. Source OpenAlex T11975; review pool rank 30. Recognizable algorithm family; mature baseline rather than presumed new technology.
+SF005,Topological data analysis,topological data analysis,github,pending,,PROPOSAL ONLY. Source OpenAlex T12536; review pool rank 37. Distinct method family with specific vocabulary; avoid ambiguous acronym TDA.
+SF006,Adversarial machine learning,adversarial machine learning,github,pending,,PROPOSAL ONLY. Source OpenAlex T11689; review pool rank 42. Focus on model attacks and defenses; source also covers robustness more broadly.
+SF007,Robotic manipulation,robotic manipulation,github,pending,,PROPOSAL ONLY. Source OpenAlex T10653; review pool rank 46. Use manipulation/grasping projects rather than all robotics.
+SF008,Multimodal machine learning,multimodal machine learning,github,pending,,PROPOSAL ONLY. Source OpenAlex T11714; review pool rank 54. Topic description is vision-language focused; avoid treating all multimodal AI as equivalent.
+SF009,Explainable AI,explainable ai,github,pending,,PROPOSAL ONLY. Source OpenAlex T12026; review pool rank 56. Clear methodology and software ecosystem; omit ambiguous standalone XAI.
+SF010,Quantum computing,quantum computing,github,pending,,PROPOSAL ONLY. Source OpenAlex T10682; review pool rank 60. Clear ecosystem; broad topic needs consistent research matching.
+SF011,Topic modeling,topic modeling,github,pending,,PROPOSAL ONLY. Source OpenAlex T10028; review pool rank 65. Source description includes broad NLP; verify coherence before accepting the narrowed technology.
+SF012,Speech recognition and synthesis,speech recognition,github,pending,,PROPOSAL ONLY. Source OpenAlex T10201; review pool rank 117. Composite technology; speech synthesis alias should be added only if the same research definition is adopted.

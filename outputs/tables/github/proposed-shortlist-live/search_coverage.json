@@ -1,0 +1,86 @@
+[
+  {
+    "incomplete_results": false,
+    "query": "\"adversarial machine learning\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 473,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"cellular automata\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 9732,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"constraint programming\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 1049,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"evolutionary algorithms\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 4625,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"explainable ai\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 17687,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"multi agent systems\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 15924,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"multimodal machine learning\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 405,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"quantum computing\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 13276,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"robotic manipulation\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 1984,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"speech recognition\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 35999,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"topic modeling\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 13347,
+    "truncated": true
+  },
+  {
+    "incomplete_results": false,
+    "query": "\"topological data analysis\" in:name,description,topics fork:false",
+    "retrieved": 200,
+    "total_count": 1177,
+    "truncated": true
+  }
+]
