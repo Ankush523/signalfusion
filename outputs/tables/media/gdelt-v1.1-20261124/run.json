@@ -1,0 +1,25 @@
+{
+  "aliases_sha256": "82443b5c8f65ee53b1c9b42f6fa3153416175c12da199fd6b1a970e4ef6ac02d",
+  "articles": 3881,
+  "audit_decisions": {
+    "biological_genetics": 1,
+    "context_within_alias_only": 325,
+    "counted": 1742,
+    "missing_context": 3395,
+    "non_article_page": 27,
+    "physical_access_control": 105
+  },
+  "candidate_rows": 5670,
+  "counted_articles": 1485,
+  "dictionary_version": "1.0.0",
+  "eligible_text": "title + description (URLs never matched)",
+  "generated_at": "2026-11-25T00:54:28Z",
+  "incomplete_months": [
+    "2025-06-01",
+    "2025-07-01"
+  ],
+  "media_rules_sha256": "6429892a9bf965edca4efb8da00b966d5d7c4b63389117693f80dd2e1d4b39ef",
+  "media_rules_version": "1.1.0",
+  "monthly_rows": 264,
+  "source_table": "gdelt-bq.gdeltv2.gal"
+}

@@ -9,6 +9,7 @@ bigquery:
   project: signalfusion-515722          # Rahul's BigQuery sandbox project
   dataset: gdelt
   source_table: gdelt-bq.gdeltv2.gkg_partitioned
+  mode: gkg_title_url                   # v1: GKG page title + URL
   maximum_gb_billed: 200                # one scan of 24 months of titles+URLs is ~120 GB
   tables:
     articles: media_articles_v1
