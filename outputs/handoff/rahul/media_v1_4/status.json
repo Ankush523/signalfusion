@@ -1,0 +1,13 @@
+{
+  "current_integration_run": "strict-20261125",
+  "current_media_run": "gdelt-v1.3-20261124",
+  "normalization_version": "nfkc-casefold-alphanumeric-v1",
+  "outputs_regenerated": false,
+  "query_sha256": "9740ce2e4c6341f74e06b193294df979e5054bb1288a4c97c815786d51ead960",
+  "reason": "Raw GDELT exports and BigQuery access are unavailable locally. Existing processed exports cannot recover previously excluded candidates.",
+  "required_inputs": [
+    "candidates.csv (new Unicode-normalized extraction)",
+    "daily_coverage.csv"
+  ],
+  "status": "code_fixed_awaiting_new_raw_extraction"
+}

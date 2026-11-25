@@ -1,5 +1,13 @@
 # Media (GDELT) monthly handoff — v1.3
 
+Audit correction pending: v1.4 fixes Unicode/punctuation normalization and freezes
+raw inputs and review rules. The real extraction/rebuild has not run because raw
+exports and BigQuery access are unavailable locally. See
+`outputs/handoff/rahul/media_v1_4/README.md` for the corrected SQL and handoff.
+The v1.3 files below remain the baseline. Their historical SQL/decisions were
+produced by the pre-v1.4 code (`624503e`); current normalization code can change
+the candidate set and decisions, so use v1.4 and new run names for future builds.
+
 Owner: Rahul (GDELT/media). Step 13. Contract: `outputs/handoff/rahul/README.md`.
 
 **Authoritative table:** `outputs/tables/media/media_monthly.csv` (= run `gdelt-v1.3-20261124`).

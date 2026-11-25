@@ -17,10 +17,13 @@ Outputs (run folder under outputs/tables/media/):
 import argparse
 from collections import defaultdict
 from datetime import datetime, timezone
+from pathlib import Path
 
 from signalfusion.ingest.gdelt import load_media_config
+from signalfusion.ingest.media_snapshot import freeze_inputs, verify_inputs
 from signalfusion.io import read_csv, sha256, write_csv, write_json
 from signalfusion.matching.media import clean_text, coverage_by_month, load_rules, match_article, normalize_url
+from signalfusion.matching.media import TEXT_NORMALIZATION_VERSION
 
 MONTHLY_COLUMNS = ["technology_id", "month", "unique_articles", "distinct_sources", "coverage_status",
                    "incomplete_source_days", "observed_unique_articles", "observed_distinct_sources"]
@@ -113,27 +116,27 @@ def build_monthly(template_rows, articles, coverage):
     return out
 
 
-def main():  # pragma: no cover
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", default="config/media_v1_3.yml")
-    parser.add_argument("--run", required=True)
-    parser.add_argument("--candidates", required=True)
-    parser.add_argument("--daily-coverage", required=True)
-    args = parser.parse_args()
-    config = load_media_config(args.config)
+def run(config, candidates_path, daily_coverage_path, run_name):
+    if Path(run_name).name != run_name or run_name in ('', '.', '..'):
+        raise ValueError('Run name must be a single directory name')
+    out = config['paths']['outputs']/run_name
+    if out.exists():
+        raise ValueError(f'Media output already exists: {out}')
+    config, inputs, input_manifest = freeze_inputs(config, candidates_path, daily_coverage_path, run_name)
     rules_path = config["root"] / config["media_rules"]
     rules = load_rules(config["aliases"], rules_path)
     template = read_csv(config["template"])
     months = sorted({r["month"] for r in template})
-    coverage = coverage_by_month(months, read_csv(args.daily_coverage), config["coverage"]["min_daily_volume_ratio"])
-    candidates = read_csv(args.candidates)
+    coverage = coverage_by_month(months, read_csv(inputs['daily_coverage']['path']), config["coverage"]["min_daily_volume_ratio"])
+    candidates = read_csv(inputs['candidates']['path'])
     articles, audit = build_articles(candidates, rules, months)
     monthly = build_monthly(template, articles, coverage)
-    out = config["paths"]["outputs"] / args.run
+    verify_inputs(input_manifest)
     write_csv(out / "media_monthly.csv", monthly, MONTHLY_COLUMNS)
     write_csv(out / "media_articles.csv", articles, ARTICLE_COLUMNS)
     write_csv(out / "media_match_audit.csv", audit, AUDIT_COLUMNS)
     write_csv(out / "media_coverage.csv", coverage, COVERAGE_COLUMNS)
+    (out/'query.sql').write_text(Path(inputs['generated_query']['path']).read_text())
     reasons = defaultdict(int)
     for a in audit:
         reasons[a["reason"] or "counted"] += 1
@@ -141,6 +144,11 @@ def main():  # pragma: no cover
         "generated_at": datetime.now(timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds") + "Z",
         "dictionary_version": config["dictionary_version"],
         "media_rules_version": rules["version"],
+        "text_normalization_version": TEXT_NORMALIZATION_VERSION,
+        "input_manifest": str(input_manifest.resolve()),
+        "input_manifest_sha256": sha256(input_manifest),
+        "inputs": inputs,
+        "acquisition_verification": "Caller-supplied raw exports; generated SQL is saved, but a BigQuery execution is not independently verified.",
         "aliases_sha256": sha256(config["aliases"]),
         "media_rules_sha256": sha256(rules_path),
         "source_table": config["bigquery"]["source_table"],
@@ -152,7 +160,18 @@ def main():  # pragma: no cover
         "monthly_rows": len(monthly),
         "incomplete_months": [c["month"] for c in coverage if c["coverage_status"] != "complete"],
     })
-    print(f"wrote {out}")
+    return out
+
+
+def main():  # pragma: no cover
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--config', default='config/media_v1_4.yml')
+    parser.add_argument('--run', required=True)
+    parser.add_argument('--candidates', required=True)
+    parser.add_argument('--daily-coverage', required=True)
+    args = parser.parse_args()
+    output = run(load_media_config(args.config), args.candidates, args.daily_coverage, args.run)
+    print(f'wrote {output}')
 
 
 if __name__ == "__main__":  # pragma: no cover

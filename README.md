@@ -59,3 +59,8 @@ source. Earlier 12-technology outputs are versioned history. Steps 13 and 14 are
 complete: [the PySpark integration](docs/step_14_integration.md) produces 264 joined
 rows while preserving unknown counts for incomplete coverage. Step 15 (unified
 Parquet persistence) is next. No scoring/report stages were run.
+
+An audit found a media Unicode-normalization gap and missing raw reproduction
+inputs. Code fixes and a replayable input-snapshot workflow are implemented;
+[the v1.4 extraction handoff](outputs/handoff/rahul/media_v1_4/README.md) is ready.
+New raw exports are still required before regenerating media and joined outputs.

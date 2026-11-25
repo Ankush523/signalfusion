@@ -920,3 +920,11 @@ coverage across all three sources. See `docs/step_14_integration.md` and
 `outputs/tables/integration/strict-20261125/run.json` for reproduction and evidence.
 Step 15 (persist the unified table as Parquet) is next. No normalization, scoring,
 or later analytical stages have been performed.
+
+Post-Step-14 audit correction: media v1.4 code now normalizes Unicode and
+punctuation in both acquisition SQL and Python matching, and snapshots raw
+inputs, configuration, and review overrides with checksums. Regression tests
+pass. The corrected extraction has not run: raw GDELT exports and BigQuery
+access are unavailable locally. See `outputs/handoff/rahul/media_v1_4/README.md`
+for the prepared SQL and required exports. Authoritative media and joined data
+remain the v1.3 baseline until the new extraction is reviewed and Step 14 reruns.

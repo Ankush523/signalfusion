@@ -58,3 +58,9 @@ are not collected. Parquet storage is deliberately left to Step 15.
 The GDELT matching review remains assistant-based; independent team validation is
 Step 23. Sparse/zero matches (especially SF014/SF016/SF019) do not establish an
 absence of real-world media coverage.
+
+Following the audit, the v1.4 media normalization and raw-input snapshot fixes
+are implemented. This Step 14 output still uses the v1.3 baseline. The new media
+extraction and a fresh integration run await the raw exports described in
+`outputs/handoff/rahul/media_v1_4/README.md`. No rows were synthesized from the
+incomplete audit exports to stand in for missing raw inputs.

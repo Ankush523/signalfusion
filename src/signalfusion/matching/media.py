@@ -18,7 +18,10 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import yaml
 
-SEP = r"[\s\-_]+"
+from signalfusion.matching.github import normalize
+
+SEP = r"\s+"
+TEXT_NORMALIZATION_VERSION = 'nfkc-casefold-alphanumeric-v1'
 
 TRACKING_PARAMS = {
     "fbclid", "gclid", "dclid", "msclkid", "yclid", "igshid", "mc_cid", "mc_eid",
@@ -70,7 +73,9 @@ def normalize_url(url, publisher_rules=None):
 
 # ------------------------------------------------------------------ matching
 def phrase_regex(phrase):
-    words = [w for w in re.split(r"[\s\-_]+", phrase.lower().strip()) if w]
+    words = normalize(phrase).split()
+    if not words:
+        raise ValueError('empty media phrase')
     return r"\b" + SEP.join(re.escape(w) for w in words) + r"\b"
 
 
@@ -165,7 +170,7 @@ def match_article(title, description, rules, url_norm=""):
     decision is 'counted' or 'rejected'; reason explains rejections.
     """
     title, description = clean_text(title), clean_text(description)
-    text = f"{title} \n {description}".lower()
+    text = normalize(f"{title} \n {description}")
     by_tech = {}
     for a in rules["aliases"]:
         if not a["alias_re"].search(text):
