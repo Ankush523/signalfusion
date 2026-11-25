@@ -45,10 +45,10 @@ def build_articles(candidates, rules, months):
         month = _month(seen)
         if month not in allowed:
             continue
-        url_norm = normalize_url(row["url"])
+        url_norm = normalize_url(row["url"], rules.get("publisher_rules"))
         if not url_norm:
             continue
-        for d in match_article(row.get("title"), row.get("description"), rules):
+        for d in match_article(row.get("title"), row.get("description"), rules, url_norm):
             audit.append({"technology_id": d["technology_id"], "gdelt_seen_at": seen, "url": row["url"],
                           "url_norm": url_norm, "source": row.get("source", ""),
                           "title": clean_text(row.get("title"))[:300], "matched_aliases": d["matched_aliases"],
@@ -103,7 +103,7 @@ def build_monthly(template_rows, articles, coverage):
 
 def main():  # pragma: no cover
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", default="config/media_v1_1.yml")
+    parser.add_argument("--config", default="config/media_v1_2.yml")
     parser.add_argument("--run", required=True)
     parser.add_argument("--candidates", required=True)
     parser.add_argument("--daily-coverage", required=True)

@@ -1,0 +1,120 @@
+technology_id,title,matched_aliases,url_norm,relevant,still_counted_after_final_rules
+SF001,1D Cellular Automata Playground,cellular automata,paraschopra.github.io/1d-ca,1,true
+SF001,Visual programming is stuck on the form,cellular automaton,interjectedfuture.com/visual-programming-is-stuck-on-the-for,0,true
+SF001,Un simulador del «Juego de la vida» de Conway de código abierto y con cientos de patrones,cellular automaton,microsiervos.com/archivo/juegos-y-diversion/simulador-juego-,1,true
+SF001,Researchers scale Neural Cellular Automata to eight times higher resolution using local neural fields · Digg,cellular automata,digg.com/tech/m0qe2pbx,1,true
+SF001,Parallelizing Cellular Automata with WebGPU Compute Shaders,cellular automata,vectrx.substack.com/p/webgpu-cellular-automata,1,true
+SF001,Growing Neural Cellular Automata,cellular automata,distill.pub/2020/growing-ca,1,true
+SF001,Metaphysical Boldness,cellular automata,cjauvin.github.io/posts/metaphysical-boldness,,true
+SF001,Self-Assembly Gets Automated in Reverse of ‘Game of Life’ | Quanta Magazine,cellular automata,quantamagazine.org/self-assembly-gets-automated-in-reverse-o,1,true
+SF001,"December — Mr. Baby Paint, a flood-fill cellular automaton, and pixel-fattening · Flipso",cellular automaton,flipso.com/p/tvmiqs7si,1,true
+SF001,What Can We Learn about Engineering and Innovation from Half a Century of the Game of Life Cellular Automaton?,cellular automaton,writings.stephenwolfram.com/2025/03/what-can-we-learn-about-,1,true
+SF001,"Game Studies 0102: Sims, BattleBots, Cellular Automata, God and Go. By Celia Pearce",cellular automata,gamestudies.org/0102/pearce,1,true
+SF001,Introducing LACE â€“ A New Kind of Cellular Automata | Nova Spivack,cellular automata,novaspivack.com/science/introducing-lace-a-new-kind-of-cellu,1,true
+SF001,December — Mr. Baby Paint & accidentally discovering a new cellular automata & pixel-fattening,cellular automata,tekstien-marginaalien-keskus.aalto.fi/residenssi/heikki/blog,1,true
+SF001,"kartoffels v0.7: Cellular Automata, Statistics, 32-bit RISC-V",cellular automata,pwy.io/posts/kartoffels-v0.7,1,true
+SF001,Training Language Models via Neural Cellular Automata,cellular automata,hanseungwook.github.io/blog/nca-pre-pre-training,1,true
+SF002,Qodo 2.0 debuts multi-agent AI code review upgrade,multi agent,itbrief.news/story/qodo-2-0-debuts-multi-agent-ai-code-revie,1,true
+SF002,GlobalLogic presents test automation kit for broadband CPE and FWA products,multi agent,telecompaper.com/news/globallogic-presents-test-automation-k,,true
+SF002,Proto unveils AI-powered holographic conversational agents,multi agent,itbrief.co.nz/story/proto-unveils-ai-powered-holographic-con,0,true
+SF002,Torq Acquires Startup Revrod to Enhance AI SOC Capabilities,multi agent,govinfosecurity.com/torq-acquires-startup-revrod-to-enhance-,1,true
+SF002,"Multi-agent AI in 2025: veel nieuwe mogelijkheden, maar net zo veel cyberrisico’s",multi agent,techzine.nl/experts/security/562948/multi-agent-ai-in-2025-v,1,true
+SF002,Kore.ai Launches New-Gen Agent Platform Artemis Edition to Power Enterprise Multi-Agent AI Systems,multi agent,thefastmode.com/technology-solutions/48724-kore-ai-launches-,1,true
+SF002,"Samsung introduces Galaxy S26 as multi-agent AI platform, prices rise up to 20%",multi agent,telecompaper.com/news/samsung-introduces-galaxy-s26-as-multi,1,true
+SF002,NetRom Software presenteert de 10 belangrijkste softwaretrends voor 2026 - Computable.nl,multi agent,computable.nl/persberichten/netrom-software-presenteert-de-1,,true
+SF002,Emergence AI Debuts Autonomous Multi-Agent Orchestrator - Advancing Web Automation for Enterprise Efficiency,multi agent,tmcnet.com/usubmit/2024/12/05/10116451.htm,1,true
+SF002,Galaxy AI Expands Multi-Agent Ecosystem To Give Users More Choice and Flexibility,multi agent,sydneysun.com/news/278897599/galaxy-ai-expands-multi-agent-e,1,true
+SF002,International Business Machines (IBM): Could It Break Trillion Dollar Barrier?,multi agent;multi agent systems,finance.yahoo.com/markets/stocks/articles/international-busi,0,true
+SF002,"IGC Pharma, Inc.: IGC Pharma's AHA Agentic AI Platform Reduces Alzheimer's Data Harmonization Time by 90% in R",multi agent,finanznachrichten.de/nachrichten-2026-06/68840181-igc-pharma,1,true
+SF002,Starr Modernizes P&C and Specialty Claims with Five Sigma's AI Claims Platform and Clive,multi agent,philippinetimes.com/news/278831644/starr-modernizes-pc-and-s,,true
+SF002,Googleâ€™s Antigravity AI: Multi-Agent Tool Revolutionizes Coding,multi agent,webpronews.com/googles-antigravity-ai-multi-agent-tool-revol,1,true
+SF002,IBM Advances Enterprise AI Software Development with Multi-Agent Capabilities and Specialized Modernization Wo,multi agent,webwire.com/ViewPressRel.asp?aId=357403,1,true
+SF003,"SQL, Homomorphisms and Constraint Satisfaction Problems",constraint satisfaction;constraint satisfaction problems,philipzucker.com/sql_graph_csp,1,true
+SF003,Discovering Errors in Donald Knuth’s TAOCP,constraint satisfaction,glthr.com/discovering-errors-in-donald-knuths-taocp,1,true
+SF003,The Void Age Bootstrap Protocol: How dark factories will recalibrate when the old world collapses – NaturalNew,constraint satisfaction,naturalnews.com/2026-05-30-the-void-age-bootstrap-protocol-b,0,true
+SF003,Grappling with infinity in constraint solvers,constraint satisfaction;constraint satisfaction problems;constraint solvers,tuzz.tech/blog/grappling-with-infinity,1,true
+SF003,Clang Static Analyzer and the Z3 constraint solver,constraint solver,cambus.net/clang-static-analyzer-and-the-z3-constraint-solve,1,true
+SF003,How many Alpine packages can you install at once?,constraint solver,naff.dev/blog/all-the-packages,1,true
+SF003,Phasecraft Launches Mondrian to Apply Quantum-Enhanced Optimization Across Industries,constraint satisfaction,hpcwire.com/off-the-wire/phasecraft-launches-mondrian-to-app,1,true
+SF003,Abdul Rahman Sibahi | A Dumb Introduction to z3,constraint solvers,asibahi.github.io/thoughts/a-gentle-introduction-to-z3,1,true
+SF003,A Dumb Introduction to z3,constraint solvers,ar-ms.me/thoughts/a-gentle-introduction-to-z3,1,true
+SF003,Using Constraint Satisfaction to Optimize Item Selection for Bundles in Minecraft – Robert W,constraint satisfaction,robw.fyi/2025/10/12/using-constraint-satisfaction-to-optimiz,1,true
+SF004,"서강대학교 수학과 김종락 교수 연구팀, 유전자 알고리즘을 변형하여 133종 이상의 새로운 4진 Hermitian LCD 부호 발견",genetic algorithm,hani.co.kr/arti/economy/biznews/1227798.html,1,true
+SF004,Роботы-консультанты Chery: будущее автосалонов уже здесь?,genetic algorithm,ixbt.com/news/2025/05/03/robotykonsultanty-chery-budushee-av,0,true
+SF004,NOBLIS PATENTS GENETIC PROGRAMMING TECHNOLOGY THAT EVOLVES ITS OWN CODE TO DISCOVER NOVEL MATHEMATICAL FORMULA,genetic algorithm;genetic programming,manilatimes.net/2026/03/16/tmt-newswire/globenewswire/noblis,1,true
+SF004,Freeform Geometry Meets AI: A Leap Forward in MEMS System Design | Newswise,genetic algorithm,newswise.com/articles/freeform-geometry-meets-ai-a-leap-forw,1,true
+SF004,Self-Parking Car in 500 Lines of Code | Trekhleb,genetic algorithm,trekhleb.dev/blog/2021/self-parking-car-evolution,1,true
+SF004,"Computer, Read My Lips: Emotion Detector Developed Using a Genetic Algorithm - Innovation Toronto",genetic algorithm,innovationtoronto.com/computer-read-my-lips-emotion-detector,1,true
+SF004,How Sakana AI’s new evolutionary algorithm builds powerful AI models without expensive retraining,evolutionary algorithm,venturebeat.com/ai/how-sakana-ais-new-evolutionary-algorithm,1,true
+SF004,"PV energy forecasting based on genetic algorithms, dynamic neural network",genetic algorithms,pv-magazine.com/2025/01/31/pv-energy-forecasting-based-on-ge,1,true
+SF004,Enhancing Cyclone Separator Performance via Computational Fluid Dynamics and Intelligent Optimization: Synergi,genetic algorithms,newswise.com/articles/enhancing-cyclone-separator-performanc,1,true
+SF004,Japan’s AI-optimized wireless power design solves unstable voltage problem – NaturalNews.com,genetic algorithm,naturalnews.com/2025-08-22-japan-ai-optimized-wireless-power,1,true
+SF004,Tokyo University of Science finds 8.7 GHz magnonic crystals with AI,genetic algorithms,jp.ibtimes.com/tokyo-university-science-finds-87-ghz-magnoni,,true
+SF004,MIT CTL and Mecalux develop an AI-based simulator to optimise inventory across warehouses - India Education | ,genetic algorithm,indiaeducationdiary.in/mit-ctl-and-mecalux-develop-an-ai-bas,1,true
+SF004,Andes Technology' s AutoOpTune™ Applies Genetic Algorithms to Accelerate RISC-V Software Optimization,genetic algorithms,design-reuse.com/news/202529009-andes-technology-s-autooptun,1,true
+SF004,A Digital Darwin Adventure with Mating Melodies,genetic algorithms,hudsong.dev/digital-darwin,1,true
+SF004,Economist: Solutions for cyberattack defence can be optimised via several steps,genetic algorithms,malaysiakini.com/news/738539,,true
+SF013,New physics theory to study low-energy excitations in quantum quasicrystals,quasicrystals,phys.org/news/2025-04-physics-theory-energy-quantum-quasicry,1,true
+SF013,Tiny Works Of Art With Great Potential,quasicrystals,science20.com/news_articles/tiny_works_of_art_with_great_pot,,true
+SF013,Review: Metallographic Methods for Quasicrystals in Al-Alloys,quasicrystal;quasicrystals,azom.com/news.aspx?newsid=64949,1,true
+SF013,Rare crystal shape found to increase the strength of 3D-printed metal,quasicrystals,sciencedaily.com/releases/2025/04/250407172912.htm,1,true
+SF013,Scientists Create A New Form Of Light Matter In A Quasicrystal,quasicrystal,photonicsonline.com/doc/scientists-create-a-new-form-of-ligh,1,true
+SF013,Physicists Create New Type of Time Quasicrystal – Inside a Diamond,quasicrystal,sciencealert.com/physicists-create-new-type-of-time-quasicry,1,true
+SF013,"Whoa, Scientists Created a Radical New State Of Matter That Defies Time",quasicrystals,popularmechanics.com/science/a64231309/scientists-create-new,1,true
+SF013,"Whoa, Scientists Created a Radical New State Of Matter That Defies Time",quasicrystals,yahoo.com/news/whoa-scientists-created-radical-state-1844008,1,true
+SF013,First Quantum-Mechanical Model of Quasicrystals Reveals Why They Exist | Newswise,quasicrystals,newswise.com/articles/first-quantum-mechanical-model-of-quas,1,true
+SF013,Comprehensive database released to advance data-driven research in the field of quasicrystals,quasicrystals,phys.org/news/2024-11-comprehensive-database-advance-driven-,1,true
+SF013,Scientists Create a New Form of Light Matter in a Quasicrystal,quasicrystal,azooptics.com/News.aspx?newsid=30510,1,true
+SF013,A New Era in Materials Science: Antiferromagnetic Quasicrystals Unveiled,quasicrystal;quasicrystals,azom.com/news.aspx?newsid=64458,1,true
+SF013,Scientists create a new form of light matter in a quasicrystal,quasicrystal,phys.org/news/2025-10-scientists-quasicrystal.html,1,true
+SF013,Revolución en la física: una nueva teoría explica las excitaciones en quasicrystals cuánticos,quasicrystals,larepublica.es/2025/04/25/revolucion-en-la-fisica-una-nueva-,1,true
+SF013,Physicists dream up ‘spacetime quasicrystals’ that could underpin the universe,quasicrystals,sciencenews.org/article/spacetime-quasicrystals-universe,1,true
+SF014,"AI, robots push South Korean plant near 100% on-time delivery - UPI.com",ai planning,upi.com/Top_News/World-News/2026/06/28/ai-robots-factory-on-,1,true
+SF014,Oracle Announces AI Planning Engine and Semantic Layer to Stop Agents Misreading Business Data,ai planning,techtimes.com/articles/329524/20261027/oracle-announces-ai-p,0,true
+SF014,"Media agencies test AI planning agents, while edging toward buying tools",ai planning,biztoc.com/x/978c3233336984e9,0,true
+SF015,Role-based access control decides if AI agents can be trusted - SiliconANGLE,access control;role based access;role based access control,siliconangle.com/2026/10/30/role-based-access-control-decide,1,true
+SF015,Day 12｜RBAC 還不夠：把角色、資源與資料範圍分開 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天,role based access,ithelp.ithome.com.tw/articles/10411291,1,true
+SF015,G&L CEO Alexander Leschinsky Talks Streaming Security Attack Vectors and Best Practices in the Age of LLMs,access control,streamingmediaglobal.com/Articles/News/Featured-News/GL-CEO-,,true
+SF015,The Ultimate Guide to Identity for AI,access control,defenseone.com/assets/ultimate-guide-identity-ai/portal,1,true
+SF015,"Portnox Unleashes Fast, Frictionless, Cloud-Native ZTNA",access control,prnewswire.com/news-releases/portnox-unleashes-fast-friction,1,true
+SF015,Microsoft Entra Private Access brings conditional access to on-prem Active Directory,access control,csoonline.com/article/4041752/microsoft-entra-private-access,1,true
+SF015,"Вебінар ""Безпечний контроль доступу в корпоративній мережі завдяки Cisco ISE та підходу Zero Trust"" | Календар",access control,ko.com.ua/vebinar_bezpechnij_kontrol_dostupu_v_korporativnij,0,true
+SF015,Zero Trust World: Securing your cloud data,access control,scworld.com/resource/zero-trust-world-securing-your-cloud-da,1,true
+SF015,Snowflake to Buy Startup Natoma Focused on AI Access Control,access control,govinfosecurity.com/snowflake-to-buy-startup-natoma-focused-,1,true
+SF015,Day 28 - Gatekeeper 如何檢查 Kubernetes 資源設定 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天,access control;role based access;role based access control,ithelp.ithome.com.tw/articles/10423628,1,true
+SF015,GigaOm Radar for Data Access Governance,access control,gigaom.com/report/gigaom-radar-for-data-access-governance-4,1,true
+SF015,"Delinea Delivers Runtime Authorisation for AI Agents, the Only Platform to Enforce Policy on Actions Before Th",access control,itwire.com/business-it-news/business-intelligence/delinea-de,1,true
+SF015,"IDENTOS Launches PolicyArc, Bringing Real-Time, AI-Ready Access Control to the Enterprise",access control,intelligencer.ca/press-releases/business-wire/identos-launch,1,true
+SF015,"IDENTOS Launches PolicyArc, Bringing Real-Time, AI-Ready Access Control to the Enterprise",access control,stratfordbeaconherald.com/press-releases/business-wire/ident,1,true
+SF015,Modern Applications Outgrow Role-Based Access Control,access control;role based access;role based access control,bankinfosecurity.com/modern-applications-outgrow-role-based-,1,true
+SF016,Scaling AI Makes It Riskier,cognitive systems,cointelegraph.com/opinion/scaling-ai-makes-riskier,0,true
+SF017,Sydney drone company achieves Australian-first certification milestone - Australian Flying,safety assurance,australianflying.com.au/advanced-air-mobility/sydney-drone-c,1,true
+SF017,South Africa: Eskom's Safety Case For Koeberg Unit 2 Built On Absent And Outdated Data,safety case,allafrica.com/stories/202510100169.html,1,true
+SF017,Keysight Collaborates with the Centre for Assuring Autonomy at the University of York to Advance AI Safety Ass,safety assurance,design-reuse.com/news/202531088-keysight-collaborates-with-t,1,true
+SF017,Tesla Emails Reveal FSD Safety Case Sealed Before October EU-Wide Vote,safety case,techtimes.com/articles/323433/20260806/tesla-emails-reveal-f,1,true
+SF017,Aurora (AUR) Safety Case Earns Positive Review,safety case,finance.yahoo.com/technology/ai/articles/aurora-aur-safety-c,1,true
+SF017,DOGE is axing federal employees in charge of regulating robotaxis.,safety case,theverge.com/tesla/617230/doge-is-axing-federal-employees-in,,true
+SF017,Su-30MKI SB050 Incident Revisited: From Mid-Air Ejection Mystery to Ground Training Asset for IAF Crews - Indi,safety cases,idrw.org/su-30mki-sb050-incident-revisited-from-mid-air-ejec,0,true
+SF017,"Autonomous & Self-Driving Vehicle News: Gatik, Waymo, Uber, ACM, Helm.ai & Horizon Robotics",safety case,autoconnectedcar.com/2025/04/autonomous-self-driving-vehicle,1,true
+SF017,"Will AI Replace Truck Drivers, or Will They Become Essential AI Partners?",safety case,washingtoncitypaper.com/article/786896/will-ai-replace-truck,,true
+SF017,ResilienX Publishes White Paper Highlighting Results from FAA R&D Project to Advance BVLOS Operations,safety assurance,suasnews.com/2025/01/resilienx-publishes-white-paper-highlig,1,true
+SF017,Kodiak AI On Track For Year-End Driverless Long-Haul Launch as Safety Case Readiness Reaches 93%,safety case,manilatimes.net/2026/09/08/tmt-newswire/globenewswire/kodiak,1,true
+SF017,Carbonix achieves SAIL III drone certification - Australian Defence Magazine,safety assurance,australiandefence.com.au/news/news/carbonix-achieves-sail-ii,1,true
+SF017,"‘Malfunction 54’: 4 decades ago, Tyler physicist prevented nationwide tragedy",safety cases,kltv.com/2026/05/19/malfunction-54-4-decades-ago-tyler-physi,,true
+SF017,The Zoox Safety Case Framework - CleanTechnica,safety case,cleantechnica.com/2026/09/01/the-zoox-safety-case-framework,1,true
+SF017,UKRI-4254 Aircraft Operations Safety Case Development for British Antarctic Survey and FAAM Airborne Laborator,safety case,theconstructionindex.co.uk/tenders/view/26934,1,true
+SF018,Emerging Sub-Segments Transforming the Data Provenance Market Landscape,data provenance,openpr.com/news/4393134/emerging-sub-segments-transforming-t,0,false
+SF018,Q&A: Why data provenance is critical to AI-powered drug discovery | JD Supra,data provenance,jdsupra.com/legalnews/q-a-why-data-provenance-is-critical-to,1,true
+SF018,The Future of Bioinformatics: Scaling Interactive and Computational Workflows with Seqera,computational workflows;scientific workflows,genengnews.com/topics/omics/the-future-of-bioinformatics-sca,1,true
+SF018,Can teams of AI agents make quantum research more reliable?,scientific workflow,digitaljournal.com/article/can-teams-of-ai-agents-make-quant,1,true
+SF018,Scientists design stable enzymes for non-natural reactions with near-natural efficiency,computational workflow,phys.org/news/2025-07-scientists-stable-enzymes-natural-reac,1,true
+SF018,"Anthropic, NVIDIA Move AI Agents Deeper into Scientific Workflows -- Campus Technology",scientific workflows,campustechnology.com/articles/2026/07/01/anthropic-nvidia-mo,1,true
+SF018,Texas Tech Professors Awarded $12 Million for Data Center and AI Research | Newswise,scientific workflow,newswise.com/articles/texas-tech-professors-awarded-12-milli,,true
+SF018,Revvity launches Signals LabGistics solution to connect and orchestrate scientific workflows,scientific workflow;scientific workflows,news-medical.net/news/20261029/Revvity-launches-Signals-LabG,1,true
+SF018,Causaly and Syneos Health Partner to Raise the Scientific Intensity of Clinical Research,scientific workflows,finanznachrichten.de/nachrichten-2026-08/69342502-causaly-an,,true
+SF018,"Causaly Introduces Scientific Workflows to Turn Expert Scientific Methods into Repeatable, AI-Executed Process",scientific workflows,finanznachrichten.de/nachrichten-2026-05/68618705-causaly-in,1,true
+SF018,"After vibe coding, what is vibe physics? Anthropic's Claude can research like a grad student - The Economic Ti",scientific workflows,economictimes.indiatimes.com/tech/artificial-intelligence/af,1,true
+SF018,Machine learning powered protein engineering lab could accelerate biotech innovation,scientific workflow,digitaljournal.com/article/machine-learning-powered-protein-,1,true
+SF018,New Diffusion Modeling Approach Developed for Scientific Workflow Applications | Newswise,scientific workflow,newswise.com/articles/new-diffusion-modeling-approach-develo,1,true
+SF018,Mathematician Bartosz Naskręcki and co-authors release the Leiden Declaration calling for global guidelines on,scientific workflows,digg.com/ai/68knu7h7,,true
+SF018,Princeton researchers awarded Genesis Mission grants from Department of Energy to accelerate AI use for scient,scientific workflows,princeton.edu/news/2026/07/22/princeton-researchers-awarded-,1,true

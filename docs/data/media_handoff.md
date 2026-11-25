@@ -1,8 +1,8 @@
-# Media (GDELT) monthly handoff — v1.1
+# Media (GDELT) monthly handoff — v1.2
 
 Owner: Rahul (GDELT/media). Step 13. Contract: `outputs/handoff/rahul/README.md`.
 
-**Authoritative table:** `outputs/tables/media/media_monthly.csv` (= run `gdelt-v1.1-20261124`).
+**Authoritative table:** `outputs/tables/media/media_monthly.csv` (= run `gdelt-v1.2-20261124`).
 264 rows, same IDs and months as `outputs/handoff/rahul/media_monthly_template.csv`.
 
 ```text
@@ -10,77 +10,79 @@ technology_id,month,unique_articles,distinct_sources,coverage_status,
 incomplete_source_days,observed_unique_articles,observed_distinct_sources
 ```
 
-The first four columns are the contract. Following `developer_monthly.csv`, months with
-incomplete source coverage have **blank (unknown)** primary metrics; the observed counts
-are kept as lower bounds in `observed_*`. Zero means a complete month with no matches.
+The first four columns are the contract. As in `developer_monthly.csv`, months with
+incomplete source coverage have **blank (unknown)** primary metrics and keep observed
+lower bounds in `observed_*`. Zero means a complete month with no matching articles.
+Incomplete months: **2025-06** (16 days with <50% of median volume) and **2025-07**
+(July 1 nearly empty).
 
-## What changed from v1 (Step 13 review, Ankush, 2026-11-24)
+## Pipeline
 
-| Review item | v1 problem | v1.1 fix |
-| --- | --- | --- |
-| 1. Unrelated articles counted | URL paths (e.g. `/access-identity/access-control/`) supplied alias and context | Source is the GDELT Article List (`gdelt-bq.gdeltv2.gal`); eligibility uses **headline + description only**, URLs are never matched. Versioned exclusions for physical access control (SF015) and biological genetics (SF004); non-article pages (`… Archives`) rejected |
-| 2. Relevant multi-agent articles excluded | Context list had "artificial intelligence" but not "AI" | `config/media_rules_v1.1.yml` adds SF002 media wording (ai, llm, agentic, autonomous, model, chatbot, copilot, orchestration…). Context must still appear outside the alias phrase |
-| 3. URL normalization | All query parameters removed; trailing slash removed before parameters | `signalfusion.matching.media.normalize_url`: lowercase scheme/host only, strip www/m/amp host prefix, drop fragment, remove **only known tracking parameters** (utm_*, fbclid, gclid, ref, …) and keep the rest, remove `/amp`, remove trailing slash **last** |
-| 4. Incomplete coverage | June numeric; July marked complete | Day-level coverage: a day is incomplete if missing or below 50% of the window's median daily volume; a month is complete only if every day is. June 2025 (16 incomplete days) and July 2025 (1 day) → `incomplete_source`, primary metrics blank |
+1. **BigQuery** (`config/media_v1_2.yml`, mode `gal_candidates`): GDELT Article List
+   (`gdelt-bq.gdeltv2.gal`) rows whose **headline or description** contains an approved
+   alias → `signalfusion-515722.gdelt.media_candidates_v1_1` (5,670 rows), plus daily
+   volume → `gal_daily_coverage_v1_1`. URLs are never used for matching. SQL: `query.sql`.
+2. **Python** (`signalfusion.matching.media`, `signalfusion.transform.media_monthly_v1_1`)
+   with rules `config/media_rules_v1.2.yml` (overlay; frozen alias file v1.0.0 unchanged):
+   article eligibility → alias + context matching → exclusions → URL canonicalization →
+   one record per technology × normalized URL → monthly counts with day-level coverage.
 
-The frozen dictionary file `gdelt_aliases_v1.csv` (v1.0.0) is **unchanged**; all rule
-changes live in the versioned overlay `config/media_rules_v1.1.yml`.
+## Rules v1.2 (second Step 13 review, commit 88a8cdd)
 
-## Run folder `outputs/tables/media/gdelt-v1.1-20261124/`
-
-| File | Contents |
+| Review item | Fix |
 | --- | --- |
-| `media_monthly.csv` | Monthly table (copied to the top-level path) |
-| `media_articles.csv` | 3,881 technology × normalized-URL records; 1,485 counted, others with rejection reasons |
-| `media_match_audit.csv` | Every raw candidate × technology decision (5,595 decisions) with reason |
-| `media_coverage.csv` | Day-level coverage per month (incomplete days listed) |
-| `precision_sample_assistant_review.csv` | 15 sampled counted articles per technology with a relevance label |
-| `run.json` | Versions, file hashes, decision counts |
+| 1. Unrelated articles (AI holiday planning, bank court "assurance case") | Context terms **replaced** for SF014, SF015, SF016, SF017 with technology-specific terms (e.g. SF014: pddl/planner/robotics/heuristic search; SF017: autonomous/aviation/nuclear/ISO 26262…). Exclusions: SF014 travel/finance/permits, SF017 court/settlement/police/food safety, SF015 physical-security vendors and hardware, SF004 biology. Extra alias context for "evolutionary search", "differential evolution" |
+| 2. Non-article pages | `article_eligibility`: code hosts/registries/job boards/tender portals/event sites; URL paths for author profiles, `/company/<id>/` directories, tag/topic/channel pages, forums, jobs, suppliers, sponsored/white papers, packages, publisher book/journal pages, homepages; titles for GitHub repos, job ads, bare "Name, CEO, Company" profiles, archives; market-research releases; corporate filings (10-Q, private placements, debentures); short-title section pages |
+| 3. Duplicate Newswise URLs | `publisher_url_rules`, each verified on observed duplicate pairs: newswise.com drops `ad2f`, `aid`; news.ustv.com.tw drops `newsall`, `type`; AZoNetwork sites (azom, azooptics…) and news-medical.net compare parameter names case-insensitively. Other parameters, e.g. webwire `aId`, are kept as article IDs |
 
-`gdelt-v1-20261124/` is kept as history (headline/URL GKG matching).
+Eligibility rejections were audited; three false positives found in the audit (a blog
+post with a short title, an interview titled "Name, CEO, Company – …", a news story
+mentioning "market") are covered by regression tests.
 
-## Results (observed unique articles, 24 months)
+## Results
 
-| ID | Technology | v1 | v1.1 | Sample precision (v1.1) |
-| --- | --- | --- | --- | --- |
-| SF001 | Cellular automata | 12 | 24 | 14/15 (0.93) |
-| SF002 | Multi-agent systems | 78 | 1,026 | 12/13 (0.92) |
-| SF003 | Constraint programming | 4 | 14 | 12/13 (0.92) |
-| SF004 | Evolutionary algorithms | 27 | 41 | 11/14 (0.79) |
-| SF013 | Quasicrystalline materials | 39 | 48 | 15/15 (1.00) |
-| SF014 | AI planning | 4 | 11 | **0/11 (0.00)** |
-| SF015 | Access control systems | 450 | 251 | **8/15 (0.53)** |
-| SF016 | Cognitive computing | 2 | 20 | **4/13 (0.31)** |
-| SF017 | Safety assurance tooling | 5 | 22 | **6/14 (0.43)** |
-| SF018 | Scientific workflow systems | 3 | 28 | 11/14 (0.79) |
-| SF019 | Mathematical information retrieval | 0 | 0 | — |
+| ID | Technology | v1.1 counted | v1.2 counted | v1.1 sample precision | v1.2 sample precision |
+| --- | --- | --- | --- | --- | --- |
+| SF001 | Cellular automata | 24 | 19 | 14/15 | 13/14 |
+| SF002 | Multi-agent systems | 1,026 | 995 | 12/13 | 10/12 |
+| SF003 | Constraint programming | 14 | 10 | 12/13 | 9/10 |
+| SF004 | Evolutionary algorithms | 41 | 26 | 11/14 | 12/13 |
+| SF013 | Quasicrystalline materials | 48 | 47 | 15/15 | 14/14 |
+| SF014 | AI planning | 11 | 3 | 0/11 | 1/3 |
+| SF015 | Access control systems | 251 | 115 | 8/15 | 13/14 |
+| SF016 | Cognitive computing | 20 | 1 | 4/13 | 0/1 |
+| SF017 | Safety assurance tooling | 22 | 33 | 6/14 | 11/12 |
+| SF018 | Scientific workflow systems | 28 | 21 | 11/14 | 11/12 |
+| SF019 | Mathematical information retrieval | 0 | 0 | — | — |
 
-Precision labels are an assistant review of headlines (not independent human
-validation; Step 23 still required). Unclear items are excluded from the rate.
+Counts are observed unique articles over 24 months (incl. incomplete months).
+Precision = relevant / labelled in a random sample of up to 15 counted articles per
+technology, labelled by an assistant review of headlines (unclear items excluded). This
+is not independent human validation (Step 23 still required).
+`precision_sample_assistant_review.csv` lists every sampled headline and label.
 
-## Open issues for team decision
+## Run folder `outputs/tables/media/gdelt-v1.2-20261124/`
 
-1. **SF014 media aliases are not usable.** In news, "AI planning" means *using AI for
-   planning* (holidays, finance, permits), not automated/symbolic planning. Recommend
-   marking SF014 media as unreliable or adding a stricter rule (e.g. require pddl/planner/robot).
-2. **SF016** is dominated by one company's press releases (VERSES uses "cognitive
-   computing" in its boilerplate). **SF017** "safety case/assurance" matches court cases
-   and certifications. **SF015** still includes physical-security industry coverage
-   (market reports, door systems without the excluded words).
-3. Non-English coverage is matched by alias but context terms are English, so German
-   "KI" / French "IA" multi-agent articles are rejected (counted as `missing_context`).
-4. GAL titles/descriptions are lead text only; articles mentioning a technology only
-   deep in the body are still missed (full-text NGrams was ~4 TB, beyond the free tier).
+`media_monthly.csv`, `media_articles.csv` (3,881 records, 1,270 counted, with rejection
+reasons), `media_match_audit.csv` (every candidate × technology decision), `media_coverage.csv`,
+`precision_sample_assistant_review.csv`, `query.sql`, `run.json` (versions, hashes,
+decision counts). v1 and v1.1 run folders are kept as history.
+
+## Limitations for interpretation
+
+- **SF014 (3) and SF016 (1) have almost no qualifying news**; their media score is
+  near-zero by construction, not because the pipeline is missing data. SF019 has none.
+- SF002 dominates volume (995). Non-English multi-agent articles whose context words are
+  not English (e.g. "KI", "IA") are rejected.
+- Headline + description only: articles mentioning a technology only deep in the body
+  are missed (full-text Web NGrams ≈ 4 TB, beyond the free BigQuery tier).
 
 ## Reproduce
 
 ```bash
-python -m signalfusion.ingest.gdelt --config config/media_v1_1.yml build-sql > query.sql  # run in BigQuery
+python -m signalfusion.ingest.gdelt --config config/media_v1_2.yml build-sql > query.sql   # run in BigQuery
 # export media_candidates_v1_1 and gal_daily_coverage_v1_1 as CSV, then:
-python -m signalfusion.transform.media_monthly_v1_1 --config config/media_v1_1.yml \
-  --run gdelt-v1.1-20261124 --candidates candidates.csv --daily-coverage daily_coverage.csv
-pytest tests/test_media_pipeline.py tests/test_media_v1_1.py
+python -m signalfusion.transform.media_monthly_v1_1 --config config/media_v1_2.yml \
+  --run gdelt-v1.2-20261124 --candidates candidates.csv --daily-coverage daily_coverage.csv
+pytest tests/test_media_pipeline.py tests/test_media_v1_1.py tests/test_media_v1_2.py
 ```
-
-The exact SQL is saved as `query.sql` in the run folder. BigQuery tables:
-`signalfusion-515722.gdelt.media_candidates_v1_1`, `gal_daily_coverage_v1_1`.

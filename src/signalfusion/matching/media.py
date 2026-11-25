@@ -32,7 +32,7 @@ HOST_PREFIXES = re.compile(r"^(www\d*|m|amp|mobile)\.")
 
 
 # --------------------------------------------------------------------- URLs
-def normalize_url(url):
+def normalize_url(url, publisher_rules=None):
     """Normalize in explicit steps; returns '' for unusable input.
 
     1. strip whitespace; lowercase scheme and host only (paths can be case-sensitive);
@@ -43,6 +43,8 @@ def normalize_url(url):
     5. remove a trailing /amp or /amp.html path segment;
     6. remove trailing slashes last (after parameters are gone).
     The scheme is dropped so http/https duplicates merge.
+    7. publisher-specific rules (``publisher_rules[host]``), each verified on observed
+       duplicates: ``drop_params`` and ``lowercase_param_names``.
     """
     if not isinstance(url, str) or not url.strip():
         return ""
@@ -54,6 +56,12 @@ def normalize_url(url):
         (k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
         if k.lower() not in TRACKING_PARAMS and not k.lower().startswith(TRACKING_PREFIXES)
     ]
+    rule = (publisher_rules or {}).get(host) or {}
+    if rule.get("lowercase_param_names"):
+        params = [(k.lower(), v) for k, v in params]
+    drop = {p.lower() for p in rule.get("drop_params", [])}
+    if drop:
+        params = [(k, v) for k, v in params if k.lower() not in drop]
     query = urlencode(sorted(params))
     path = re.sub(r"/amp(\.html)?/?$", "", parts.path or "")
     path = path.rstrip("/")
@@ -83,11 +91,14 @@ def load_rules(alias_path, rules_path):
     with Path(alias_path).open(newline="", encoding="utf-8-sig") as stream:
         rows = [r for r in csv.DictReader(stream) if r["approved"].strip().lower() == "yes"]
     additions = {k: list(v) for k, v in (rules.get("context_additions") or {}).items()}
+    overrides = {k: list(v) for k, v in (rules.get("context_overrides") or {}).items()}
     alias_ctx = {k.lower(): list(v) for k, v in (rules.get("alias_context") or {}).items()}
     aliases = []
     for row in rows:
         tech, alias = row["technology_id"].strip(), row["alias"].strip().lower()
         base = [t.strip() for t in (row.get("context_terms") or "").split(";") if t.strip()]
+        if tech in overrides:
+            base = overrides[tech]
         terms = base + (additions.get(tech, []) if base else []) + alias_ctx.get(alias, [])
         aliases.append({
             "technology_id": tech, "alias": alias,
@@ -99,12 +110,48 @@ def load_rules(alias_path, rules_path):
         for tech, spec in (rules.get("exclusions") or {}).items()
     }
     non_article = [re.compile(p, re.IGNORECASE) for p in rules.get("non_article_title_patterns") or []]
+    elig = rules.get("article_eligibility") or {}
+    eligibility = {
+        "domains": (elig.get("non_news_domains") or {}).get("reason", "non_article_page"),
+        "domain_set": {d.lower() for d in (elig.get("non_news_domains") or {}).get("domains", [])},
+        "paths": [re.compile(p, re.IGNORECASE) for p in (elig.get("url_paths") or {}).get("patterns", [])],
+        "path_reason": (elig.get("url_paths") or {}).get("reason", "non_article_page"),
+        "titles": [(t["reason"], [re.compile(p, re.IGNORECASE) for p in t["patterns"]])
+                   for t in elig.get("titles") or []],
+        "section": elig.get("section_pages"),
+    }
     return {"version": rules["version"], "aliases": aliases, "exclusions": exclusions,
-            "non_article": non_article,
+            "non_article": non_article, "eligibility": eligibility,
+            "publisher_rules": {k.lower(): v for k, v in (rules.get("publisher_url_rules") or {}).items()},
             "context_outside_alias": bool(rules.get("context_outside_alias", True))}
 
 
-def match_article(title, description, rules):
+def article_ineligibility(url_norm, title, rules):
+    """Return a reason when the page is not a news article, else ''."""
+    e = rules.get("eligibility") or {}
+    title = clean_text(title)
+    host, _, rest = (url_norm or "").partition("/")
+    path = "/" + rest.split("?", 1)[0]
+    if host in e.get("domain_set", set()) or any(host.endswith("." + d) for d in e.get("domain_set", set())):
+        return e["domains"]
+    for p in e.get("paths", []):
+        if p.search(path):
+            return e["path_reason"]
+    for reason, patterns in e.get("titles", []):
+        if any(p.search(title) for p in patterns):
+            return reason
+    sec = e.get("section")
+    if sec:
+        segments = [s for s in path.split("/") if s]
+        last_tokens = len([t for t in re.split(r"[-_.]+", segments[-1]) if t]) if segments else 0
+        if (len(title.split()) <= sec["max_title_words"] and len(segments) <= sec["max_path_segments"]
+                and last_tokens <= sec.get("max_last_segment_tokens", 99)
+                and not any(ch.isdigit() for ch in path)):
+            return sec["reason"]
+    return ""
+
+
+def match_article(title, description, rules, url_norm=""):
     """Return one decision per technology whose alias occurs in title/description.
 
     decision is 'counted' or 'rejected'; reason explains rejections.
@@ -127,11 +174,12 @@ def match_article(title, description, rules):
         elif a["context_re"].search(text):
             entry["context_inside_only"] = True
     decisions = []
-    non_article = any(p.search(title) for p in rules["non_article"])
+    page_reason = ("non_article_page" if any(p.search(title) for p in rules["non_article"]) else
+                   article_ineligibility(url_norm, title, rules) if by_tech else "")
     for tech, entry in sorted(by_tech.items()):
         reason = ""
-        if non_article:
-            reason = "non_article_page"
+        if page_reason:
+            reason = page_reason
         elif not entry["context_ok"]:
             reason = "context_within_alias_only" if entry["context_inside_only"] else "missing_context"
         else:
