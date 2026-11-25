@@ -1,0 +1,19 @@
+{
+  "aliases_sha256": "82443b5c8f65ee53b1c9b42f6fa3153416175c12da199fd6b1a970e4ef6ac02d",
+  "article_matches": 1178,
+  "articles_file": "outputs/tables/media/gdelt-v1-20261124/media_articles.csv",
+  "counted_articles": 624,
+  "dictionary_version": "1.0.0",
+  "excluded_context_within_alias_only": 554,
+  "matching": "title + URL text; approved aliases; context terms outside alias; distinct normalized URLs",
+  "monthly_rows": 264,
+  "months": [
+    "2024-11-01",
+    "2026-10-01",
+    24
+  ],
+  "partial_source_months": [
+    "2025-06-01"
+  ],
+  "source_table": "gdelt-bq.gdeltv2.gkg_partitioned"
+}
