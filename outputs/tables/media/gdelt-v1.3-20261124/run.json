@@ -1,0 +1,31 @@
+{
+  "aliases_sha256": "82443b5c8f65ee53b1c9b42f6fa3153416175c12da199fd6b1a970e4ef6ac02d",
+  "articles": 3873,
+  "audit_decisions": {
+    "biological_genetics": 5,
+    "context_within_alias_only": 209,
+    "corporate_filing": 10,
+    "counted": 1428,
+    "healthcare_prior_authorization": 4,
+    "manual_review": 19,
+    "market_research_release": 126,
+    "missing_context": 2699,
+    "non_article_page": 1082,
+    "non_engineering_safety": 2,
+    "non_technical_planning": 2,
+    "physical_access_control": 28
+  },
+  "candidate_rows": 5670,
+  "counted_articles": 1247,
+  "dictionary_version": "1.0.0",
+  "eligible_text": "title + description (URLs never matched)",
+  "generated_at": "2026-11-25T01:14:28Z",
+  "incomplete_months": [
+    "2025-06-01",
+    "2025-07-01"
+  ],
+  "media_rules_sha256": "10135774204db732a9c49cb84b7f6327552f50296a8a1468dff2dbd9755f241f",
+  "media_rules_version": "1.3.0",
+  "monthly_rows": 264,
+  "source_table": "gdelt-bq.gdeltv2.gal"
+}

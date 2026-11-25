@@ -1,8 +1,8 @@
-# Media (GDELT) monthly handoff — v1.2
+# Media (GDELT) monthly handoff — v1.3
 
 Owner: Rahul (GDELT/media). Step 13. Contract: `outputs/handoff/rahul/README.md`.
 
-**Authoritative table:** `outputs/tables/media/media_monthly.csv` (= run `gdelt-v1.2-20261124`).
+**Authoritative table:** `outputs/tables/media/media_monthly.csv` (= run `gdelt-v1.3-20261124`).
 264 rows, same IDs and months as `outputs/handoff/rahul/media_monthly_template.csv`.
 
 ```text
@@ -27,7 +27,22 @@ Incomplete months: **2025-06** (16 days with <50% of median volume) and **2025-0
    article eligibility → alias + context matching → exclusions → URL canonicalization →
    one record per technology × normalized URL → monthly counts with day-level coverage.
 
-## Rules v1.2 (second Step 13 review, commit 88a8cdd)
+## v1.3 (third Step 13 review, commit 51656ec)
+
+Rules `config/media_rules_v1.3.yml` + reviewed decisions `config/media_review_overrides_v1.3.csv`.
+
+| Review item | Fix |
+| --- | --- |
+| 1. Physical-security exclusions rejected software articles ("lock", "credentials", "installation", "perimeter") | SF015 exclusions are now physical-security **phrases** (door lock, card reader, video surveillance, building access, construction site, …) and physical-access vendors only. All 28 v1.2 physical rejections were re-reviewed: 7 software articles restored (Descope Agentic Identity Hub, Okta "lock down AI agents", AWS least-privilege, Postman exposure, enterprise IAM, privileged access ×2); the rest stay rejected. Added venue/event terms (matchday, stadium, accreditation) and a healthcare `prior authorization` exclusion found in the full review |
+| 2. SF014/SF016 acknowledged false matches | The four flagged records were reviewed: SF014 media-agency planning and Oracle business-planning engine → rejected (also covered by new SF014 exclusions: media/advertising/business planning); SF014 HD Hyundai AI production planning with robots → kept; SF016 crypto-outlet opinion piece → rejected |
+| Beyond the review | **Every** counted SF014–SF017 article was reviewed (`full_review_SF014_SF017_counted.csv`): 119 relevant, 10 borderline-relevant, 0 irrelevant after corrections. 19 record-level decisions are recorded with reason, reviewer and evidence in the overrides file; the pipeline fails if an override does not match a candidate. `decision_changes_vs_v1.2.csv` lists all 40 decision changes |
+
+Resulting counts (observed unique articles, 24 months): SF001 19 · SF002 995 · SF003 10 ·
+SF004 26 · SF013 47 · **SF014 1** · **SF015 102** · **SF016 0** · **SF017 26** · SF018 21 · SF019 0.
+SF001–SF004, SF013 and SF018 decisions are unchanged from v1.2 (their sample precision
+is in `precision_sample_v1.2_unchanged_techs.csv`).
+
+## Rules v1.2 (second Step 13 review, commit 88a8cdd) — history
 
 | Review item | Fix |
 | --- | --- |
@@ -70,7 +85,7 @@ decision counts). v1 and v1.1 run folders are kept as history.
 
 ## Limitations for interpretation
 
-- **SF014 (3) and SF016 (1) have almost no qualifying news**; their media score is
+- **SF014 (1) and SF016 (0) have almost no qualifying news**; their media score is
   near-zero by construction, not because the pipeline is missing data. SF019 has none.
 - SF002 dominates volume (995). Non-English multi-agent articles whose context words are
   not English (e.g. "KI", "IA") are rejected.
@@ -80,9 +95,9 @@ decision counts). v1 and v1.1 run folders are kept as history.
 ## Reproduce
 
 ```bash
-python -m signalfusion.ingest.gdelt --config config/media_v1_2.yml build-sql > query.sql   # run in BigQuery
+python -m signalfusion.ingest.gdelt --config config/media_v1_3.yml build-sql > query.sql   # run in BigQuery
 # export media_candidates_v1_1 and gal_daily_coverage_v1_1 as CSV, then:
-python -m signalfusion.transform.media_monthly_v1_1 --config config/media_v1_2.yml \
-  --run gdelt-v1.2-20261124 --candidates candidates.csv --daily-coverage daily_coverage.csv
-pytest tests/test_media_pipeline.py tests/test_media_v1_1.py tests/test_media_v1_2.py
+python -m signalfusion.transform.media_monthly_v1_1 --config config/media_v1_3.yml \
+  --run gdelt-v1.3-20261124 --candidates candidates.csv --daily-coverage daily_coverage.csv
+pytest tests/test_media_pipeline.py tests/test_media_v1_1.py tests/test_media_v1_2.py tests/test_media_v1_3.py
 ```

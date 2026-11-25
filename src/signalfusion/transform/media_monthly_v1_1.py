@@ -25,7 +25,7 @@ from signalfusion.matching.media import clean_text, coverage_by_month, load_rule
 MONTHLY_COLUMNS = ["technology_id", "month", "unique_articles", "distinct_sources", "coverage_status",
                    "incomplete_source_days", "observed_unique_articles", "observed_distinct_sources"]
 ARTICLE_COLUMNS = ["technology_id", "month", "first_seen_at", "url_norm", "url", "source", "outlet", "lang",
-                   "title", "matched_aliases", "counted", "reasons", "raw_rows"]
+                   "title", "matched_aliases", "counted", "reasons", "review_note", "raw_rows"]
 AUDIT_COLUMNS = ["technology_id", "gdelt_seen_at", "url", "url_norm", "source", "title", "matched_aliases",
                  "decision", "reason"]
 COVERAGE_COLUMNS = ["month", "calendar_days", "days_with_data", "low_volume_days", "incomplete_source_days",
@@ -72,9 +72,21 @@ def build_articles(candidates, rules, months):
                 art["counted"] = True
             else:
                 art["reasons"].add(d["reason"])
+    for (tech, url_norm), ov in (rules.get("overrides") or {}).items():
+        art = articles.get((tech, url_norm))
+        if art is None:
+            raise ValueError(f"review override does not match any candidate: {tech} {url_norm}")
+        art["counted"] = ov["decision"] == "counted"
+        art["reasons"] = set() if art["counted"] else {"manual_review"}
+        art["review_note"] = ov["reason"]
+        audit.append({"technology_id": tech, "gdelt_seen_at": art["first_seen_at"], "url": art["url"],
+                      "url_norm": url_norm, "source": art["source"], "title": art["title"],
+                      "matched_aliases": ";".join(sorted(art["aliases"])),
+                      "decision": ov["decision"], "reason": "manual_review"})
     rows = []
     for art in sorted(articles.values(), key=lambda a: (a["technology_id"], a["first_seen_at"], a["url_norm"])):
-        rows.append(dict(art, matched_aliases=";".join(sorted(art["aliases"])),
+        rows.append(dict(art, review_note=art.get("review_note", ""),
+                         matched_aliases=";".join(sorted(art["aliases"])),
                          counted=str(art["counted"]).lower(),
                          reasons="" if art["counted"] else ";".join(sorted(art["reasons"]))))
     return rows, audit
@@ -103,7 +115,7 @@ def build_monthly(template_rows, articles, coverage):
 
 def main():  # pragma: no cover
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", default="config/media_v1_2.yml")
+    parser.add_argument("--config", default="config/media_v1_3.yml")
     parser.add_argument("--run", required=True)
     parser.add_argument("--candidates", required=True)
     parser.add_argument("--daily-coverage", required=True)

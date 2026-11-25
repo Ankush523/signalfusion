@@ -105,10 +105,10 @@ def load_rules(alias_path, rules_path):
             "alias_re": re.compile(phrase_regex(alias)),
             "context_re": terms_regex(terms),
         })
-    exclusions = {
-        tech: {"reason": spec["reason"], "re": terms_regex(spec["terms"])}
-        for tech, spec in (rules.get("exclusions") or {}).items()
-    }
+    exclusions = {}
+    for key, spec in (rules.get("exclusions") or {}).items():
+        tech = spec.get("technology_id", key)
+        exclusions.setdefault(tech, []).append({"reason": spec["reason"], "re": terms_regex(spec["terms"])})
     non_article = [re.compile(p, re.IGNORECASE) for p in rules.get("non_article_title_patterns") or []]
     elig = rules.get("article_eligibility") or {}
     eligibility = {
@@ -120,8 +120,16 @@ def load_rules(alias_path, rules_path):
                    for t in elig.get("titles") or []],
         "section": elig.get("section_pages"),
     }
+    overrides = {}
+    if rules.get("review_overrides"):
+        root = Path(rules_path).resolve().parent.parent
+        with (root / rules["review_overrides"]).open(newline="", encoding="utf-8-sig") as stream:
+            for row in csv.DictReader(stream):
+                if row["decision"] not in ("counted", "rejected"):
+                    raise ValueError(f"bad override decision: {row}")
+                overrides[(row["technology_id"], row["url_norm"])] = row
     return {"version": rules["version"], "aliases": aliases, "exclusions": exclusions,
-            "non_article": non_article, "eligibility": eligibility,
+            "non_article": non_article, "eligibility": eligibility, "overrides": overrides,
             "publisher_rules": {k.lower(): v for k, v in (rules.get("publisher_url_rules") or {}).items()},
             "context_outside_alias": bool(rules.get("context_outside_alias", True))}
 
@@ -183,9 +191,10 @@ def match_article(title, description, rules, url_norm=""):
         elif not entry["context_ok"]:
             reason = "context_within_alias_only" if entry["context_inside_only"] else "missing_context"
         else:
-            excl = rules["exclusions"].get(tech)
-            if excl and excl["re"] and excl["re"].search(text):
-                reason = excl["reason"]
+            for excl in rules["exclusions"].get(tech, []):
+                if excl["re"] and excl["re"].search(text):
+                    reason = excl["reason"]
+                    break
         decisions.append({"technology_id": tech, "matched_aliases": ";".join(sorted(entry["aliases"])),
                           "decision": "rejected" if reason else "counted", "reason": reason})
     return decisions
