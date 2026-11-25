@@ -47,14 +47,15 @@ The 264-row table has been generated from complete OpenAlex publication snapshot
 A broader topic comparison table and matching/data-quality audits are included.
 
 Source ownership is Ankush: GitHub/GH Archive; Madeleine: research;
-Rahul: GDELT. The media source is now the remaining input for a three-source join.
-Rahul's reference files and blank template are in `outputs/handoff/rahul/`.
+Rahul: GDELT. The reviewed [media handoff](docs/data/media_handoff.md) now provides
+the third monthly source, using rules v1.3 and documented review decisions.
 
 ## Frozen initial pipeline
 
 [Steps 1–12](docs/steps_1_12.md) are implemented with a strict global Top 50
 shortlist, real SentenceTransformer/Chroma alias discovery, and dictionary v1.0.0.
 The current scope is 11 technologies, 47 repositories, and 264 rows per monthly
-source. Earlier 12-technology outputs are versioned history. Step 13 waits for
-Rahul’s GDELT data using `outputs/handoff/rahul/`. The known June 2025 developer
-source gap remains explicitly unknown. No later scoring/report stages were run.
+source. Earlier 12-technology outputs are versioned history. Steps 13 and 14 are
+complete: [the PySpark integration](docs/step_14_integration.md) produces 264 joined
+rows while preserving unknown counts for incomplete coverage. Step 15 (unified
+Parquet persistence) is next. No scoring/report stages were run.

@@ -910,5 +910,13 @@ See `docs/steps_1_12.md` and `outputs/handoff/steps_1_12_status.json` for eviden
 source limitations, and reproduction. Reviews here are assistant qualitative
 reviews; independent team validation and Step 23 are not claimed complete.
 June 2025 developer counts remain source-incomplete because two original archive
-hours are unavailable. Step 13 waits for Rahul's GDELT data using the updated
-handoff. Steps 13 onward have not been performed.
+hours are unavailable. Step 13 is complete with Rahul's reviewed GDELT v1.3
+delivery; media primary counts remain unknown for June and July 2025.
+
+Step 14 is complete: the three monthly CSVs have been joined with PySpark into
+264 unique technology-month rows, preserving source coverage, observed lower
+bounds, and optional-metric warnings. There are 242 rows with complete primary
+coverage across all three sources. See `docs/step_14_integration.md` and
+`outputs/tables/integration/strict-20261125/run.json` for reproduction and evidence.
+Step 15 (persist the unified table as Parquet) is next. No normalization, scoring,
+or later analytical stages have been performed.
