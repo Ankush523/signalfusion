@@ -9,10 +9,14 @@
   "last_completed_step": 22,
   "media_run": "outputs/tables/media/gdelt-v1.4-20261201",
   "monthly_rows": 264,
+  "next_action": "Resolve Step 23 matching and temporal-validity findings before definitive case studies.",
   "next_step": 23,
   "normalization_bounds": "outputs/tables/analytics/momentum-20261201-v2/normalization_bounds.json",
   "scores_parquet": "data/gold/technology_scores/momentum-20261201-v2",
+  "step23_assistant_review_complete": true,
+  "step23_review_run": "outputs/tables/validation/step23-20261201",
+  "step23_status": "assistant_review_completed_needs_remediation",
   "team_review": "outputs/handoff/step23_review",
   "technology_count": 11,
-  "updated_at": "2026-12-01T19:37:40.549268+00:00"
+  "updated_at": "2026-12-01T20:01:20.190569+00:00"
 }

@@ -1,0 +1,12 @@
+{
+  "interpretation": "Retrospective descriptive diagnostics; source validation findings have not been applied to baseline metrics.",
+  "plot_sha256": "7ccb4b1f07a2494873634f85d63afc870ad9d1c15ad78589acc82ad7da034f36",
+  "scores_sha256": "5eaac66b99224e3d8d699aed63af3c94913d9666b997bd081690af3bcfb842d9",
+  "technology_ids": [
+    "SF002",
+    "SF004",
+    "SF015",
+    "SF018",
+    "SF019"
+  ]
+}

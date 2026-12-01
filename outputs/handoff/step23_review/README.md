@@ -1,5 +1,12 @@
 # Step 23 — independent team review required
 
+An assistant review of these same 198 records is now recorded separately in
+`outputs/tables/validation/step23-20261201/REPORT.md`. It found five incorrect
+counted media matches, 13 missed-relevant research records in the excluded spot
+check, and unresolved scope/temporal questions. Baseline data are unchanged.
+These original queues remain unlabeled for independent human review; assistant
+labels have not been presented as independent team decisions.
+
 The computational pipeline is complete through Step 22. These queues contain
 unlabeled source records; no independent validation or precision is claimed yet.
 

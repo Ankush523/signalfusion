@@ -1,0 +1,13 @@
+source,technology_id,sampled_matches,correct,incorrect,unclear,pending,sample_precision_excluding_unclear,confirmed_correct_fraction_all_sampled,decided_fraction,unmatched_spot_checks,unmatched_correctly_excluded,unmatched_confirmed_missed_relevant,unmatched_unclear
+media,ALL,41,32,5,4,0,0.8648648648648649,0.7804878048780488,0.9024390243902439,0,0,0,0
+media,SF001,5,4,1,0,0,0.8,0.8,1.0,0,0,0,0
+media,SF002,5,5,0,0,0,1.0,1.0,1.0,0,0,0,0
+media,SF003,5,4,1,0,0,0.8,0.8,1.0,0,0,0,0
+media,SF004,5,5,0,0,0,1.0,1.0,1.0,0,0,0,0
+media,SF013,5,5,0,0,0,1.0,1.0,1.0,0,0,0,0
+media,SF014,1,1,0,0,0,1.0,1.0,1.0,0,0,0,0
+media,SF015,5,5,0,0,0,1.0,1.0,1.0,0,0,0,0
+media,SF016,0,0,0,0,0,,,,0,0,0,0
+media,SF017,5,1,1,3,0,0.5,0.2,0.4,0,0,0,0
+media,SF018,5,2,2,1,0,0.5,0.4,0.8,0,0,0,0
+media,SF019,0,0,0,0,0,,,,0,0,0,0

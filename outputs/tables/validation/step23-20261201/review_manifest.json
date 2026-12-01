@@ -1,0 +1,17 @@
+{
+  "independent_human_validation_complete": false,
+  "label_rubric": "Semantic relevance to the frozen canonical technology; scientific truth and temporal fidelity are evaluated separately, not presumed.",
+  "queued_file_sha256": {
+    "github": "f7a72ea5b301875e7a4084e43f2669f5916175e0f747bc2160afe94744bc946f",
+    "media": "9c3ceaf6fd8f61b0b1c79a366c2ccb0199c72b1c2d17120516ef5626c4208e72",
+    "research": "2684db15b510f0486a6a7a422a453838f640e8d497aa3370b3c6a9f0a4cfcba2"
+  },
+  "queued_records_reviewed": 198,
+  "reviewed_at": "2026-12-01T19:54:26.234511+00:00",
+  "reviewed_file_sha256": {
+    "github": "a12e3b65d74842c86d7667d579bddeeaff312950aebb34f60bb33d901462d52f",
+    "media": "7c87334deb648939a79c28307851b28a286506a7fb53a837a2623caa4b4e8e77",
+    "research": "16429258d335e2da643373175da63b74f6512687c4e7628e125a35cae35a224d"
+  },
+  "reviewer_type": "assistant"
+}

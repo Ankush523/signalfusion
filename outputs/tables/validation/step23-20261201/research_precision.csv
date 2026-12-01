@@ -1,0 +1,13 @@
+source,technology_id,sampled_matches,correct,incorrect,unclear,pending,sample_precision_excluding_unclear,confirmed_correct_fraction_all_sampled,decided_fraction,unmatched_spot_checks,unmatched_correctly_excluded,unmatched_confirmed_missed_relevant,unmatched_unclear
+research,ALL,55,52,0,3,0,1.0,0.9454545454545454,0.9454545454545454,55,28,13,14
+research,SF001,5,5,0,0,0,1.0,1.0,1.0,5,0,1,4
+research,SF002,5,5,0,0,0,1.0,1.0,1.0,5,1,2,2
+research,SF003,5,5,0,0,0,1.0,1.0,1.0,5,0,4,1
+research,SF004,5,5,0,0,0,1.0,1.0,1.0,5,3,1,1
+research,SF013,5,3,0,2,0,1.0,0.6,0.6,5,4,0,1
+research,SF014,5,5,0,0,0,1.0,1.0,1.0,5,3,2,0
+research,SF015,5,5,0,0,0,1.0,1.0,1.0,5,2,2,1
+research,SF016,5,4,0,1,0,1.0,0.8,0.8,5,2,1,2
+research,SF017,5,5,0,0,0,1.0,1.0,1.0,5,4,0,1
+research,SF018,5,5,0,0,0,1.0,1.0,1.0,5,4,0,1
+research,SF019,5,5,0,0,0,1.0,1.0,1.0,5,5,0,0

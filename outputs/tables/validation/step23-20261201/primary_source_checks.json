@@ -1,0 +1,68 @@
+{
+  "access_limitations": [
+    "JD Supra drug-discovery provenance page returned a bot/JavaScript challenge; retained unclear rather than guessed."
+  ],
+  "github": [
+    {
+      "blob_sha": "042b9df197a220ec7072a116d694cd497ec332ad",
+      "finding": "README confirms multi-agent application framework; current archival state is not used as a historical exclusion.",
+      "path": "README.md",
+      "repository": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen/blob/main/README.md"
+    },
+    {
+      "blob_sha": "fc5acdb42c0fff95defb6f63ab20283640b44661",
+      "finding": "3D quasicrystal generation with engineering/material application context, not decorative tiling only.",
+      "path": "README.md",
+      "repository": "leap71/LEAP71_QuasiCrystals",
+      "url": "https://github.com/leap71/LEAP71_QuasiCrystals/blob/main/README.md"
+    },
+    {
+      "blob_sha": "a3c47ed280e28bbab5f57b13d1bc78cb46b335a0",
+      "finding": "Localization defines mathematical search-engine integration and equation-query features.",
+      "path": "i18n/en.json",
+      "repository": "wikimedia/mediawiki-extensions-MathSearch",
+      "url": "https://github.com/wikimedia/mediawiki-extensions-MathSearch/blob/master/i18n/en.json"
+    }
+  ],
+  "review_date": "2026-12-01",
+  "scope": "Selected ambiguous records only; other labels use frozen metadata/title/abstract/lead-text evidence.",
+  "web": [
+    {
+      "finding": "Full primary text meaningfully discusses the CellPond cellular-automaton language and virtual machine; more than an incidental headline keyword.",
+      "url": "https://interjectedfuture.com/visual-programming-is-stuck-on-the-form/"
+    },
+    {
+      "finding": "Primary page is an interactive simulator/playground, not a news/editorial article.",
+      "url": "https://paraschopra.github.io/1d-ca/"
+    },
+    {
+      "finding": "Primary essay substantively explains lattice-gas cellular automata and physical modeling; classify as opinion/blog coverage, not mainstream reporting.",
+      "url": "https://cjauvin.github.io/posts/metaphysical-boldness/"
+    },
+    {
+      "finding": "Book-promotion scenario uses constraint satisfaction as a generic survival objective, not identifiable constraint-programming/solver coverage.",
+      "url": "https://www.naturalnews.com/2026-05-30-the-void-age-bootstrap-protocol-by-daniel-lee.html"
+    },
+    {
+      "finding": "Technical article implements genetic-algorithm car control; publisher date is 2021, requiring separate temporal-metric review.",
+      "url": "https://trekhleb.dev/blog/2021/self-parking-car-evolution/"
+    },
+    {
+      "finding": "Primary page is a dated sponsored technical interview about cloud access controls; sponsorship is a source-type caveat.",
+      "url": "https://www.scworld.com/resource/zero-trust-world-securing-your-cloud-data"
+    },
+    {
+      "finding": "Primary page advertises a paid training workshop/event, not an individual news article.",
+      "url": "https://www.halldale.com/aviation_digital_safety_assurance"
+    },
+    {
+      "finding": "Article audits provenance quality of clinical datasets; it does not cover a scientific workflow-management or provenance software system.",
+      "url": "https://www.news-medical.net/news/20260714/Unreliable-datasets-are-shaping-clinical-prediction-models.aspx"
+    },
+    {
+      "finding": "General-purpose LLM-assisted physics work is reported, without an identifiable scientific workflow manager/provenance system.",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/after-vibe-coding-what-is-vibe-physics-anthropics-claude-can-research-like-a-grad-student/articleshow/129780914.cms"
+    }
+  ]
+}

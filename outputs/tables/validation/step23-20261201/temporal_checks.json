@@ -1,0 +1,7 @@
+{
+  "counted_after_first_month_but_assigned_earlier": [],
+  "counted_matches_checked": 1258,
+  "flagged_examples": 3,
+  "media_month_definition": "Earliest GDELT match/detection within the frozen window, not independently verified publisher publication month.",
+  "publication_date_validity_established": false
+}

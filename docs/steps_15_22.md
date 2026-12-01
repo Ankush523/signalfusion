@@ -143,6 +143,12 @@ threshold/as-of month, lag range, minimum valid pairs, and Spark settings.
 
 ## Next: Step 23
 
+Update: the assistant source/analytical review has been performed and is
+documented in `outputs/tables/validation/step23-20261201/REPORT.md`. Matching and
+temporal-validity findings remain open; these baseline results are not approved
+as independently validated scientific conclusions. The queues below are still
+available for independent human review.
+
 `outputs/handoff/step23_review/` contains 110 research review records (55 matched,
 55 unmatched spot checks), all 47 repository mappings, and 41 matched media
 records. Decisions are intentionally blank for independent team review. The

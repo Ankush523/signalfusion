@@ -75,5 +75,10 @@ and outputs. All 101 tests pass; independent numerical checks reproduce the resu
 The October 2026 ranking has six technologies above TMI 30, of which only Access
 control systems has positive three-month change. Diagnostic plots are available.
 Results are retrospective and exploratory, not causal or forecasting evidence.
-Step 23 independent matching validation is next; [review queues](outputs/handoff/step23_review/README.md)
-are ready. Case studies, the benchmark, final figures, report and presentation remain.
+The [Step 23 assistant review](outputs/tables/validation/step23-20261201/REPORT.md)
+has now reviewed 198 records and five analytical examples. It found five media
+false positives, 13 relevant research exclusions in the spot check, and scope/
+timing questions. Those findings require remediation; the active scores remain
+the pre-correction baseline. All 104 tests pass. Independent human/team review
+is still outstanding; its [queues](outputs/handoff/step23_review/README.md) are
+preserved. Case studies, benchmarking, final figures, report and presentation remain.

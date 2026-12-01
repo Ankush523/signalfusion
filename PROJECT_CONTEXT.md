@@ -927,8 +927,20 @@ The ranking uses TMI >=30 exactly as planned: six technologies qualify, but only
 Access control systems has a positive current three-month change. Negative changes
 are retained in rank order, not described as acceleration.
 
-Step 23 is next. Independent team matching review is not claimed complete;
-unlabeled research/repository/media queues are in `outputs/handoff/step23_review/`.
+Step 23 assistant review has been performed and has open findings. All 198
+queued records were reviewed: 52/55 counted research matches supported with
+three unclear, 47/47 repository mappings supported, and 32/41 media matches
+supported with five incorrect and four unclear. A separate 55-record excluded
+research spot check found 13 semantically relevant misses; this is not a recall
+estimate. Timing/genre anomalies were also flagged. Five technologies have
+reviewed R/D/M/TMI/Hype Gap validation plots. All 104 current tests pass.
+
+See `outputs/tables/validation/step23-20261201/REPORT.md` for label provenance,
+precision denominators, exact proposed media exclusions and follow-up work.
+The dictionary, active source tables and baseline analytics remain unchanged;
+confirmed matching errors and temporal-validity questions need remediation
+before definitive case-study/report conclusions. Independent human/team review
+is not claimed complete; its queues remain in `outputs/handoff/step23_review/`.
 Full-window technology selection/calibration and current source metadata make
 this a retrospective analysis, not prospective prediction or causal evidence.
 Steps 24–28 (case studies, benchmark, final figures, report, presentation) remain.

@@ -1,0 +1,13 @@
+source,technology_id,sampled_matches,correct,incorrect,unclear,pending,sample_precision_excluding_unclear,confirmed_correct_fraction_all_sampled,decided_fraction,unmatched_spot_checks,unmatched_correctly_excluded,unmatched_confirmed_missed_relevant,unmatched_unclear
+github,ALL,47,47,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF001,4,4,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF002,5,5,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF003,5,5,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF004,5,5,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF013,4,4,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF014,4,4,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF015,4,4,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF016,4,4,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF017,4,4,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF018,4,4,0,0,0,1.0,1.0,1.0,0,0,0,0
+github,SF019,4,4,0,0,0,1.0,1.0,1.0,0,0,0,0
