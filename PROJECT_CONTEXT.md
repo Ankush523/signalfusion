@@ -957,6 +957,29 @@ checks, not remediation or independent validation. All five figures were inspect
 107 tests pass. Configuration and generator are `config/case_studies.yml` and
 `src/signalfusion/evaluation/case_studies.py`.
 
-Steps 25–28 (benchmark, final figures, report, presentation) remain. Step 25 can
-proceed computationally; final scientific conclusions still require resolving
-Step 23 findings and completing independent team review.
+Steps 25–28 have review deliverables, recorded in `docs/steps_25_28.md`:
+
+- Step 25: `outputs/tables/benchmark/step25-20261201/`, comparing CSV,
+  unpartitioned Parquet and month-partitioned Parquet on 197,569 and 545,401 real
+  GH Archive events. Thirty-six measured trials include Spark task input bytes,
+  stages and shuffle metrics. Result digests and record-multiset round trips
+  agree. The larger full-scan Parquet median is 0.209 s versus 0.354 s for CSV;
+  storage is 72.4% smaller. Partitioning is slower here. This is a local warm
+  process experiment, not cluster-scale validation.
+- Step 26: `outputs/charts/final/step26-20261201/`, 17 inspected PNG/SVG figures
+  covering all 11 technologies, ranking, Hype Gap, lags and benchmark evidence.
+- Step 27: `docs/report/signalfusion_report.md` and its HTML reading version,
+  with methods, results, validation, case studies, systems experiment, limitations
+  and evidence/reproduction links.
+- Step 28: `docs/presentation/signalfusion_presentation.html`, a self-contained
+  23-slide browser presentation with inline SVG evidence, notes and citations.
+  Spaces creation and the prescribed PowerPoint runtime were unavailable, so
+  this deliverable is HTML, not PPTX. The cover was previewed in Chrome; all
+  slides have inspected offline layout proofs. Full native browser/print review
+  is not claimed.
+
+All 110 tests pass, with navigation, links, manifests and artifact checks recorded
+in `outputs/handoff/steps25_28-20261201/completion.json`. The active source tables
+and scores remain unchanged. The computational/reporting sequence through 28 is
+delivered for review; the scientific definition of done remains conditional on
+resolving Step 23 findings and independent team validation.

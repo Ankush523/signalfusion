@@ -1,0 +1,102 @@
+{
+  "artifacts": {
+    "README.md": "e8f9c4bc5ca9f1b34ac2f8723710d0289f425156a39a8356158c570caaccad50",
+    "attempts.json": "e723e699203d8dda6a6974817d1aede4ca62a6434d754a32eaa3c36a29a831fd",
+    "one_hour-csv-full_scan-0.plan.txt": "b8f04491486a8b1800568c81461cedf53d2b84744a0081a994309c1353144ced",
+    "one_hour-csv-full_scan-1.plan.txt": "85a91bf734b4ce922261c0fd8f98235247f9d2e62691c88a84c27b20cb32fac5",
+    "one_hour-csv-full_scan-2.plan.txt": "35e9df1f3715add612c68df0de8771b72aa44c459a8f53cfe7001bd796759be9",
+    "one_hour-csv-selective_month-0.plan.txt": "21ab0d0ef58c0680affa0caa49d7d4c5e100d4ae487aaf24b695d65805125432",
+    "one_hour-csv-selective_month-1.plan.txt": "d65209a99bd0dad1936cfbfec4d29366738e5c238b2c7025d15310dee0df4b2d",
+    "one_hour-csv-selective_month-2.plan.txt": "d8c2ae0334b78fa0eeddb1e25022d34eda4229c219ee765e2a81431e5bc50ceb",
+    "one_hour-parquet-full_scan-0.plan.txt": "ad87488db138705026028241d1d0a0af09eb0a7b1e5f9982d94f319d6e9742b8",
+    "one_hour-parquet-full_scan-1.plan.txt": "a7e3e85889792ea6fb4da2980bc38a55b8b2afec6fa75cedb1cce05c4b96b60a",
+    "one_hour-parquet-full_scan-2.plan.txt": "4304a0eccbe7af5427bfd7adaacdca1f2479fc888a328abe697db88a64f229eb",
+    "one_hour-parquet-selective_month-0.plan.txt": "f9bc9e63745996682c6d7a53cacfffb4daabb2a22fe43d024b0101f2289b97cb",
+    "one_hour-parquet-selective_month-1.plan.txt": "a55e614b7cb5f43ca476d505da4e016153dc641961652ebc94d7680dcec97b5e",
+    "one_hour-parquet-selective_month-2.plan.txt": "db7c3bff0a70821574d7e8fd512d0287995e28addc637f94a8480db8724e265b",
+    "one_hour-partitioned_parquet-full_scan-0.plan.txt": "084e1b8d6ce216edefd786617c7a7b10bd37e83ef3bf15533aefa9b52af68531",
+    "one_hour-partitioned_parquet-full_scan-1.plan.txt": "b50ec6fd8792cb23994576e8ad70307b2127c975ecdf4d00d542a34d9b59ef74",
+    "one_hour-partitioned_parquet-full_scan-2.plan.txt": "001860e83779eec5cca26828e1f7e44fcab8cec4e0c126e8b63e89d253c5bd72",
+    "one_hour-partitioned_parquet-selective_month-0.plan.txt": "ad5eac1ce78b3446b286094743cdf36d46018bc69da357611ee3e060f2c8dbb4",
+    "one_hour-partitioned_parquet-selective_month-1.plan.txt": "5c940d75d389d601a396e5c56923c20c251dac1e4fc3c29880ab5837b6690e66",
+    "one_hour-partitioned_parquet-selective_month-2.plan.txt": "27acbbd50b7439760f287bf493b9b0a479ab066f5c45abb2bc83bcd945e7d694",
+    "one_hour_orders.json": "7070853c578ffe2350cea229985490f2bc893b11245b83a78c028db263326c93",
+    "storage.csv": "a2339e5acc8a156c7520c624ef7094668fa918138c516b3a827cc59b70b3efc7",
+    "summary.csv": "a2dfd24f1356af54ba3efc828f29c62d57787b2fa1a5fc160afae80eb7e96c6a",
+    "three_hours-csv-full_scan-0.plan.txt": "1f7ac923bd9f5d37def0f98602408d68e1c063a5a9f55b03ff8a8cffed3995ff",
+    "three_hours-csv-full_scan-1.plan.txt": "14c709451b451099273c282a393a93108a26c8d39dd33f07be2a5b9ff36be69a",
+    "three_hours-csv-full_scan-2.plan.txt": "53f275c9e43b5ea60d3d18f95af779adbd487d0fad81dbda056cf5dff42084d3",
+    "three_hours-csv-selective_month-0.plan.txt": "10ed3d2d94284972109148e5caec1c0c2dbce273d18a7be4b2c3e15028e002ce",
+    "three_hours-csv-selective_month-1.plan.txt": "c7f7c820053f1a060af670eadffbd811d86ab57be930cfa0f7247f882d7815ed",
+    "three_hours-csv-selective_month-2.plan.txt": "6e3a3e2dd14eec8eb4ff609b3eb78ef9c4e112ddba846cb89bfa56ddd835eb21",
+    "three_hours-parquet-full_scan-0.plan.txt": "8ddf7df9dfe8ab142bd892bf72b971ce57e5d708a356e57ef9ac31652fb29af4",
+    "three_hours-parquet-full_scan-1.plan.txt": "5e41ea314a0cfc9184e80b91f062f723926990ff225af1d5c1c268838b461847",
+    "three_hours-parquet-full_scan-2.plan.txt": "4bcae441a9a2a6810e419d908905216653134bccb0539980e39b3498aa0f7918",
+    "three_hours-parquet-selective_month-0.plan.txt": "0c212ceaa47e0ac3187f2d9cf19889a151e580a8abfff4d2e534ecaef25b339a",
+    "three_hours-parquet-selective_month-1.plan.txt": "accc3b72674e3d6791782a46053523bae2e65f3addee28e0f3887cade9a6cca7",
+    "three_hours-parquet-selective_month-2.plan.txt": "89cd0c7214d93c38cda10861ec29a4e59eb53d3ae38b80755ef20ca1de845b13",
+    "three_hours-partitioned_parquet-full_scan-0.plan.txt": "b6b273d527b75bd7fce41809932c4d3c1ac43caf388677721fbde78d26b3b984",
+    "three_hours-partitioned_parquet-full_scan-1.plan.txt": "ce67a897e9c8ee8bac7bd476135ecba966f613714eb7106683aabff0a04dd297",
+    "three_hours-partitioned_parquet-full_scan-2.plan.txt": "6b6fc7a2d0f3f8a63b41acd0328d97b3c290ac1e271274888bcf4cc2f50d886c",
+    "three_hours-partitioned_parquet-selective_month-0.plan.txt": "1f7c2240e549b4087008cc8bfcc51f29e324e4fa9b50c23a8f2c2c98ee9d3935",
+    "three_hours-partitioned_parquet-selective_month-1.plan.txt": "5055ec55856a7f4359035a8a3460a4e0c60f11bf4d8b64f9fca2cc3f5dea7a26",
+    "three_hours-partitioned_parquet-selective_month-2.plan.txt": "9bc9d8b34ecfcb6c7637e9c87e2ec5c058daae5820856395424c5aab018cd2f7",
+    "three_hours_orders.json": "7f8d1e1117f6b7fc5d2b8d34094628f7be22488b68e4b92aec09c7b6e5701b56",
+    "trials.csv": "6420e3e840eef85bd347d5a16dfe7e68bac94587aa0f71da87ee6e4f644c32ee"
+  },
+  "config_sha256": "3fe57f7794e25c3bdc6297f9fc6cad707cdde91bcd82cdf7617b021cd96c5f09",
+  "environment": {
+    "adaptive_execution": false,
+    "logical_cpus": 12,
+    "machine": "arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.14",
+    "spark_config": {
+      "master": "local[2]",
+      "shuffle_partitions": 4
+    },
+    "spark_version": "3.5.8"
+  },
+  "event_log_sha256": {
+    "data/cache/benchmark/step25-20261201/spark_events/local-1796156658447": "abbd9123a8c369cb9ab1a3125144060e721fa9e4d0fb32c2c6a89b0063fac0ed"
+  },
+  "event_logs": "data/cache/benchmark/step25-20261201/spark_events",
+  "inputs": {
+    "data/bronze/gharchive/2024-11-01-0.json.gz": {
+      "bytes": 82282536,
+      "sha256": "c91c89a137e898061552c20e4ad4c973f711a3281acbffc891b2a4265d3c8f87"
+    },
+    "data/bronze/gharchive/2025-04-16-0.json.gz": {
+      "bytes": 85757741,
+      "sha256": "e28888dfb4167acce4647d1380e018fbee85a04ecaffb29d643e8406e91a8f2b"
+    },
+    "data/bronze/gharchive/2025-08-07-19.json.gz": {
+      "bytes": 91432603,
+      "sha256": "096a8a08a5f83a771eaa9236ecd1a98fa381ec318c18eda62ca15766a09c207d"
+    }
+  },
+  "limitations": [
+    "Local warm-process benchmark; filesystem cache is not flushed.",
+    "CSV and Parquet encode the same eight-column projection, not the full raw JSON payload.",
+    "One vs three actual source hours is a bounded scaling experiment, not cluster-scale validation.",
+    "Write timings are single observations after source cache materialization; query medians use three shuffled-order trials.",
+    "Task input bytes reflect Spark/Hadoop counters, not physical disk reads; stage/task totals include measured attempts."
+  ],
+  "measured_trials": 36,
+  "projection": [
+    "event_id",
+    "event_type",
+    "repo_id",
+    "repo_name",
+    "actor_id",
+    "created_at",
+    "month",
+    "source"
+  ],
+  "queries_equal": true,
+  "replication": false,
+  "round_trips_verified": true,
+  "status": "measured",
+  "step": 25,
+  "warmup_queries": 12
+}

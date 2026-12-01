@@ -1,0 +1,9 @@
+*(3) HashAggregate(keys=[month#3550, event_type#3529], functions=[count(1), count(distinct repo_id#3530)], output=[month#3550, event_type#3529, events#3570L, repos#3571L])
++- Exchange hashpartitioning(month#3550, event_type#3529, 4), ENSURE_REQUIREMENTS, [plan_id=1940]
+   +- *(2) HashAggregate(keys=[month#3550, event_type#3529], functions=[merge_count(1), partial_count(distinct repo_id#3530)], output=[month#3550, event_type#3529, count#3578L, count#3581L])
+      +- *(2) HashAggregate(keys=[month#3550, event_type#3529, repo_id#3530], functions=[merge_count(1)], output=[month#3550, event_type#3529, repo_id#3530, count#3578L])
+         +- Exchange hashpartitioning(month#3550, event_type#3529, repo_id#3530, 4), ENSURE_REQUIREMENTS, [plan_id=1935]
+            +- *(1) HashAggregate(keys=[month#3550, event_type#3529, repo_id#3530], functions=[partial_count(1)], output=[month#3550, event_type#3529, repo_id#3530, count#3578L])
+               +- *(1) Project [event_type#3529, repo_id#3530, cast(month#3535 as string) AS month#3550]
+                  +- *(1) ColumnarToRow
+                     +- FileScan parquet [event_type#3529,repo_id#3530,month#3535] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/Users/ankush/Developer/signalfusion/data/cache/benchmark/step25-..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<event_type:string,repo_id:string>

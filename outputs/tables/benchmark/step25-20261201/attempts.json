@@ -1,0 +1,14 @@
+{
+  "accepted_run": "step25-20261201",
+  "excluded_attempts": [
+    {
+      "reason": "Sandbox prohibited local Java gateway socket; rerun with permission.",
+      "status": "socket_blocked_before_execution"
+    },
+    {
+      "preserved_local_failure_record": "data/cache/benchmark-schema-failed-evidence/failed.json",
+      "reason": "Partition inference yielded a date; corrected the reader to restore declared string types, then reran all scales/trials.",
+      "status": "schema_failed_incomplete"
+    }
+  ]
+}

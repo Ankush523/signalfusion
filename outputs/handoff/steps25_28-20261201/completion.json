@@ -1,0 +1,66 @@
+{
+  "active_source_and_score_artifacts_unchanged": true,
+  "artifact_sha256": {
+    "docs/presentation/signalfusion_presentation.html": "75ce648d4a0182760449ade850b82419d835e064c5cfa6a9de5a56ce22de11b3",
+    "docs/presentation/signalfusion_presentation.json": "60db5888db73dca55064c1320c0dec984b9fc4abacdbae62b0ca8e790ea1ae83",
+    "docs/report/signalfusion_report.html": "59ad222234369c5d5bd347a7db0ccc270cacb2c9039ca35d71002a5f8dcaf3b6",
+    "docs/report/signalfusion_report.md": "1934e13014ec84fc93321a1fb76ac0e6467f240680e1cfe59825ac2a68d279d1",
+    "docs/steps_25_28.md": "63055f84589dd465012a0b3ad629f731e5088054b486fbe2c073373c99a8f5e0",
+    "outputs/charts/final/step26-20261201/manifest.json": "bf95a7bab643e97c4ae563dfadbbf13f1e8ed181952f338c2b5f83167da57832",
+    "outputs/handoff/steps25_28-20261201/run.json": "9f065e32723f1163896f83610189f4e526f3ce0a73870759089fdfe535e100f4",
+    "outputs/tables/benchmark/step25-20261201/run.json": "a5686be88c82cdff074a891eca22dc3fe5bf5523115754fce22d65d9fc8a77e4"
+  },
+  "benchmark": {
+    "measured_trials": 36,
+    "real_event_rows": [
+      197569,
+      545401
+    ],
+    "replicated_rows": false,
+    "result_digests_equal": true,
+    "round_trips_verified": 6,
+    "spark_task_metrics_present": true
+  },
+  "code_config_sha256": {
+    "config/benchmark.yml": "3fe57f7794e25c3bdc6297f9fc6cad707cdde91bcd82cdf7617b021cd96c5f09",
+    "config/final_outputs.yml": "a74b60ad440d123ae4a1e6ccf290ce11256ca8bcf6d0a14b6e5a8a86023c6ea4",
+    "src/signalfusion/evaluation/final_charts.py": "639ffb7201ccbb8040a272818069b08fa8c384eac3a81ee5feb2138082e22114",
+    "src/signalfusion/evaluation/final_report.py": "0fa5b0f482b06a5c0480a90de27ef497612619e2375a7e7fd7f6a4552468288b",
+    "src/signalfusion/evaluation/spark_benchmark.py": "3eac26b5960b903128d533443ba0806515cf3bfe420cb5b2ec25197c3e4330ac"
+  },
+  "figures": {
+    "count": 17,
+    "formats": [
+      "PNG",
+      "SVG"
+    ],
+    "visually_inspected": true
+  },
+  "focused_after_report_guards": "3 passed in 0.10s",
+  "full_suite": "110 passed in 26.31s",
+  "generated_at": "2026-12-01T20:39:06.409739+00:00",
+  "independent_team_validation_complete": false,
+  "presentation": {
+    "browser_preview": "Cover only, Chrome",
+    "external_resources": 0,
+    "format": "self-contained HTML, not PPTX",
+    "native_browser_all_slides": false,
+    "navigation_logic_checks": 11,
+    "notes_and_sources_verified": true,
+    "offline_layout_proofs": "All 23 slides inspected using the same slide specification and figure images.",
+    "print_pagination_verified": false,
+    "resolved_SVG_references": 259,
+    "slides": 23,
+    "unique_DOM_SVG_ids": 887
+  },
+  "relative_links_verified": 94,
+  "scientific_conclusions": "provisional",
+  "source_quality_findings_open": true,
+  "status": "review_deliverables_completed",
+  "steps": [
+    25,
+    26,
+    27,
+    28
+  ]
+}

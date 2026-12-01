@@ -1,0 +1,29 @@
+{
+  "artifacts": {
+    "/Users/ankush/Developer/signalfusion/docs/presentation/signalfusion_presentation.html": "75ce648d4a0182760449ade850b82419d835e064c5cfa6a9de5a56ce22de11b3",
+    "/Users/ankush/Developer/signalfusion/docs/presentation/signalfusion_presentation.json": "60db5888db73dca55064c1320c0dec984b9fc4abacdbae62b0ca8e790ea1ae83",
+    "/Users/ankush/Developer/signalfusion/docs/report/signalfusion_report.html": "59ad222234369c5d5bd347a7db0ccc270cacb2c9039ca35d71002a5f8dcaf3b6",
+    "/Users/ankush/Developer/signalfusion/docs/report/signalfusion_report.md": "1934e13014ec84fc93321a1fb76ac0e6467f240680e1cfe59825ac2a68d279d1",
+    "docs/steps_25_28.md": "63055f84589dd465012a0b3ad629f731e5088054b486fbe2c073373c99a8f5e0",
+    "outputs/charts/final/step26-20261201/manifest.json": "bf95a7bab643e97c4ae563dfadbbf13f1e8ed181952f338c2b5f83167da57832",
+    "outputs/tables/benchmark/step25-20261201/run.json": "a5686be88c82cdff074a891eca22dc3fe5bf5523115754fce22d65d9fc8a77e4"
+  },
+  "independent_team_validation_complete": false,
+  "input_sha256": {
+    "/Users/ankush/Developer/signalfusion/outputs/case_studies/step24-20261201/case_facts.json": "b383fac6f47b103486394f310a49f7f444df711a61c93cafab5fb171c70a285c",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/momentum-20261201-v2/emerging_ranking.csv": "4859d8e190d37095d3999feafe18b98be894f9d56e1e5f652ba68d6c326a2004",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/momentum-20261201-v2/lead_lag_summary.csv": "7a22a97cc6961b54c103c911c6de84b96ed683cf2c5225c4a29d9bec195e67b4",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/momentum-20261201-v2/normalization_bounds.json": "82e964cb463bb8ad5c3df22cbd55611bdc16ee8cf7b9ca249d78d7797cd91feb",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/momentum-20261201-v2/technology_scores.csv": "5eaac66b99224e3d8d699aed63af3c94913d9666b997bd081690af3bcfb842d9",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/benchmark/step25-20261201/storage.csv": "a2339e5acc8a156c7520c624ef7094668fa918138c516b3a827cc59b70b3efc7",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/benchmark/step25-20261201/summary.csv": "a2dfd24f1356af54ba3efc828f29c62d57787b2fa1a5fc160afae80eb7e96c6a",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/validation/step23-20261201/summary.json": "d760a71bc16110de013c8b7cff3dc430c01c81e5d35ce7f8e1c3bf9cbd80b025"
+  },
+  "presentation_validation": "Cover browser preview; all 23 slides inspected as offline layout proofs; full native browser/print review not claimed.",
+  "source_quality_findings_open": true,
+  "status": "review_deliverables_completed",
+  "steps": [
+    27,
+    28
+  ]
+}

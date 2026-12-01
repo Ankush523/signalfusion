@@ -1,0 +1,17 @@
+spark:
+  master: local[2]
+  shuffle_partitions: 4
+source_files:
+  - data/bronze/gharchive/2024-11-01-0.json.gz
+  - data/bronze/gharchive/2025-04-16-0.json.gz
+  - data/bronze/gharchive/2025-08-07-19.json.gz
+scales:
+  - id: one_hour
+    file_count: 1
+  - id: three_hours
+    file_count: 3
+trials: 3
+warmups: 1
+seed: 25
+output: outputs/tables/benchmark/step25-20261201
+datasets: data/cache/benchmark/step25-20261201

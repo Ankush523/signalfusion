@@ -87,5 +87,25 @@ The [five Step 24 case studies](outputs/case_studies/step24-20261201/README.md)
 include charts, reviewed source examples, monthly evidence and sensitivity checks.
 They are provisional while Step 23 findings remain unresolved. All 107 tests pass;
 the evidence generator was replayed in a fresh directory and all five figures
-were visually inspected. Step 25 (Spark performance benchmark), final figures,
-report and presentation remain.
+were visually inspected.
+
+## Final review deliverables — Steps 25–28
+
+The [delivery record](docs/steps_25_28.md) links the measured Spark benchmark,
+[17 final figures](outputs/charts/final/step26-20261201/README.md),
+[report](docs/report/signalfusion_report.md),
+[browser report](docs/report/signalfusion_report.html), and
+[23-slide offline presentation](docs/presentation/signalfusion_presentation.html).
+The deck is HTML with inline SVG figures, speaker notes and print controls;
+it is not a PowerPoint file. Arrow keys navigate and N toggles notes.
+
+The benchmark uses 197,569 and 545,401 actual GH Archive events, comparing CSV,
+unpartitioned Parquet and month-partitioned Parquet with 36 measured queries.
+The larger Parquet full scan is 1.69× as fast as CSV and uses 72.4% less storage.
+Partitioning is slower than unpartitioned Parquet at this scale. Timings, task
+input bytes, stages, shuffle metrics, plans and source checksums are preserved.
+
+All 110 tests pass. Report/presentation conclusions remain provisional until
+Step 23 matching/timing findings and independent team review are resolved.
+The current active score baseline is unchanged. Reproduction commands and
+presentation-preview limits are documented in the delivery record.
