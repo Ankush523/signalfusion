@@ -24,7 +24,7 @@ Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for the methodology and
 | `data/silver/` | Cleaned and matched Parquet datasets |
 | `data/gold/` | Source/monthly feature and score Parquet datasets |
 | `outputs/tables/` | Discovery, source metrics, scores, rankings and lag results |
-| `outputs/charts/`, `outputs/case_studies/` | Lead-lag diagnostic plots; case studies remain next |
+| `outputs/charts/`, `outputs/case_studies/` | Lead-lag diagnostics and five provisional case studies |
 | `docs/` | Architecture, data handoffs, report, and presentation |
 
 ## GitHub developer data
@@ -81,4 +81,11 @@ false positives, 13 relevant research exclusions in the spot check, and scope/
 timing questions. Those findings require remediation; the active scores remain
 the pre-correction baseline. All 104 tests pass. Independent human/team review
 is still outstanding; its [queues](outputs/handoff/step23_review/README.md) are
-preserved. Case studies, benchmarking, final figures, report and presentation remain.
+preserved.
+
+The [five Step 24 case studies](outputs/case_studies/step24-20261201/README.md)
+include charts, reviewed source examples, monthly evidence and sensitivity checks.
+They are provisional while Step 23 findings remain unresolved. All 107 tests pass;
+the evidence generator was replayed in a fresh directory and all five figures
+were visually inspected. Step 25 (Spark performance benchmark), final figures,
+report and presentation remain.

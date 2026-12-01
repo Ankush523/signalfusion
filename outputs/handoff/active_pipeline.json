@@ -1,5 +1,6 @@
 {
   "analytics_run": "outputs/tables/analytics/momentum-20261201-v2",
+  "case_studies_run": "outputs/case_studies/step24-20261201",
   "completion_evidence": "outputs/tables/analytics/momentum-20261201-v2/completion.json",
   "diagnostic_charts": "outputs/charts/lead_lag/momentum-20261201-v2",
   "dictionary_version": "1.0.0",
@@ -9,14 +10,16 @@
   "last_completed_step": 22,
   "media_run": "outputs/tables/media/gdelt-v1.4-20261201",
   "monthly_rows": 264,
-  "next_action": "Resolve Step 23 matching and temporal-validity findings before definitive case studies.",
+  "next_action": "Run Step 25 benchmark; resolve Step 23 source findings and independent review before definitive conclusions.",
+  "next_computational_step": 25,
   "next_step": 23,
   "normalization_bounds": "outputs/tables/analytics/momentum-20261201-v2/normalization_bounds.json",
   "scores_parquet": "data/gold/technology_scores/momentum-20261201-v2",
   "step23_assistant_review_complete": true,
   "step23_review_run": "outputs/tables/validation/step23-20261201",
   "step23_status": "assistant_review_completed_needs_remediation",
+  "step24_status": "provisional_case_studies_completed",
   "team_review": "outputs/handoff/step23_review",
   "technology_count": 11,
-  "updated_at": "2026-12-01T20:01:20.190569+00:00"
+  "updated_at": "2026-12-01T20:19:09.847801+00:00"
 }

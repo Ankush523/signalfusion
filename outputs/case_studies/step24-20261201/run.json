@@ -1,0 +1,52 @@
+{
+  "artifacts": {
+    "README.md": "cbbfc46e18d05d6e9e87cd3578bf9aeb85b48b6ccde02ce8401a0af6e9e5a71c",
+    "SF002_case.png": "072449c6d590ab039b4134f973e311a1949963b86dbd44df2c74de4f7bf1f8c8",
+    "SF002_monthly_evidence.csv": "38189173840ea7738b56cb3fe1f67d6dd4c0316ab3b273b48d220615e24b3292",
+    "SF002_multi_agent_systems.md": "f1d02122e9131e5fe45e5a60fdd78c45a188812e519668d8dad63cf215b920fc",
+    "SF004_case.png": "f9c9b737bd1e84b0544d0eda4ffc3e27e97a0958d3548a45231c0df58674ab2e",
+    "SF004_evolutionary_algorithms.md": "9caf9d23722d04377392a4735f7005b2a20258af84271e35c38cf30c1a5d4232",
+    "SF004_monthly_evidence.csv": "d7775fc42b797da357492217189cf6b03b75ebdeb9da13ab6181958a821c212e",
+    "SF015_access_control_systems.md": "ded4c438990339a550be34a9696b0b752be02e7fed49562d98f95a3dc636741e",
+    "SF015_case.png": "74a0a5534121c56a8ae2d5a8f599227636825024ca25e157050ba356ff2bcea8",
+    "SF015_monthly_evidence.csv": "84242d039ec1521174c54f07fb1bd5c2e7a130e3b21a0f9f29b200ea847ab85b",
+    "SF018_case.png": "220baa70bf333627df879d5c5d3e5a87e0831e81e101cb77a29fb372a82b0aec",
+    "SF018_monthly_evidence.csv": "1a0e42a978aa85766543d1e95fd3e2ed887afc1d9b00c934deba96fe2ab0abca",
+    "SF018_scientific_workflow_systems.md": "bb77cda58b215d714b798cb42e55537b8b059140c1755ac4023e69264c2f7c46",
+    "SF019_case.png": "e0895c6fc3a5468a46631afe0598c1b6646f7e8d36589bc28afd7313e661d32b",
+    "SF019_mathematical_information_retrieval.md": "e772093d781d04e92484104aa85ea0aecb2de3b8c941ee002b766f34a476a0b4",
+    "SF019_monthly_evidence.csv": "5f7bd96e780309cbbe2888a73c4d749c72150f2f848d4309bff9dffc3d6fcf40",
+    "case_facts.json": "b383fac6f47b103486394f310a49f7f444df711a61c93cafab5fb171c70a285c",
+    "cited_evidence.csv": "7b7a70bba79cfbe8a181dea00d1f3dfe065bb71bd3fbf58b51a44949ede581dc",
+    "lag_sensitivity.csv": "ba28d9db55c6eb7afaafcf63c4b3100f96c4d6a0c6e8ad076bbeddd8a4b715e6",
+    "sensitivity_latest.csv": "b35faf14e87c70246a25fb851cc6b4b2bce0cd2b2c5d9e876b4d9184b708f1b2",
+    "sensitivity_monthly.csv": "1f782c76673d3f59567654b63e62a4eeea5947db6c1dcbc0a9b98fdabc1a6435",
+    "sensitivity_protocol.json": "b02de748931ce6f113c382c119098755632a8868e3261ee897699735717d2b7e"
+  },
+  "baseline": "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/momentum-20261201-v2",
+  "independent_team_validation_complete": false,
+  "input_sha256": {
+    "/Users/ankush/Developer/signalfusion/config/analytics.yml": "d9474a15701a368eb95e2545eca1437ca94091e2450f3347d63da8e859a04ff4",
+    "/Users/ankush/Developer/signalfusion/config/case_studies.yml": "65fb88969df45a8103041a56a430d73b08bbd71cdbba38a7582e5c8d71166224",
+    "/Users/ankush/Developer/signalfusion/config/openalex_technology_map.csv": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb",
+    "/Users/ankush/Developer/signalfusion/config/project.yml": "f92bf675e0d9deb5a6eaab54851427d59619776a6f78e9ce331e2d067459d065",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/momentum-20261201-v2/normalization_bounds.json": "82e964cb463bb8ad5c3df22cbd55611bdc16ee8cf7b9ca249d78d7797cd91feb",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/momentum-20261201-v2/technology_scores.csv": "5eaac66b99224e3d8d699aed63af3c94913d9666b997bd081690af3bcfb842d9",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/github/github_repo_map.csv": "364fba4152e51176156b662e9d6e971c501ae439260992dcac9f8397de0db4b3",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/integration/strict-media-v1.4-20261201/technology_monthly_features.csv": "14604ca333ffc04f0c7d8af44a410a1b13bc24dc6d26319315a5cdfde9d1c1fe",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/media/gdelt-v1.4-20261201/media_articles.csv": "3a5bb7902e1a3848c696933c84f1510f8651570d843b2e38e977b94a443c84bb",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/media/gdelt-v1.4-20261201/media_coverage.csv": "03617eaa0948a803c0b4831d91d1207aac4b827c234b130bb993a64dcbd3dee0",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/validation/step23-20261201/proposed_media_exclusions.csv": "b9d39cbc61c3d406204aa6fb30d74ed7ac8eb075130b3c440c5aadd2fc816ee9",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/validation/step23-20261201/temporal_and_metadata_flags.csv": "5becec90c5a7270907fa6d04f91858d17305d76c3d7063238ad0de63b7b4e520"
+  },
+  "source_quality_findings_open": true,
+  "status": "provisional_case_studies_completed",
+  "step": 24,
+  "technologies": [
+    "SF002",
+    "SF004",
+    "SF015",
+    "SF018",
+    "SF019"
+  ]
+}

@@ -943,4 +943,20 @@ before definitive case-study/report conclusions. Independent human/team review
 is not claimed complete; its queues remain in `outputs/handoff/step23_review/`.
 Full-window technology selection/calibration and current source metadata make
 this a retrospective analysis, not prospective prediction or causal evidence.
-Steps 24–28 (case studies, benchmark, final figures, report, presentation) remain.
+Step 24 has five provisional case studies in
+`outputs/case_studies/step24-20261201/README.md`, covering multi-agent systems,
+evolutionary algorithms, access control systems, scientific workflow systems,
+and mathematical information retrieval. Each includes a monthly R/D/M, TMI,
+3-Month TMI Change and Hype Gap chart, numeric evidence, reviewed source examples,
+lead-lag interpretation and explicit source limitations. Counterfactual checks
+remove the five confirmed media false positives and then one publisher-confirmed
+2021 article, without changing active source tables, bounds or scores. The latter
+changes evolutionary algorithms' R→M lag peak from eight to ten months; workflow
+systems' recent change remains negative after exclusions. These are sensitivity
+checks, not remediation or independent validation. All five figures were inspected;
+107 tests pass. Configuration and generator are `config/case_studies.yml` and
+`src/signalfusion/evaluation/case_studies.py`.
+
+Steps 25–28 (benchmark, final figures, report, presentation) remain. Step 25 can
+proceed computationally; final scientific conclusions still require resolving
+Step 23 findings and completing independent team review.

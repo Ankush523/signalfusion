@@ -1,0 +1,39 @@
+{
+  "active_source_inputs_unchanged": true,
+  "baseline_lag_summaries_verified": 15,
+  "case_count": 5,
+  "charts_visually_inspected": [
+    "SF002",
+    "SF004",
+    "SF015",
+    "SF018",
+    "SF019"
+  ],
+  "focused_after_final_generator_changes": "3 passed in 0.06s",
+  "fresh_replay_identical_artifacts": [
+    "SF019_case.png",
+    "SF018_case.png",
+    "SF004_case.png",
+    "sensitivity_protocol.json",
+    "SF002_monthly_evidence.csv",
+    "SF002_case.png",
+    "SF015_case.png",
+    "SF015_monthly_evidence.csv",
+    "sensitivity_latest.csv",
+    "SF019_monthly_evidence.csv",
+    "sensitivity_monthly.csv",
+    "case_facts.json",
+    "lag_sensitivity.csv",
+    "SF004_monthly_evidence.csv",
+    "SF018_monthly_evidence.csv"
+  ],
+  "full_suite": "107 passed in 25.35s",
+  "generated_at": "2026-12-01T20:19:09.847483+00:00",
+  "generator_sha256": "07d3f8f99dfabfe77e2b0560e27528d3f52ac4cf4d42b061b4f874917af4876a",
+  "independent_team_validation_complete": false,
+  "relative_links_verified": 39,
+  "run_manifest_sha256": "3e55c852831bcf7c5a4e6f60040fc742d7331ef1f2c3c579c9c4a4a89c65aac4",
+  "source_quality_findings_open": true,
+  "status": "provisional_case_studies_completed",
+  "step": 24
+}

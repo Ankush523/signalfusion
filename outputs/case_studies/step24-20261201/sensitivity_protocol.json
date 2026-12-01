@@ -1,0 +1,43 @@
+{
+  "fixed_baseline_bounds": {
+    "D": {
+      "metric": "push_events",
+      "p5_log": 0.0,
+      "p95_log": 5.472059959331901,
+      "reference_non_null_rows": 253
+    },
+    "M": {
+      "metric": "unique_articles",
+      "p5_log": 0.0,
+      "p95_log": 3.736464740704415,
+      "reference_non_null_rows": 242
+    },
+    "R": {
+      "metric": "publication_count",
+      "p5_log": 0.0,
+      "p95_log": 4.3246922554156395,
+      "reference_non_null_rows": 264
+    }
+  },
+  "purpose": "Counterfactual diagnostics only; active data, dictionary, bounds and scores remain unchanged.",
+  "scenario_not_a_fresh_holdout_validation": true,
+  "scenarios": {
+    "reviewed_exclusions_plus_known_old_article": {
+      "M_bounds_equal_baseline": true,
+      "excluded_records": 6,
+      "hypothetical_M_p5_log": 0.0,
+      "hypothetical_M_p95_log": 3.736464740704415
+    },
+    "reviewed_media_exclusions": {
+      "M_bounds_equal_baseline": true,
+      "excluded_records": 5,
+      "hypothetical_M_p5_log": 0.0,
+      "hypothetical_M_p95_log": 3.736464740704415
+    }
+  },
+  "unresolved": [
+    "Thirteen semantic research misses are not automatically added.",
+    "Four unclear media records are not removed.",
+    "Removing one known-old article does not constitute a complete publisher-date audit."
+  ]
+}
