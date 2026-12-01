@@ -1,0 +1,65 @@
+{
+  "files": {
+    "part-00000-9aa77646-c6a9-45b2-b5bd-dbe5f37d8037-c000.snappy.parquet": {
+      "bytes": 4099,
+      "sha256": "a2ccfc5b7f2ba0b66e8d23ccef9e9f4804258a0b218e300137981af1b17cf2ba"
+    }
+  },
+  "partitioning": "unpartitioned baseline",
+  "path": "/Users/ankush/Developer/signalfusion/data/gold/media_monthly/momentum-20261201-v2",
+  "round_trip_verified": true,
+  "rows": 264,
+  "schema": {
+    "fields": [
+      {
+        "metadata": {},
+        "name": "technology_id",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "month",
+        "nullable": true,
+        "type": "date"
+      },
+      {
+        "metadata": {},
+        "name": "unique_articles",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "distinct_sources",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "coverage_status",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "incomplete_source_days",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_unique_articles",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_distinct_sources",
+        "nullable": true,
+        "type": "long"
+      }
+    ],
+    "type": "struct"
+  }
+}

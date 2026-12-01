@@ -50,5 +50,6 @@ The frozen aliases are in `config/dictionary_versions/v1.0.0/` and checked by
 `config/dictionary_lock.json`. See [Steps 1–12](../steps_1_12.md) for review evidence
 and reproduction. `outputs/handoff/source_readiness.json` verifies matching
 research/developer calendars and preserves the known June 2025 developer gap.
-No GDELT processing has been done; Rahul must use the updated 11-technology
-reference, dictionary and blank template in `outputs/handoff/rahul/`.
+The research source is now integrated with active v1.4 media and developer data.
+Current outputs through Step 22 are listed in `outputs/handoff/active_pipeline.json`.
+The original Rahul reference/dictionary/template remain in `outputs/handoff/rahul/`.

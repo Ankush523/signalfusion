@@ -1,0 +1,15 @@
+BigQuery project: signalfusion-515722 (location US)
+Script run: 2026-11-25 19:24:46 UTC, v1.4 query.sql unchanged (md5 e2c724dee5fa50554a7ec5eb2b969b90)
+
+Parent script job:  job_8HVUKkzeR2ZOqpFvDpIucNzTr_cI   (DONE, 156,534,156,196 bytes processed)
+  [0] CREATE_SCHEMA                      script_job_31415a13a88c712ff58d1c59f0029634_0
+  [1] CTAS gal_daily_coverage_v1_4       script_job_9a4c1d547c474076ac10644384101cb6_1   (2,872,159,432 bytes)
+  [2] CTAS media_candidates_v1_4         script_job_7d6447ce3654c059f9fdb66de1ac4357_2   (153,661,397,652 bytes)
+  [3] SELECT count check                 script_job_66ce422530c58c89ebf46168bef8f836_3
+
+Table sizes:
+  media_candidates_v1_4      5,714 rows, 4,011 distinct urls, 2024-11-01T07:16:00Z .. 2026-10-31T23:16:00Z
+  gal_daily_coverage_v1_4      730 rows, 2024-11-01 .. 2026-10-31, sum(gal_rows) = 359,019,929
+
+Export: full tables (all rows, full title/description text, no filtering or aggregation).
+gdelt_seen_at is ISO-8601 UTC (same format as the v1.1 candidates.csv). NULLs are written as empty fields.

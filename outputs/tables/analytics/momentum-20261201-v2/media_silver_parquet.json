@@ -1,0 +1,101 @@
+{
+  "files": {
+    "part-00000-300df60f-c8ec-43d4-9f85-b0639bac8852-c000.snappy.parquet": {
+      "bytes": 672451,
+      "sha256": "6ad103ead9e609026967a6a1650eb2d102c4735aa42d3303be6bc9a3f2242a51"
+    }
+  },
+  "partitioning": "unpartitioned baseline",
+  "path": "/Users/ankush/Developer/signalfusion/data/silver/gdelt_tech_mentions/momentum-20261201-v2",
+  "round_trip_verified": true,
+  "rows": 3909,
+  "schema": {
+    "fields": [
+      {
+        "metadata": {},
+        "name": "technology_id",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "month",
+        "nullable": true,
+        "type": "date"
+      },
+      {
+        "metadata": {},
+        "name": "first_seen_at",
+        "nullable": true,
+        "type": "timestamp"
+      },
+      {
+        "metadata": {},
+        "name": "url_norm",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "url",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "source",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "outlet",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "lang",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "title",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "matched_aliases",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "counted",
+        "nullable": true,
+        "type": "boolean"
+      },
+      {
+        "metadata": {},
+        "name": "reasons",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "review_note",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "raw_rows",
+        "nullable": true,
+        "type": "long"
+      }
+    ],
+    "type": "struct"
+  }
+}

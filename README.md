@@ -22,9 +22,9 @@ Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for the methodology and
 | `data/bronze/` | Supplied source exports and future raw source data |
 | `data/interim/` | Supplied intermediate CSVs awaiting pipeline integration |
 | `data/silver/` | Cleaned and matched Parquet datasets |
-| `data/gold/` | Monthly source Parquet tables; unified scores remain future work |
-| `outputs/tables/` | Supplied discovery results and future generated tables |
-| `outputs/charts/`, `outputs/case_studies/` | Future analytical outputs |
+| `data/gold/` | Source/monthly feature and score Parquet datasets |
+| `outputs/tables/` | Discovery, source metrics, scores, rankings and lag results |
+| `outputs/charts/`, `outputs/case_studies/` | Lead-lag diagnostic plots; case studies remain next |
 | `docs/` | Architecture, data handoffs, report, and presentation |
 
 ## GitHub developer data
@@ -57,10 +57,23 @@ shortlist, real SentenceTransformer/Chroma alias discovery, and dictionary v1.0.
 The current scope is 11 technologies, 47 repositories, and 264 rows per monthly
 source. Earlier 12-technology outputs are versioned history. Steps 13 and 14 are
 complete: [the PySpark integration](docs/step_14_integration.md) produces 264 joined
-rows while preserving unknown counts for incomplete coverage. Step 15 (unified
-Parquet persistence) is next. No scoring/report stages were run.
+rows while preserving unknown counts for incomplete coverage.
 
 An audit found a media Unicode-normalization gap and missing raw reproduction
 inputs. Code fixes and a replayable input-snapshot workflow are implemented;
 [the v1.4 extraction handoff](outputs/handoff/rahul/media_v1_4/README.md) is ready.
-New raw exports are still required before regenerating media and joined outputs.
+Rahul's raw exports were received December 1; v1.4 is active and the join refreshed.
+
+## Analytical checkpoint — Steps 15–22 complete
+
+[Steps 15–22](docs/steps_15_22.md) deliver verified Parquet, frozen global
+normalization, R/D/M, TMI, three-month change, Hype Gap, ranking and lead-lag
+results. The active run is `outputs/tables/analytics/momentum-20261201-v2/`;
+[active_pipeline.json](outputs/handoff/active_pipeline.json) identifies all inputs
+and outputs. All 101 tests pass; independent numerical checks reproduce the results.
+
+The October 2026 ranking has six technologies above TMI 30, of which only Access
+control systems has positive three-month change. Diagnostic plots are available.
+Results are retrospective and exploratory, not causal or forecasting evidence.
+Step 23 independent matching validation is next; [review queues](outputs/handoff/step23_review/README.md)
+are ready. Case studies, the benchmark, final figures, report and presentation remain.

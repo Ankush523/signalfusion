@@ -1,0 +1,15 @@
+{
+  "github_rows": 47,
+  "independent_validation_complete": false,
+  "input_sha256": {
+    "data/bronze/gdelt/gdelt-v1.4-20261201/raw/candidates.csv": "b792c0f4765e447c60479262fd8937e9213eba3fdc6cef6033e19fb65886d1bb",
+    "data/interim/openalex/research/strict-20261124/publications.jsonl": "8c41d2caf3229fea790b34c91d370a5586e0020436e5702bdede8e1ecba59752",
+    "outputs/tables/github/github_repo_map.csv": "364fba4152e51176156b662e9d6e971c501ae439260992dcac9f8397de0db4b3",
+    "outputs/tables/media/gdelt-v1.4-20261201/media_articles.csv": "3a5bb7902e1a3848c696933c84f1510f8651570d843b2e38e977b94a443c84bb"
+  },
+  "media_rows": 41,
+  "research_rows": 110,
+  "sample_per_technology": 5,
+  "selection": "Per-technology SHA256(record_id) order; no cherry-picked labels.",
+  "status": "awaiting_independent_team_labels"
+}

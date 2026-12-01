@@ -1,0 +1,21 @@
+{
+  "lead_lag_rows": 429,
+  "lead_lag_status_counts": {
+    "contemporaneous_peak": 4,
+    "no_positive_association": 3,
+    "no_valid_lag": 4,
+    "positive_descriptive_peak": 22
+  },
+  "lead_lag_summary_rows": 33,
+  "null_counts": {
+    "D": 11,
+    "Hype_Gap": 22,
+    "M": 22,
+    "R": 0,
+    "TMI": 22,
+    "TMI_Change_3M": 77
+  },
+  "ranking_eligible_rows": 6,
+  "rows": 264,
+  "technology_count": 11
+}

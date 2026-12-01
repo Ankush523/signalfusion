@@ -1,0 +1,6 @@
+{
+  "reason": "Spark default CSV escaping differs from RFC4180 double-quote escaping; reader corrected and regression test added.",
+  "replacement_run": "momentum-20261201-v2",
+  "stage": "media_silver_csv_read",
+  "status": "incomplete_not_for_analysis"
+}

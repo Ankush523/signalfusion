@@ -1,0 +1,20 @@
+{
+  "independent_matching_validation_complete": false,
+  "independent_numerical_verification": "outputs/tables/analytics/momentum-20261201-v2/independent_verification.json",
+  "next_step": 23,
+  "processing_code_sha256": {
+    "src/signalfusion/evaluation/lead_lag_plots.py": "d674b5bb3a75e6be0c4970660196e7923da2c21eca218201afa6177517cedbcf",
+    "src/signalfusion/evaluation/verify_analytics.py": "6dcf30fcf3cf03b7cccbba9ae1cbbcd2ed5bcb3d742f13b4747d9e790338f0ad",
+    "src/signalfusion/scoring/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/signalfusion/scoring/hype_gap.py": "072331dcee487d3285b3be9649330ad475dc48588422a5526fe52644f4eff6b0",
+    "src/signalfusion/scoring/lead_lag.py": "871b75d8b5643f91ca93e9c629c9b60db9d2f4a5ca6cb5bcc7ad35e1c7e262eb",
+    "src/signalfusion/scoring/normalize.py": "e50256c1c2ef95a2bd57a69a6c7ba265779c966b938842fdcffcff848947f1be",
+    "src/signalfusion/scoring/pipeline.py": "326018a8a39ec6896bf2e21bd3f6781380e36463c1a270417243f8235b8472fa",
+    "src/signalfusion/scoring/rank.py": "14d258e371e3973d6e1636f8b0b76177c99aff881a1151b41aea81bcf8a5c5b7",
+    "src/signalfusion/scoring/tmi.py": "6e044ee9f6ac68f306f8f0d4397aa0786470b4a70e366617d77c1188d7e2093b",
+    "src/signalfusion/transform/persist_features.py": "3acd4f2a21648edc0930a33f19af252ab92f4522b063294f560ee814a72fc2c8"
+  },
+  "status": "steps_15_22_computationally_complete",
+  "tests_passed": 101,
+  "visual_inspection": "outputs/tables/analytics/momentum-20261201-v2/visual_inspection.json"
+}

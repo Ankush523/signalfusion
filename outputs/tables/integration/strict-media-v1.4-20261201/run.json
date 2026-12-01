@@ -1,0 +1,230 @@
+{
+  "all_sources_complete_rows": 242,
+  "config_sha256": "e1a9ea8a0a2206ec5a302d658f47dcd38ea40b2df1f1830e038efde54776d5e1",
+  "dictionary_version": "1.0.0",
+  "generated_at": "2026-12-01T19:10:10.248000+00:00",
+  "missing_data_policy": "Strict full calendar; incomplete primary counts remain null; observed lower bounds retained.",
+  "next_step": "15: persist validated features as Parquet; no scoring performed.",
+  "null_counts": {
+    "active_repositories": 11,
+    "all_sources_complete": 0,
+    "developer_coverage_status": 0,
+    "distinct_sources": 22,
+    "fork_events": 22,
+    "incomplete_source_days": 0,
+    "issue_events": 11,
+    "media_coverage_status": 0,
+    "missing_archive_hours": 0,
+    "month": 0,
+    "observed_active_repositories": 0,
+    "observed_distinct_sources": 0,
+    "observed_fork_events": 0,
+    "observed_issue_events": 0,
+    "observed_pull_request_events": 0,
+    "observed_push_events": 0,
+    "observed_unique_articles": 0,
+    "observed_watch_events": 0,
+    "optional_metric_warnings": 253,
+    "publication_count": 0,
+    "pull_request_events": 11,
+    "push_events": 11,
+    "research_coverage_status": 0,
+    "technology_id": 0,
+    "unique_articles": 22,
+    "unique_institutions": 0,
+    "watch_events": 11
+  },
+  "output_sha256": "14604ca333ffc04f0c7d8af44a410a1b13bc24dc6d26319315a5cdfde9d1c1fe",
+  "rows": 264,
+  "schema": {
+    "fields": [
+      {
+        "metadata": {},
+        "name": "technology_id",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "month",
+        "nullable": true,
+        "type": "date"
+      },
+      {
+        "metadata": {},
+        "name": "publication_count",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "unique_institutions",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "research_coverage_status",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "push_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "active_repositories",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "pull_request_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "fork_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "issue_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "watch_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "developer_coverage_status",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "missing_archive_hours",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_push_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_active_repositories",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_pull_request_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_fork_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_issue_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_watch_events",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "optional_metric_warnings",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "unique_articles",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "distinct_sources",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "media_coverage_status",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "incomplete_source_days",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_unique_articles",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_distinct_sources",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "all_sources_complete",
+        "nullable": true,
+        "type": "boolean"
+      }
+    ],
+    "type": "struct"
+  },
+  "sources": {
+    "developer": {
+      "path": "/Users/ankush/Developer/signalfusion/outputs/tables/github/developer_monthly.csv",
+      "sha256": "bdc3d8916dc7fd78cb93f262e265377aaf0f61bcc84e4d2923fd6beb3933e27f"
+    },
+    "media": {
+      "path": "/Users/ankush/Developer/signalfusion/outputs/tables/media/media_monthly.csv",
+      "sha256": "e1ab2b808be2ba9c8fdd12a62ddb043396e6cae5e9bab7acb101d8f89a11f27c"
+    },
+    "research": {
+      "path": "/Users/ankush/Developer/signalfusion/outputs/tables/research/research_monthly.csv",
+      "sha256": "34c51072f47f80917a6c0babb8349f2ad491b9e0db21f9d66d87c0e9b49b9ec2"
+    }
+  },
+  "spark_version": "3.5.8",
+  "step": 14,
+  "technology_count": 11,
+  "technology_map_sha256": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb",
+  "window": {
+    "complete_months": 24,
+    "end_month": "2026-10-01",
+    "quarter_months": 3,
+    "start_month": "2024-11-01"
+  }
+}

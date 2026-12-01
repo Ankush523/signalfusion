@@ -1,0 +1,90 @@
+{
+  "acquisition_verification": "Caller-supplied raw exports; generated SQL is saved, but a BigQuery execution is not independently verified.",
+  "aliases_sha256": "82443b5c8f65ee53b1c9b42f6fa3153416175c12da199fd6b1a970e4ef6ac02d",
+  "articles": 3909,
+  "audit_decisions": {
+    "biological_genetics": 5,
+    "context_within_alias_only": 211,
+    "corporate_filing": 11,
+    "counted": 1448,
+    "healthcare_prior_authorization": 4,
+    "manual_review": 19,
+    "market_research_release": 126,
+    "missing_context": 2720,
+    "non_article_page": 1083,
+    "non_engineering_safety": 2,
+    "non_technical_planning": 2,
+    "physical_access_control": 28
+  },
+  "candidate_rows": 5714,
+  "counted_articles": 1258,
+  "dictionary_version": "1.0.0",
+  "eligible_text": "title + description (URLs never matched)",
+  "generated_at": "2026-12-01T18:48:07Z",
+  "incomplete_months": [
+    "2025-06-01",
+    "2025-07-01"
+  ],
+  "input_manifest": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/inputs.json",
+  "input_manifest_sha256": "84406cc71ab7beeca31a2caf20dcf0c1125254e40d0a9db87731a57f15608b5a",
+  "inputs": {
+    "aliases": {
+      "archived_path": "repository/outputs/handoff/rahul/gdelt_aliases_v1.csv",
+      "original_path": "/Users/ankush/Developer/signalfusion/outputs/handoff/rahul/gdelt_aliases_v1.csv",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/repository/outputs/handoff/rahul/gdelt_aliases_v1.csv",
+      "sha256": "82443b5c8f65ee53b1c9b42f6fa3153416175c12da199fd6b1a970e4ef6ac02d"
+    },
+    "candidates": {
+      "archived_path": "raw/candidates.csv",
+      "original_path": "/private/tmp/signalfusion-v14-p26qgr7d/candidates.csv",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/raw/candidates.csv",
+      "sha256": "b792c0f4765e447c60479262fd8937e9213eba3fdc6cef6033e19fb65886d1bb"
+    },
+    "config": {
+      "archived_path": "repository/config/media_v1_4.yml",
+      "original_path": "/Users/ankush/Developer/signalfusion/config/media_v1_4.yml",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/repository/config/media_v1_4.yml",
+      "sha256": "6716ef0e7247af63fb0e72d5dbdda00b630b297a6a8ff79085dc221c4185229f"
+    },
+    "daily_coverage": {
+      "archived_path": "raw/daily_coverage.csv",
+      "original_path": "/private/tmp/signalfusion-v14-p26qgr7d/daily_coverage.csv",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/raw/daily_coverage.csv",
+      "sha256": "bd561ce95e92d9757730d6b09f11b7fa09ddb2ff1d3ea8affbd9d0a8f332bfa2"
+    },
+    "generated_query": {
+      "archived_path": "query.sql",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/query.sql",
+      "sha256": "9740ce2e4c6341f74e06b193294df979e5054bb1288a4c97c815786d51ead960"
+    },
+    "media_rules": {
+      "archived_path": "repository/config/media_rules_v1.4.yml",
+      "original_path": "/Users/ankush/Developer/signalfusion/config/media_rules_v1.4.yml",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/repository/config/media_rules_v1.4.yml",
+      "sha256": "ef4ffdbe983acf8d0006f38b5ab36d08bf78eea8ac9432491eeb590dcc0ae1e8"
+    },
+    "review_overrides": {
+      "archived_path": "repository/config/media_review_overrides_v1.3.csv",
+      "original_path": "/Users/ankush/Developer/signalfusion/config/media_review_overrides_v1.3.csv",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/repository/config/media_review_overrides_v1.3.csv",
+      "sha256": "f3723ad9709e18ffb8fb1b2ba96aefb6da999d42582efcfa16773ee1a7b43233"
+    },
+    "technology_reference": {
+      "archived_path": "repository/outputs/handoff/rahul/technology_reference.csv",
+      "original_path": "/Users/ankush/Developer/signalfusion/outputs/handoff/rahul/technology_reference.csv",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/repository/outputs/handoff/rahul/technology_reference.csv",
+      "sha256": "46871955d5a3f6fe5be9394ae2ec90456f1379da73f847277f95b5760ea35cbc"
+    },
+    "template": {
+      "archived_path": "repository/outputs/handoff/rahul/media_monthly_template.csv",
+      "original_path": "/Users/ankush/Developer/signalfusion/outputs/handoff/rahul/media_monthly_template.csv",
+      "path": "/Users/ankush/Developer/signalfusion/data/bronze/gdelt/gdelt-v1.4-20261201/repository/outputs/handoff/rahul/media_monthly_template.csv",
+      "sha256": "eb59a7b407e7aa55ddd038f97b9755fa5396c95d9acbe963c80969c04187dbdd"
+    }
+  },
+  "media_rules_sha256": "ef4ffdbe983acf8d0006f38b5ab36d08bf78eea8ac9432491eeb590dcc0ae1e8",
+  "media_rules_version": "1.4.0",
+  "monthly_rows": 264,
+  "source_table": "gdelt-bq.gdeltv2.gal",
+  "text_normalization_version": "nfkc-casefold-alphanumeric-v1"
+}

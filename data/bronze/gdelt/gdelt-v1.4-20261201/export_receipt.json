@@ -1,0 +1,10 @@
+{
+  "jobs_file": "bigquery_jobs_v1_4.txt",
+  "jobs_file_sha256": "9c94e0431bfc8fbea0f923ed32fd044d9797a129b37dd9caca7e4a244066a625",
+  "local_query_md5": "e2c724dee5fa50554a7ec5eb2b969b90",
+  "provided_by": "Rahul",
+  "received_on": "2026-12-01",
+  "reported_query_md5": "e2c724dee5fa50554a7ec5eb2b969b90",
+  "verification": "Local CSV counts/date ranges and reported SQL MD5 agree. Job execution details are contributor-supplied, not independently checked against BigQuery.",
+  "zip_sha256": "50fa56d3bde253506e6d488d036e204358c8bc859b4ccc176fba413cc55c4584"
+}

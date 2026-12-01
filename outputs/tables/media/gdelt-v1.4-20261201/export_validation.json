@@ -1,0 +1,28 @@
+{
+  "active_monthly_promoted": false,
+  "article_replay_identical": true,
+  "candidate_rows": 5714,
+  "counted_articles": 1258,
+  "csv_counts_match_contributor_report": true,
+  "daily_coverage_rows": 730,
+  "distinct_raw_urls": 4011,
+  "incomplete_months": [
+    "2025-06-01",
+    "2025-07-01"
+  ],
+  "limitations": [
+    "BigQuery job evidence is contributor-supplied; no authenticated live verification.",
+    "Independent team matching validation remains Step 23."
+  ],
+  "monthly_reaggregation_identical": true,
+  "newly_counted_vs_v1_3": 11,
+  "no_longer_counted_vs_v1_3": 0,
+  "raw_snapshot_verified": true,
+  "receipt_path": "data/bronze/gdelt/gdelt-v1.4-20261201/export_receipt.json",
+  "receipt_sha256": "51726957f735c960ef39e5e1e2774dd7e15880bb30ba9a9e6a99ce4236a8dae7",
+  "received_on": "2026-12-01",
+  "reported_query_md5_matches": true,
+  "source_row_total": 359019929,
+  "step14_refreshed": false,
+  "unique_monthly_keys": 264
+}

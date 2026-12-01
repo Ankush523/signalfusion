@@ -1,0 +1,16 @@
+{
+  "findings": [
+    "Coverage gaps break lines instead of being zero-filled.",
+    "SF016 and SF019 constant-zero media series have undefined media correlations.",
+    "SF014 media correlations depend on a single article month.",
+    "Boundary lag peaks and clipped high scores need cautious interpretation."
+  ],
+  "notes_path": "docs/steps_15_22.md",
+  "plots": {
+    "outputs/charts/lead_lag/momentum-20261201-v2/lag_profiles.png": "85634e54a2ec48a7b5fb38d6b33e79315472149e8ff12e7b661481669033c8ac",
+    "outputs/charts/lead_lag/momentum-20261201-v2/monthly_scores.png": "cf8709020af66383b7ba1f9ebceab2d0bc529d5663e86b0931751a57bb85d986"
+  },
+  "reviewed_at": "2026-12-01T19:37:40.545556+00:00",
+  "reviewed_by": "Codex assistant",
+  "scope": "All 11 technology monthly-score panels and lag-profile panels; not independent team review."
+}

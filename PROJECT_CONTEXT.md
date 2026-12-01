@@ -901,30 +901,34 @@ Start only with:
 
 ## 26. Current implementation checkpoint
 
-Steps 1–12 have been implemented and rerun against a strict subset of the
-corrected global Top 50, as explicitly selected by Ankush. The authoritative
-scope is now 11 technologies, with dictionary v1.0.0 and 264 rows in each monthly
-research/developer table. Prior 12-technology outputs are versioned history.
+Steps 1–22 in §21 are implemented. The scope remains 11 technologies selected
+strictly from the corrected global Top 50, dictionary v1.0.0, and 24 complete
+months (November 2024–October 2026). Prior cohorts and outputs remain history.
+Steps 1–12 evidence and source limitations are in `docs/steps_1_12.md`.
 
-See `docs/steps_1_12.md` and `outputs/handoff/steps_1_12_status.json` for evidence,
-source limitations, and reproduction. Reviews here are assistant qualitative
-reviews; independent team validation and Step 23 are not claimed complete.
-June 2025 developer counts remain source-incomplete because two original archive
-hours are unavailable. Step 13 is complete with Rahul's reviewed GDELT v1.3
-delivery; media primary counts remain unknown for June and July 2025.
+Rahul's corrected v1.4 raw exports were received December 1, 2026, archived with
+checksums and replayed. The active media CSV now uses `gdelt-v1.4-20261201`:
+5,714 candidates, 1,258 counted article matches, and 264 monthly rows. The 11 new
+matches have an assistant review, including two borderline SF017 records requiring
+team attention. The fresh Step 14 run is `strict-media-v1.4-20261201`.
 
-Step 14 is complete: the three monthly CSVs have been joined with PySpark into
-264 unique technology-month rows, preserving source coverage, observed lower
-bounds, and optional-metric warnings. There are 242 rows with complete primary
-coverage across all three sources. See `docs/step_14_integration.md` and
-`outputs/tables/integration/strict-20261125/run.json` for reproduction and evidence.
-Step 15 (persist the unified table as Parquet) is next. No normalization, scoring,
-or later analytical stages have been performed.
+The active analytical run is `momentum-20261201-v2`. Steps 15–22 produced verified
+features/media/scores Parquet, frozen exact global P5/P95 bounds, R/D/M, TMI,
+3-Month TMI Change, Hype Gap, the October 2026 ranking, and 429 lag correlations
+with 33 summaries. Diagnostic plots for all technologies were visually inspected.
+All 101 tests passed; an independent numerical replay checked 2,081 values.
+See `docs/steps_15_22.md` and `outputs/handoff/active_pipeline.json` for evidence,
+paths, reproduction, and interpretation. An earlier failed analytics attempt is
+explicitly marked incomplete and is not an active dataset.
 
-Post-Step-14 audit correction: media v1.4 code now normalizes Unicode and
-punctuation in both acquisition SQL and Python matching, and snapshots raw
-inputs, configuration, and review overrides with checksums. Regression tests
-pass. The corrected extraction has not run: raw GDELT exports and BigQuery
-access are unavailable locally. See `outputs/handoff/rahul/media_v1_4/README.md`
-for the prepared SQL and required exports. Authoritative media and joined data
-remain the v1.3 baseline until the new extraction is reviewed and Step 14 reruns.
+Known source gaps remain NULL: June 2025 developer and June/July 2025 media
+metrics. There are 242 fully observed TMI rows and 187 defined three-month changes.
+The ranking uses TMI >=30 exactly as planned: six technologies qualify, but only
+Access control systems has a positive current three-month change. Negative changes
+are retained in rank order, not described as acceleration.
+
+Step 23 is next. Independent team matching review is not claimed complete;
+unlabeled research/repository/media queues are in `outputs/handoff/step23_review/`.
+Full-window technology selection/calibration and current source metadata make
+this a retrospective analysis, not prospective prediction or causal evidence.
+Steps 24–28 (case studies, benchmark, final figures, report, presentation) remain.

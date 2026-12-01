@@ -1,7 +1,9 @@
 # Steps 1–12 completion record
 
 The user explicitly chose a strict rebuild from the corrected global Top 50.
-No expanded review-pool exception is used. Steps 13 onward have not been started.
+No expanded review-pool exception is used. This document records the historical
+Steps 1–12 checkpoint; the current Steps 1–22 status is in PROJECT_CONTEXT.md §26
+and `outputs/handoff/active_pipeline.json`.
 
 | Step | Delivered evidence | Status |
 | --- | --- | --- |
@@ -105,9 +107,9 @@ The dependency snapshot was verified on macOS arm64/Python 3.12 with Java 17.
 Downloading the pinned model and dependencies needs network access; acquisition
 snapshots and model caches remain local and are ignored by Git where large.
 
-## Next boundary
+## Boundary recorded at completion of Steps 1–12
 
 Step 13 belongs to Rahul: GDELT `media_monthly`. Use the **updated 11-technology,
 264-row** files in `outputs/handoff/rahul/`, not the retired 12-technology
-template. No media ingestion, three-source join, normalization, scoring,
-lead-lag, benchmark, charts, or final report has been started here.
+template. That boundary is historical: media ingestion, integration and the
+analytical pipeline through Step 22 are now complete; see `docs/steps_15_22.md`.

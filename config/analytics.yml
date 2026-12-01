@@ -1,0 +1,29 @@
+project_config: config/project.yml
+integration_run: outputs/tables/integration/strict-media-v1.4-20261201
+technology_map: config/openalex_technology_map.csv
+dictionary_lock: config/dictionary_lock.json
+media_run: outputs/tables/media/gdelt-v1.4-20261201
+reference_period:
+  start_month: '2024-11-01'
+  end_month: '2026-10-01'
+  interpretation: retrospective_full_window
+normalization:
+  lower_percentile: 0.05
+  upper_percentile: 0.95
+  quantile_method: exact_linear
+ranking:
+  as_of_month: '2026-10-01'
+  minimum_tmi: 30
+lead_lag:
+  maximum_lag_months: 12
+  minimum_pairs: 8
+spark:
+  master: local[2]
+  shuffle_partitions: 2
+paths:
+  features: data/gold/technology_monthly_features
+  scores: data/gold/technology_scores
+  media_silver: data/silver/gdelt_tech_mentions
+  media_gold: data/gold/media_monthly
+  outputs: outputs/tables/analytics
+  charts: outputs/charts/lead_lag

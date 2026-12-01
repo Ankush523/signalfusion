@@ -1,0 +1,27 @@
+# GDELT v1.4: new Unicode-normalized extraction; do not reuse v1.1 candidates.
+# headline+description matching only, versioned context/exclusion rules,
+# stepwise URL normalization, day-level coverage with unknown incomplete months.
+start_month: '2024-11-01'
+end_month: '2026-10-01'
+dictionary_version: '1.0.0'
+aliases: outputs/handoff/rahul/gdelt_aliases_v1.csv
+technology_reference: outputs/handoff/rahul/technology_reference.csv
+template: outputs/handoff/rahul/media_monthly_template.csv
+media_rules: config/media_rules_v1.4.yml
+bigquery:
+  project: signalfusion-515722          # Rahul's BigQuery sandbox project
+  dataset: gdelt
+  source_table: gdelt-bq.gdeltv2.gal    # GDELT Article List: url, domain, title, desc, lang
+  mode: gal_candidates
+  maximum_gb_billed: 200                # ~140 GB for 24 months of title/desc/url
+  tables:
+    articles: media_candidates_v1_4
+    coverage: gal_daily_coverage_v1_4
+coverage:
+  # A day is complete when GDELT has rows for it and its volume is at least this
+  # share of the median daily volume over the window. A month is complete only
+  # when every calendar day is complete.
+  min_daily_volume_ratio: 0.5
+paths:
+  bronze: data/bronze/gdelt
+  outputs: outputs/tables/media

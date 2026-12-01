@@ -1,5 +1,10 @@
 # Corrected GDELT extraction — v1.4
 
+Received December 1, 2026: both full exports and job identifiers. Local checks
+and a versioned rebuild passed (`gdelt-v1.4-20261201`); see `status.json`.
+The instructions below document extraction and replay. Promotion and Step 14
+refresh are complete; v1.4 is active. Steps 15–22 use this corrected data.
+
 The prior candidate query discarded Unicode punctuation variants (e.g. “multi‑agent”
 and “multi–agent”). The Python matcher and SQL now normalize Unicode (NFKC), case,
 and non-alphanumeric separators before matching. The semantic review rules and
@@ -68,5 +73,5 @@ and rebuild Step 14 with a **new** run name, e.g.:
 .venv/bin/python -m signalfusion.transform.build_gold --run strict-media-v1.4-20261125
 ```
 
-The authoritative v1.3 media CSV and existing Step 14 output are unchanged until
-that rebuild. Their recorded hashes still identify the baseline data exactly.
+The promotion and fresh join above have now been performed. The previous v1.3
+source and Step 14 outputs remain preserved as versioned history, with hashes.

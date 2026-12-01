@@ -1,0 +1,8 @@
+{
+  "active_sha256": "e1ab2b808be2ba9c8fdd12a62ddb043396e6cae5e9bab7acb101d8f89a11f27c",
+  "assistant_review_rows": 11,
+  "independent_team_validation_complete": false,
+  "previous_sha256": "62324dd52cac01bb581310cb431728f856f95e822319a56ffdeaa20878f96bf3",
+  "promoted_at": "2026-12-01T18:58:50.131392+00:00",
+  "source": "outputs/tables/media/gdelt-v1.4-20261201/media_monthly.csv"
+}

@@ -1,13 +1,14 @@
 # Step 14 — three-source PySpark join
 
-Completed using the exact build order in PROJECT_CONTEXT.md §21. Step 13 is the
-reviewed GDELT v1.3 delivery; Step 14 joins its monthly table with research and
-developer metrics. Step 15 (Parquet persistence) remains next.
+Completed using the exact build order in PROJECT_CONTEXT.md §21. The current
+Step 14 run is `strict-media-v1.4-20261201`, using the active corrected media data.
+The earlier `strict-20261125` run remains historical. Steps 15–22 now follow this
+refreshed join; see `docs/steps_15_22.md`.
 
 ## Reproduce
 
 ```bash
-.venv/bin/python -m signalfusion.transform.build_gold --config config/integration.yml --run strict-20261125
+.venv/bin/python -m signalfusion.transform.build_gold --config config/integration.yml --run integration-reproduction
 .venv/bin/python -m pytest -q tests/test_integration.py
 ```
 
@@ -18,8 +19,8 @@ from the frozen technology map. Source locations and Spark settings are in
 
 ## Result
 
-- `outputs/tables/integration/strict-20261125/technology_monthly_features.csv`
-- `outputs/tables/integration/strict-20261125/run.json`
+- `outputs/tables/integration/strict-media-v1.4-20261201/technology_monthly_features.csv`
+- `outputs/tables/integration/strict-media-v1.4-20261201/run.json`
 
 The CSV is a reviewable checkpoint of the Spark join: 264 unique technology-month
 rows, 11 technologies, November 2024–October 2026. The Spark schema uses DATE for
@@ -53,14 +54,14 @@ unknown-versus-zero behavior, duplicate/missing/extra keys, malformed dates,
 invalid counts, and contradictory coverage or observed values.
 No scores or normalization bounds are computed. The small monthly checkpoint is
 collected after the Spark join for CSV export; the source-scale acquisition tables
-are not collected. Parquet storage is deliberately left to Step 15.
+are not collected. Parquet storage is handled separately by completed Step 15.
 
 The GDELT matching review remains assistant-based; independent team validation is
 Step 23. Sparse/zero matches (especially SF014/SF016/SF019) do not establish an
 absence of real-world media coverage.
 
-Following the audit, the v1.4 media normalization and raw-input snapshot fixes
-are implemented. This Step 14 output still uses the v1.3 baseline. The new media
-extraction and a fresh integration run await the raw exports described in
-`outputs/handoff/rahul/media_v1_4/README.md`. No rows were synthesized from the
+Following the audit, v1.4 media normalization and raw-input snapshots are active.
+The corrected exports arrived December 1; promotion and the fresh integration
+run are complete. See
+`outputs/handoff/rahul/media_v1_4/status.json`. No rows were synthesized from the
 incomplete audit exports to stand in for missing raw inputs.

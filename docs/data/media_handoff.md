@@ -1,17 +1,29 @@
-# Media (GDELT) monthly handoff — v1.3
+# Media (GDELT) monthly handoff — active v1.4
 
-Audit correction pending: v1.4 fixes Unicode/punctuation normalization and freezes
-raw inputs and review rules. The real extraction/rebuild has not run because raw
-exports and BigQuery access are unavailable locally. See
+Audit correction: v1.4 fixes Unicode/punctuation normalization and freezes raw
+inputs and review rules. Rahul's raw exports arrived December 1; the versioned
+`gdelt-v1.4-20261201` build and its raw replay have been verified. That build is
+active, and the refreshed join and Steps 15–22 are complete. See
 `outputs/handoff/rahul/media_v1_4/README.md` for the corrected SQL and handoff.
-The v1.3 files below remain the baseline. Their historical SQL/decisions were
+The v1.3 details below are history. Their historical SQL/decisions were
 produced by the pre-v1.4 code (`624503e`); current normalization code can change
 the candidate set and decisions, so use v1.4 and new run names for future builds.
 
 Owner: Rahul (GDELT/media). Step 13. Contract: `outputs/handoff/rahul/README.md`.
 
-**Authoritative table:** `outputs/tables/media/media_monthly.csv` (= run `gdelt-v1.3-20261124`).
+**Authoritative table:** `outputs/tables/media/media_monthly.csv` (= run `gdelt-v1.4-20261201`).
 264 rows, same IDs and months as `outputs/handoff/rahul/media_monthly_template.csv`.
+
+v1.4 contains 5,714 raw candidate rows, 3,909 technology/normalized-URL records,
+and 1,258 counted article matches. Eleven counted matches were recovered versus
+v1.3 (nine SF002, two SF017). Their assistant review is retained; the two SF017
+matches are borderline and queued for independent team attention. New media
+Silver/Gold Parquet is in run `momentum-20261201-v2`. Full raw input snapshots,
+checksums, contributor job evidence, export validation and promotion evidence
+are preserved. `outputs/handoff/active_pipeline.json` gives the current paths.
+
+The following pipeline/results sections describe v1.3 history unless explicitly
+marked v1.4. Current reproduction uses `config/media_v1_4.yml` and fresh run names.
 
 ```text
 technology_id,month,unique_articles,distinct_sources,coverage_status,

@@ -1,0 +1,18 @@
+{
+  "analytics_run": "outputs/tables/analytics/momentum-20261201-v2",
+  "completion_evidence": "outputs/tables/analytics/momentum-20261201-v2/completion.json",
+  "diagnostic_charts": "outputs/charts/lead_lag/momentum-20261201-v2",
+  "dictionary_version": "1.0.0",
+  "features_parquet": "data/gold/technology_monthly_features/momentum-20261201-v2",
+  "independent_matching_validation_complete": false,
+  "integration_run": "outputs/tables/integration/strict-media-v1.4-20261201",
+  "last_completed_step": 22,
+  "media_run": "outputs/tables/media/gdelt-v1.4-20261201",
+  "monthly_rows": 264,
+  "next_step": 23,
+  "normalization_bounds": "outputs/tables/analytics/momentum-20261201-v2/normalization_bounds.json",
+  "scores_parquet": "data/gold/technology_scores/momentum-20261201-v2",
+  "team_review": "outputs/handoff/step23_review",
+  "technology_count": 11,
+  "updated_at": "2026-12-01T19:37:40.549268+00:00"
+}
