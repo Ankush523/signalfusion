@@ -225,3 +225,19 @@ SF019,Mathematical information retrieval,mathematical formula retrieval,openalex
 SF019,Mathematical information retrieval,mathematical information retrieval,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
 SF019,Mathematical information retrieval,mathematical search,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
 SF019,Mathematical information retrieval,theorem retrieval,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF001,Cellular automata,life like,openalex,yes,automata;automaton;conway;drylife;llna,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF002,Multi-agent systems,agent based,openalex,yes,simulation;simulations;netlogo;agents;modeling;modelling,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF002,Multi-agent systems,multiagente,openalex,yes,arquitetura;sistemas;agentes,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF002,Multi-agent systems,multiagentes,openalex,yes,arquitetura;sistemas;agentes,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF003,Constraint programming,sat,openalex,yes,solver;solvers;formula;formulas;unsat;satisfiability;boolean;symmetry breaking,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF003,Constraint programming,backtracking,openalex,yes,sudoku;kakuro;constraint satisfaction,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF003,Constraint programming,pseudo boolean optimization,openalex,yes,solver;solvers;algorithm;algorithms;optimization,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF004,Evolutionary algorithms,algoritmos evolutivos,openalex,yes,selección;mutación;robótica;genéticos,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF004,Evolutionary algorithms,robótica evolutiva,openalex,yes,algoritmos;selección;mutación,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF014,AI planning,task planning,openalex,yes,agent;agents;robot;robots;robotics;llm;llms;computer use,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF014,AI planning,multitask planning,openalex,yes,agents;llm;llms;large language;recipe2plan,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF014,AI planning,hierarchical planning,openalex,yes,agent;agents;robot;robots;llm;llms,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF015,Access control systems,consent enforcement,openalex,yes,protocol;protocols;credential;credentials;security,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF015,Access control systems,authorization,openalex,yes,enforced;enforcement;policy;policies;permissions,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF015,Access control systems,authorisation,openalex,yes,enforced;enforcement;policy;policies;permissions,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF016,Cognitive computing,exocortex,openalex,yes,architecture;architectures;workspace;workspaces;computing;llm,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.

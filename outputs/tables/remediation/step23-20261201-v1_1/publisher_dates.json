@@ -1,0 +1,13 @@
+{
+  "config_sha256": "d3f06e189893c05c65174ffa387452ee625b87c7291b062bc65f42036816cc9b",
+  "input_sha256": "7a5b6492b9a3c2b3c6f96fd01971d3abd1f484ab3ba7398ba031d958559d44aa",
+  "source_interpretation": "Current publisher metadata checked against the frozen GDELT detection window; unavailable dates are not invented.",
+  "statuses": {
+    "consistent_publisher_month": 20,
+    "fetch_unresolved": 22,
+    "http_unavailable": 257,
+    "no_supported_publication_metadata": 191,
+    "verified_metadata": 730
+  },
+  "url_count": 1220
+}

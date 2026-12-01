@@ -1,26 +1,32 @@
 # SignalFusion: research-led technology discovery and signal comparison
 
-Final review report, December 1, 2026. Ankush Dutta (ad7822), Madeleine Pelli (mep9253), Rahul Radhakrishna (rr5324).
+Corrected final review report, December 1, 2026. Ankush Dutta (ad7822), Madeleine Pelli (mep9253), Rahul Radhakrishna (rr5324).
 
-## Abstract and status
+Corrected baseline 1.1.1; independent team review deferred to Ankush. Presentation browser/print verification is also deferred at his request.
 
-SignalFusion discovers fast-growing OpenAlex topics and compares monthly research output, public developer activity and media attention for a manually narrowed technology cohort. The frozen baseline covers 11 technologies and 24 months, November 2024–October 2026. It contains 264 technology-month rows, of which 242 have complete TMI and 187 have a defined three-month change. Access control systems is the only positive recent mover among six technologies meeting TMI≥30. Multi-agent systems has high measured activity but a slightly negative recent change. These results demonstrate the pipeline and provide exploratory comparisons.
+## Abstract
 
-This is a completed review deliverable with **provisional scientific conclusions**. Step 23's assistant review found five incorrect media matches, 13 relevant research exclusions in a spot check, unclear records and temporal anomalies. The active dictionary and score baseline retain those findings for auditability. Independent team validation and source remediation remain open. Steps 25–28 do not convert the baseline into validated causal or predictive evidence.
+The pipeline discovers growing OpenAlex topics, narrows the corrected global Top 50 to 11 technologies, and compares research, public developer and media activity over 24 complete calendar months (2024-11–2026-10). The corrected baseline contains 6,821 matched publications, 15,779 observed PushEvents in 47 fixed public repositories, and 1,187 technology-specific article URL matches. It retains all 264 technology-month rows, with 242 complete TMI values and 187 defined three-month changes. 7 technologies meet TMI≥30 and 2 have positive current three-month change.
 
-## 1. Research question and design
+Known matching, genre, scope and timing findings have been operationally resolved through versioned alias/rule changes, exclusions and explicit quarantine. This does not certify every source record or replace independent review. Publisher metadata is unavailable for part of the media corpus; archive gaps and retrospective selection remain material limits.
 
-Which research-discovered technologies also show developer activity and media attention, and how do their relative momentum and timing differ? The unit of analysis is one technology per complete calendar month. The project compares publications, PushEvents and unique normalized article URLs. It does not measure customers, deployments, commercial value or scientific truth. A negative Hype Gap is not an investment signal.
+## 1. Original question and what the evidence can answer
 
-The pipeline separates Bronze acquisition, Silver source matching, Gold monthly integration, scoring and evaluation. Python and PySpark perform production transforms; Parquet stores analytical layers. SentenceTransformers and ChromaDB propose aliases from representative text, while explicit reviewed rules determine matches. Jupyter remains exploratory. No streaming or orchestration system is required.
+**Can sustained growth in academic research identify emerging technologies before similar acceleration appears in developer activity and mainstream media coverage?**
 
-## 2. Discovery, cohort and dictionary
+The implementation tests this question with the specified descriptive lag correlations and contrasting case studies. It finds technology-specific associations rather than a universal sequence. The 24-month retrospective window, cohort selection using that same window, fixed current repository mappings, source gaps and multiple lag searches do not establish reliable early prediction. A positive lag maximum is an exploratory association, not causal evidence or an out-of-sample success rate.
 
-Madeleine's eight quarterly primary-topic exports and metadata supply the frozen discovery snapshots. The production transform includes all 4,516 metadata topics, including zero-count groups. It applies Year 1≥50, Year 2≥100, positive annual growth and at least three positive corresponding-quarter count comparisons. Of these topics, 3,406 pass; ranking by annual growth descending, then topic ID for ties, yields the corrected global Top 50. The cohort contains 11 identifiable technologies selected strictly within that Top 50, with all candidate dispositions recorded. These snapshots are reproducible local inputs, not a fresh global API census.
+Media operationalization is GDELT-captured news and technology editorial/press coverage. It includes trade sites, technical blogs and press releases, and is broader than strictly mainstream independent journalism. Aggregation-link pages, demos, events, market/vendor reports and unsupported generic mentions are excluded. Conclusions must use this actual scope. A strictly mainstream-editorial-only claim is not established by these inputs.
 
-The pinned all-MiniLM-L6-v2 model and persistent Chroma index produced 631 alias proposals from representative source documents. Reviewed dispositions lead to dictionary v1.0.0 with 226 source-scoped rows, including six explicit ambiguous-acronym rejections. Matching preserves source identifiers and logs unmatched/ambiguous records. Qualitative review here means assistant review; independent human approval is not implied.
+## 2. Discovery, scope and architecture
 
-| Technology ID | Canonical technology |
+All 4,516 metadata topics enter the eight-quarter discovery grid, including zero-count topic/quarter groups. The frozen filters require Year 1≥50, Year 2≥100, positive annual growth and at least three positive corresponding-quarter comparisons. Of these, 3,406 pass. Annual growth descending and topic-ID tie-breaking yield the corrected global Top 50. Every candidate has a recorded inclusion/exclusion rationale; all 11 selected technologies have rank≤50. Madeleine’s complete-quarter exports are frozen contributor snapshots, not an independently refreshed global API census.
+
+Production Python/PySpark modules separate acquisition, canonical matching, monthly aggregation, Gold integration, scoring and evaluation. Bronze stores source evidence, Silver stores matched/unmatched records and Gold uses Parquet. Jupyter remains exploratory. No Kafka, Airflow or streaming dependency enters the MVP.
+
+The pinned MiniLM SentenceTransformer and persistent Chroma index generated 631 reviewed proposals from representative text. Vector distance proposes aliases and never sets counts or scores. Dictionary 1.1.1 inherits the validated cohort and GitHub/media aliases, adds 16 contextual research phrases and freezes the new eligibility/genre decisions. Prior dictionary versions and analytical outputs remain preserved. Independent human approval is not claimed.
+
+| ID | Canonical technology |
 | --- | --- |
 | SF001 | Cellular automata |
 | SF002 | Multi-agent systems |
@@ -34,127 +40,158 @@ The pinned all-MiniLM-L6-v2 model and persistent Chroma index produced 631 alias
 | SF018 | Scientific workflow systems |
 | SF019 | Mathematical information retrieval |
 
-## 3. Source pipelines and missingness
+## 3. Step 23 corrections and source quality
 
-Research matching retains 5,852 publications from 21,853 candidates, with publication dates and institution provenance. Developer processing uses 47 stable-ID repository mappings and records 15,779 observed PushEvents. The public GH Archive mirror lacks original event IDs, so independent event-ID deduplication over the complete mirrored history is unavailable. Preserved original gap-hour data retain IDs and exclude replaced mirror hours. This limitation survives aggregation.
+All five original media false positives are no longer counted, and all 13 confirmed research misses now match through contextual aliases. The original 17 unclear research records and four unclear media records are excluded from primary counts or quarantined, with their uncertainty preserved rather than relabelled as irrelevant. Broader checks recover 1,009 research matches and remove 40 previously counted records, for a net increase of 969. Media eligibility/timing corrections remove 71 previously counted URL matches.
 
-Rahul's corrected GDELT v1.4 exports contain 5,714 candidates and daily coverage evidence. The active pipeline counts 1,258 technology-specific article matches. URL-level uniqueness does not guarantee distinct editorial stories or eliminate syndication. Blogs, press releases, opinion and sponsored content can qualify. Media month reflects earliest matching GDELT detection inside the selected window, not publisher date or first-ever appearance. A publisher-confirmed 2021 tutorial detected in September 2026 demonstrates the temporal distinction.
+The semantic corrections cover Life-like automata, multilingual multi-agent/evolutionary terms, SAT/pseudo-Boolean solving, task planning, authorization enforcement and exocortex architectures. Ambiguous expansions require separate contextual evidence. A historical AUTOMATA work matches the official 2016 conference abstract and is excluded from the present publication window. Explicit presentations, workshop/session invitations, preregistrations and peer-review artifacts do not count merely because OpenAlex labels them article/preprint. Generic safety services, hardware safety, scientific-AI applications and unsupported provenance mentions cannot stand in for the narrowed software technologies.
 
-June 2025 developer coverage lacks two hours; June/July 2025 media coverage is incomplete. Primary counts remain NULL, with observed lower bounds retained separately. December 2025 optional fork counts also remain NULL because three records are unattributable, while PushEvents remain usable. The full technology-month grid is retained. Missing component values produce missing TMI, Hype Gap and any dependent three-month change. They are never replaced with zero.
+The additional 85-record assistant review precedes the final corrections. Its denominators are retained below; it was used to refine the rules, so it is **not an independent post-correction holdout or population accuracy estimate**. All 14 records judged incorrect or unclear in that sample are no longer in primary counts. The original 198-record review remains preserved with its original labels and denominators.
 
-## 4. Frozen scoring and timing methods
+| Additional sample | Reviewed | Correct | Incorrect | Unclear | Precision among decided | Correct/all |
+| --- | --- | --- | --- | --- | --- | --- |
+| research | 55 | 45 | 4 | 6 | 91.8% | 81.8% |
+| media | 30 | 26 | 3 | 1 | 89.7% | 86.7% |
 
-For each primary metric x, compute x_log=log(1+x). Compute score=100×(x_log−P5)/(P95−P5), clipped to [0,100]. The percentile bounds are global per metric across all selected technologies and the full reference period, using exact continuous linear percentiles over non-NULL counts.
+Publisher metadata was checked for all 1,220 URLs counted at the first correction pass. A date or consistent publication month is available for 750 (61.5%). The rest remain explicitly unavailable/unsupported, including blocked pages. Raw HTML hashes and extraction evidence are saved. Page-level publication tags and article JSON-LD take priority over sidebar dates; same-month timezone differences do not require inventing a day. Known pre-window articles are excluded, and publisher dates later than their assigned detection month are quarantined.
 
-| Component | Primary count | P5 log | P95 log | Known rows |
+| Publisher-date outcome | URLs |
+| --- | --- |
+| consistent_publisher_month | 20 |
+| fetch_unresolved | 22 |
+| http_unavailable | 257 |
+| no_supported_publication_metadata | 191 |
+| verified_metadata | 730 |
+
+Media month remains the earliest matched GDELT observation within the window. The correction does not fabricate publication dates, move old evidence into an invented month, or claim first-ever discovery. Current publisher metadata may reflect later edits, so timing conflicts are quarantined and logged rather than backfilled. Content relevance, publication genre and temporal fidelity are separate checks. The record-level [remediation report](../../outputs/tables/remediation/step23-20261201-v1_1/REPORT.md) and [change ledger](../../outputs/tables/remediation/step23-20261201-v1_1/media_changes.csv) preserve every action.
+
+## 4. Monthly tables, coverage and provenance
+
+Research candidates and all non-matches retain source IDs, titles/abstracts, type, acquisition file, observed metadata date and review rationale. Publication/institution aggregation independently reconciles with the prepared records. Developer metrics keep stable repository-ID mappings and archive-hour coverage. Its source mirror lacks original event IDs, so full mirrored-history event-ID deduplication remains unverified; preserved replacement-hour records retain IDs. Media deduplicates normalized URLs per technology, which does not deduplicate all syndications or prove every source is independent.
+
+June 2025 developer coverage lacks two hours; June/July 2025 media coverage is incomplete. Primary counts stay NULL and observed lower bounds remain separate. December 2025 optional ForkEvent counts also remain NULL because three records cannot be attributed; PushEvents stay usable. Zero means known absence in a covered month, never missing acquisition. The complete technology×month grid preserves 264 unique keys.
+
+## 5. Frozen scores and numerical verification
+
+For each source’s primary count x, x_log=log(1+x), then score=clip(100×(x_log−P5)/(P95−P5),0,100). Bounds are global per metric across all selected technologies and months, using exact continuous linear percentiles over non-NULL counts. Each corrected dataset has newly frozen bounds; historical versions retain theirs.
+
+| Component | Count | P5 log | P95 log | Known rows |
 | --- | --- | --- | --- | --- |
 | D | push_events | 0.000000 | 5.472060 | 253 |
-| M | unique_articles | 0.000000 | 3.736465 | 242 |
-| R | publication_count | 0.000000 | 4.324692 | 264 |
+| M | unique_articles | 0.000000 | 3.712337 | 242 |
+| R | publication_count | 0.000000 | 4.604347 | 264 |
 
-R, D and M represent normalized publications, PushEvents and unique article URLs. TMI=(R+D+M)/3. The 3-Month TMI Change is TMI(t)−TMI(t−3 calendar months). Hype Gap=M−(R+D)/2. Equal weights are the frozen project convention, not empirically learned causal weights. Clipping can conceal large raw-count changes near score 100.
+R represents publications, D PushEvents and M unique article URLs. TMI=(R+D+M)/3. The 3-Month TMI Change is TMI(t)−TMI(t−3 calendar months). Hype Gap=M−(R+D)/2. Unknown components propagate into composites. Equal weights and clipping are frozen project conventions; near-100 scores can conceal raw-count changes. Full-window calibration is retrospective and is never described as leakage-free forecasting.
 
-The emerging ranking retains latest-month TMI≥30 and sorts by descending three-month change. Negative movers remain eligible. Lead-lag analysis uses signed Pearson correlations for R→D, R→M and D→M at calendar lags 0–12, with at least eight valid pairs and nonconstant series. Positive lag compares the first signal now with the second later. Ties favor the smallest lag. A negative maximum means no positive association; constant series yield no defined peak. Multiple lag searches, small samples, trends, autocorrelation and boundary maxima limit interpretation. There is no significance or causality claim. Full-window cohort selection and calibration make this retrospective analysis, not leakage-free forecasting.
+An independent Python replay verifies all 264 feature rows, 2,081 numerical values and 429 lag correlations against the Spark outputs, with maximum absolute difference 1.4210854715202004e-14. Verified Parquet round trips preserve the saved row multisets.
 
-## 5. Results
+## 6. Corrected results
 
-### Emerging ranking, October 2026
+### Emerging ranking
+
+The latest-month threshold is TMI≥30. Eligible technologies are ordered by descending three-month change, including negative movers.
 
 | Rank | Technology | TMI | 3M Change | R | D | M | Hype Gap |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Access control systems | 61.74 | 12.07 | 92.66 | 20.08 | 72.48 | 16.11 |
-| 2 | Multi-agent systems | 99.01 | -0.99 | 100.00 | 97.63 | 99.39 | 0.57 |
-| 3 | Quasicrystalline materials | 39.52 | -3.62 | 100.00 | 0.00 | 18.55 | -31.45 |
-| 4 | Constraint programming | 41.82 | -4.49 | 53.24 | 72.21 | 0.00 | -62.73 |
-| 5 | Evolutionary algorithms | 37.21 | -13.08 | 82.21 | 29.41 | 0.00 | -55.81 |
-| 6 | Scientific workflow systems | 37.11 | -21.41 | 69.27 | 12.67 | 29.40 | -11.57 |
+| 1 | Access control systems | 64.34 | 11.94 | 100.00 | 20.08 | 72.95 | 12.91 |
+| 2 | Constraint programming | 50.01 | 0.21 | 77.83 | 72.21 | 0.00 | -75.02 |
+| 3 | Multi-agent systems | 99.00 | -1.00 | 100.00 | 97.63 | 99.37 | 0.55 |
+| 4 | AI planning | 30.73 | -4.15 | 62.77 | 29.41 | 0.00 | -46.09 |
+| 5 | Quasicrystalline materials | 33.33 | -9.86 | 100.00 | 0.00 | 0.00 | -50.00 |
+| 6 | Evolutionary algorithms | 35.75 | -13.09 | 77.83 | 29.41 | 0.00 | -53.62 |
+| 7 | Scientific workflow systems | 35.77 | -16.75 | 65.06 | 12.67 | 29.59 | -9.27 |
 
-![emerging ranking](../../outputs/charts/final/step26-20261201/emerging_ranking.png)
-Access control systems increases 12.07 TMI points over July–October 2026. Media contributes 9.80 points, research 2.26 and developer activity zero. Multi-agent systems remains near saturation at TMI 99.01 but decreases 0.99 points; its raw publication increase does not raise an already clipped R score. Five remaining technologies fall below TMI 30 and therefore do not enter the emerging ranking.
+![emerging ranking](../../outputs/charts/final/step26-remediated-20261201/emerging_ranking.png)
 
-### Full-cohort time series and Hype Gap
+Positive eligible movers are Access control systems (+11.94), Constraint programming (+0.21). A small positive change is not proof of statistically reliable acceleration. Current TMI and recent change answer different questions; mature/high-activity technologies can have a flat or negative change.
 
-![tmi overview](../../outputs/charts/final/step26-20261201/tmi_overview.png)
+### Monthly signals and Hype Gap
 
-![hype gap](../../outputs/charts/final/step26-20261201/hype_gap.png)
+![tmi overview](../../outputs/charts/final/step26-remediated-20261201/tmi_overview.png)
+
+![hype gap](../../outputs/charts/final/step26-remediated-20261201/hype_gap.png)
 
 | ID | Technology | Technical activity (R+D)/2 | M | Hype Gap |
 | --- | --- | --- | --- | --- |
-| SF001 | Cellular automata | 43.21 | 0.00 | -43.21 |
-| SF002 | Multi-agent systems | 98.81 | 99.39 | 0.57 |
-| SF003 | Constraint programming | 62.73 | 0.00 | -62.73 |
-| SF004 | Evolutionary algorithms | 55.81 | 0.00 | -55.81 |
-| SF013 | Quasicrystalline materials | 50.00 | 18.55 | -31.45 |
-| SF014 | AI planning | 41.33 | 0.00 | -41.33 |
-| SF015 | Access control systems | 56.37 | 72.48 | 16.11 |
-| SF016 | Cognitive computing | 43.04 | 0.00 | -43.04 |
-| SF017 | Safety assurance tooling | 37.76 | 0.00 | -37.76 |
-| SF018 | Scientific workflow systems | 40.97 | 29.40 | -11.57 |
-| SF019 | Mathematical information retrieval | 20.68 | 0.00 | -20.68 |
+| SF001 | Cellular automata | 40.84 | 0.00 | -40.84 |
+| SF002 | Multi-agent systems | 98.81 | 99.37 | 0.55 |
+| SF003 | Constraint programming | 75.02 | 0.00 | -75.02 |
+| SF004 | Evolutionary algorithms | 53.62 | 0.00 | -53.62 |
+| SF013 | Quasicrystalline materials | 50.00 | 0.00 | -50.00 |
+| SF014 | AI planning | 46.09 | 0.00 | -46.09 |
+| SF015 | Access control systems | 60.04 | 72.95 | 12.91 |
+| SF016 | Cognitive computing | 41.58 | 0.00 | -41.58 |
+| SF017 | Safety assurance tooling | 33.90 | 0.00 | -33.90 |
+| SF018 | Scientific workflow systems | 38.87 | 29.59 | -9.27 |
+| SF019 | Mathematical information retrieval | 20.19 | 0.00 | -20.19 |
 
-The diagonal in the scatter plot marks equal media and technical scores. Position relative to it describes a normalized balance only. Low M can reflect matching/source limitations. Individual monthly R/D/M/TMI figures for every technology are in the [figure gallery](../../outputs/charts/final/step26-20261201/README.md).
+The scatter diagonal marks equal media and technical scores. Hype Gap describes relative normalized attention; it does not establish irrational hype, commercial adoption or economic undervaluation. Zero/sparse matched media can reflect coverage and naming limits. [Individual R/D/M/TMI plots for every technology](../../outputs/charts/final/step26-remediated-20261201/README.md) accompany the overview.
 
 ### Lead-lag results
 
-![lead lag](../../outputs/charts/final/step26-20261201/lead_lag.png)
+Each pair uses calendar lags 0–12 and at least eight complete pairs. Positive lag compares the first signal now with the second later. The reported peak is the maximum signed Pearson correlation, with ties favoring the smaller lag. Negative maxima mean no positive association, and constant series have no defined lag.
 
-| ID | Pair | Lag months | Pearson r | Pairs | Interpretation |
+![lead lag](../../outputs/charts/final/step26-remediated-20261201/lead_lag.png)
+
+| ID | Pair | Lag months | r | Pairs | Status |
 | --- | --- | --- | --- | --- | --- |
-| SF001 | developer to media | 9 | 0.442 | 14 | positive descriptive peak |
-| SF001 | research to developer | 12 | -0.009 | 12 | no positive association |
-| SF001 | research to media | 1 | 0.189 | 21 | positive descriptive peak |
-| SF002 | developer to media | 12 | -0.157 | 11 | no positive association |
-| SF002 | research to developer | 9 | 0.428 | 15 | positive descriptive peak |
-| SF002 | research to media | 0 | 0.681 | 22 | contemporaneous peak |
-| SF003 | developer to media | 12 | 0.484 | 11 | positive descriptive peak |
-| SF003 | research to developer | 12 | 0.305 | 12 | positive descriptive peak |
-| SF003 | research to media | 11 | 0.128 | 13 | positive descriptive peak |
-| SF004 | developer to media | 4 | 0.404 | 17 | positive descriptive peak |
-| SF004 | research to developer | 12 | 0.616 | 12 | positive descriptive peak |
-| SF004 | research to media | 8 | 0.548 | 15 | positive descriptive peak |
-| SF013 | developer to media | 2 | 0.204 | 19 | positive descriptive peak |
-| SF013 | research to developer | 11 | 0.428 | 13 | positive descriptive peak |
-| SF013 | research to media | 11 | 0.353 | 13 | positive descriptive peak |
-| SF014 | developer to media | 0 | 0.207 | 22 | contemporaneous peak |
-| SF014 | research to developer | 11 | 0.206 | 13 | positive descriptive peak |
-| SF014 | research to media | 1 | 0.355 | 21 | positive descriptive peak |
-| SF015 | developer to media | 9 | 0.552 | 14 | positive descriptive peak |
-| SF015 | research to developer | 12 | 0.707 | 12 | positive descriptive peak |
-| SF015 | research to media | 0 | 0.454 | 22 | contemporaneous peak |
+| SF001 | developer to media | 7 | 0.44 | 14 | positive descriptive peak |
+| SF001 | research to developer | 12 | 0.02 | 12 | positive descriptive peak |
+| SF001 | research to media | 9 | 0.14 | 15 | positive descriptive peak |
+| SF002 | developer to media | 12 | -0.15 | 11 | no positive association |
+| SF002 | research to developer | 9 | 0.35 | 15 | positive descriptive peak |
+| SF002 | research to media | 0 | 0.67 | 22 | contemporaneous peak |
+| SF003 | developer to media | 2 | 0.46 | 19 | positive descriptive peak |
+| SF003 | research to developer | 12 | 0.28 | 12 | positive descriptive peak |
+| SF003 | research to media | 9 | 0.13 | 15 | positive descriptive peak |
+| SF004 | developer to media | 4 | 0.40 | 17 | positive descriptive peak |
+| SF004 | research to developer | 12 | 0.62 | 12 | positive descriptive peak |
+| SF004 | research to media | 10 | 0.45 | 14 | positive descriptive peak |
+| SF013 | developer to media | 2 | 0.17 | 19 | positive descriptive peak |
+| SF013 | research to developer | 11 | 0.40 | 13 | positive descriptive peak |
+| SF013 | research to media | 12 | 0.29 | 12 | positive descriptive peak |
+| SF014 | developer to media | 0 | 0.21 | 22 | contemporaneous peak |
+| SF014 | research to developer | 11 | 0.19 | 13 | positive descriptive peak |
+| SF014 | research to media | 5 | 0.48 | 17 | positive descriptive peak |
+| SF015 | developer to media | 9 | 0.55 | 14 | positive descriptive peak |
+| SF015 | research to developer | 12 | 0.69 | 12 | positive descriptive peak |
+| SF015 | research to media | 0 | 0.46 | 22 | contemporaneous peak |
 | SF016 | developer to media | undefined | undefined | — | no valid lag |
-| SF016 | research to developer | 0 | 0.579 | 23 | contemporaneous peak |
+| SF016 | research to developer | 0 | 0.57 | 23 | contemporaneous peak |
 | SF016 | research to media | undefined | undefined | — | no valid lag |
-| SF017 | developer to media | 2 | 0.428 | 19 | positive descriptive peak |
-| SF017 | research to developer | 4 | 0.580 | 19 | positive descriptive peak |
-| SF017 | research to media | 1 | 0.493 | 21 | positive descriptive peak |
-| SF018 | developer to media | 11 | 0.066 | 12 | positive descriptive peak |
-| SF018 | research to developer | 10 | -0.221 | 14 | no positive association |
-| SF018 | research to media | 3 | 0.719 | 19 | positive descriptive peak |
+| SF017 | developer to media | 4 | 0.42 | 17 | positive descriptive peak |
+| SF017 | research to developer | 4 | 0.64 | 19 | positive descriptive peak |
+| SF017 | research to media | 8 | 0.64 | 15 | positive descriptive peak |
+| SF018 | developer to media | 11 | -0.21 | 12 | no positive association |
+| SF018 | research to developer | 10 | -0.18 | 14 | no positive association |
+| SF018 | research to media | 3 | 0.60 | 19 | positive descriptive peak |
 | SF019 | developer to media | undefined | undefined | — | no valid lag |
-| SF019 | research to developer | 10 | 0.524 | 14 | positive descriptive peak |
+| SF019 | research to developer | 10 | 0.52 | 14 | positive descriptive peak |
 | SF019 | research to media | undefined | undefined | — | no valid lag |
 
-The selected peaks do not establish one general sequence. For example, scientific workflow systems has no positive R→D relationship even though R→M peaks at three months. Evolutionary algorithms' baseline R→M peak shifts from eight to ten months after excluding one known-old article. Mathematical information retrieval has constant-zero media, making both media-related correlations undefined.
+There is no universal research→developer→media chain. Short series, trends, autocorrelation, saturation, pairwise deletion, boundary maxima and trying 13 lags limit inference. No significance test, causality or validated early-detection performance is claimed. Signals already present in November 2024 cannot establish their earlier order of emergence.
 
-## 6. Matching validation and five case studies
+## 7. Five regenerated case studies
 
-The assistant reviewed 198 queued records. Counted research matches have 52 correct, zero incorrect and three unclear among 55: decided-sample precision is 52/52, while confirmed-correct fraction across all 55 is 94.5%. All 47 repository mappings are supported within the selected cohort. Media has 32 correct, five incorrect and four unclear among 41: decided-sample precision is 32/37=86.5%, while confirmed-correct fraction is 32/41=78.0%. These technology-stratified, unweighted checks do not estimate population accuracy or recall. A separate excluded-research spot check has 13 relevant misses among 55 records, with 14 unclear; it supplies correction leads, not a recall statistic.
+All five cases have current monthly evidence, R/D/M/TMI/change/Hype Gap charts, source examples and a previous-version comparison. Each version uses its own frozen bounds, so differences combine source corrections with recalibration. They are not the isolated effect of one exclusion.
 
-- [Multi-agent systems: High activity with a clipped plateau](../../outputs/case_studies/step24-20261201/SF002_multi_agent_systems.md). October TMI 99.01, three-month change -0.99.
-- [Evolutionary algorithms: Research/developer divergence and a fragile lag](../../outputs/case_studies/step24-20261201/SF004_evolutionary_algorithms.md). October TMI 37.21, three-month change -13.08.
-- [Access control systems: Media-led recent momentum](../../outputs/case_studies/step24-20261201/SF015_access_control_systems.md). October TMI 61.74, three-month change +12.07.
-- [Scientific workflow systems: A decline that survives confirmed media exclusions](../../outputs/case_studies/step24-20261201/SF018_scientific_workflow_systems.md). October TMI 37.11, three-month change -21.41.
-- [Mathematical information retrieval: Sparse cross-source coverage](../../outputs/case_studies/step24-20261201/SF019_mathematical_information_retrieval.md). October TMI 13.79, three-month change +5.34.
+| Case | Current TMI | 3M Change | Hype Gap |
+| --- | --- | --- | --- |
+| [Multi-agent systems](../../outputs/case_studies/step24-remediated-20261201/SF002_case.md) | 99.00 | -1.00 | 0.55 |
+| [Evolutionary algorithms](../../outputs/case_studies/step24-remediated-20261201/SF004_case.md) | 35.75 | -13.09 | -53.62 |
+| [Access control systems](../../outputs/case_studies/step24-remediated-20261201/SF015_case.md) | 64.34 | 11.94 | 12.91 |
+| [Scientific workflow systems](../../outputs/case_studies/step24-remediated-20261201/SF018_case.md) | 35.77 | -16.75 | -9.27 |
+| [Mathematical information retrieval](../../outputs/case_studies/step24-remediated-20261201/SF019_case.md) | 13.46 | 5.02 | -20.19 |
 
-Case-study sensitivity removes the five confirmed media false positives, then also one publisher-confirmed old tutorial. These counterfactuals preserve NULLs and fixed baseline bounds; hypothetical M-bound refits remain identical. Workflow systems' change becomes −19.42 rather than −21.41 because its July comparator changes, while October TMI remains 37.11. The other three cases are unchanged by these particular exclusions. The research misses and unclear media records remain unresolved. None of these diagnostics modifies the active baseline or substitutes for fresh independent validation.
+Multi-agent systems illustrates saturation; evolutionary algorithms illustrates divergence and timing sensitivity; access control illustrates source contributions to positive recent momentum; workflow systems illustrates how correcting the earlier comparator affects recent change; mathematical information retrieval illustrates sparse media and mirror-activity limits. These are deliberate contrasts, not a representative sample of all technologies.
 
-## 7. Spark / Parquet experiment
+## 8. Spark / Parquet experiment
 
-The experiment processes one and then three actual GH Archive hours, containing 197,569 and 545,401 records. It never replicates rows. Each layout stores the same eight-column projection: event ID/type, repository ID/name, actor ID, timestamp, month and source. The comparison is uncompressed CSV versus Snappy Parquet, unpartitioned and partitioned by month. It is not a full-JSON versus projection size comparison. The three raw gzip inputs total 247.45 MiB.
+The benchmark remains valid because its raw GH Archive inputs did not change. It uses 197,569 events from one real hour and 545,401 events from three real hours, with no replication. Every layout contains the same eight-column projection: event ID/type, repository ID/name, actor ID, timestamp, month and source. The experiment compares uncompressed CSV, unpartitioned Snappy Parquet and month-partitioned Snappy Parquet. It does not compare full raw JSON size against a smaller projection.
 
-Environment: Spark 3.5.8, Python 3.12.14, arm64, local[2], four shuffle partitions, adaptive execution disabled. Each layout/query receives one warmup and three measured trials in deterministic shuffled order. Queries aggregate event counts and distinct repositories by month/type, either over all months or selecting November 2024. Dataset reads and query planning occur inside the timed interval; startup/conversion are separate. The OS filesystem cache is not flushed. One-vs-three input hours is a bounded local scaling experiment, not a cluster throughput demonstration.
+Spark 3.5.8 runs local[2] with four shuffle partitions and adaptive execution disabled. Each size/layout/query has one warmup and three measured trials in deterministic shuffled order: 36 measured queries total. Queries count events and distinct repositories by month/type, either full scan or November 2024 selective scan. Timings include read planning and execution, exclude Spark startup/conversion, and do not flush filesystem caches. Writes are separate single observations after source materialization.
 
-| Scale | Layout | Records | Data MiB | Files | Write seconds |
+| Scale | Layout | Rows | Data MiB | Files | Write s |
 | --- | --- | --- | --- | --- | --- |
 | one_hour | csv | 197,569 | 21.00 | 1 | 0.320 |
 | one_hour | parquet | 197,569 | 5.46 | 1 | 0.670 |
@@ -163,7 +200,7 @@ Environment: Spark 3.5.8, Python 3.12.14, arm64, local[2], four shuffle partitio
 | three_hours | parquet | 545,401 | 16.12 | 3 | 0.439 |
 | three_hours | partitioned_parquet | 545,401 | 16.12 | 3 | 0.662 |
 
-![benchmark storage](../../outputs/charts/final/step26-20261201/benchmark_storage.png)
+![benchmark storage](../../outputs/charts/final/step26-remediated-20261201/benchmark_storage.png)
 
 | Scale | Layout | Query | Median s | Range s | Input MiB | Stages | Shuffle write MiB |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -180,38 +217,47 @@ Environment: Spark 3.5.8, Python 3.12.14, arm64, local[2], four shuffle partitio
 | three_hours | partitioned_parquet | full_scan | 0.237 | 0.233–0.253 | 3.249 | 4 | 5.022 |
 | three_hours | partitioned_parquet | selective_month | 0.147 | 0.147–0.166 | 1.157 | 4 | 1.690 |
 
-![benchmark runtime](../../outputs/charts/final/step26-20261201/benchmark_runtime.png)
+![benchmark runtime](../../outputs/charts/final/step26-remediated-20261201/benchmark_runtime.png)
 
-For 545,401 records, unpartitioned Parquet reduces data-file storage by 72.4% and runs the full-scan query 1.69× as fast as CSV in this run. Column pruning and compressed columnar storage reduce measured input bytes. The selective unpartitioned Parquet scan also reads far less than its full scan, consistent with filtering/row-group statistics. The partitioned plan explicitly contains partition filters, but it is slower here than unpartitioned Parquet for both larger queries. Listing/planning overhead and small files can outweigh pruning benefits at this scale. The one-hour case has no partition selectivity and CSV is slightly faster on its full scan. The evidence supports Parquet for storage and larger reads, and supports evaluating partition granularity against actual workloads rather than claiming universal speedups.
+At the larger size, unpartitioned Parquet uses 72.4% less data-file storage and its full scan is 1.69× as fast as CSV in this run. Month partitioning is slower than unpartitioned Parquet here, and the one-hour CSV full scan is slightly faster. Compressed columnar reads and pruning reduce task input bytes; listing/planning overhead and small files can outweigh partitioning benefits at modest scale.
 
-Spark listener task metrics supply input bytes, submitted/executed stage counts, tasks and shuffle bytes for each measured job group. These counters are not physical disk I/O, and metadata read jobs can add stages. Full scans require shuffles for grouping and distinct repositories in every layout. Query-result digests agree across layouts and repetitions, and exceptAll round trips verify the record multiset in every layout. Write timings are single observations after source materialization and should not be interpreted as repeated throughput estimates. Storage sizes exclude sidecars and event logs. Source hashes, query plans, trial order and all 36 trials are preserved; full event logs and generated datasets remain in the local ignored cache. Earlier socket/schema-failed attempts are explicitly incomplete and excluded from the measured run.
+All six storage round trips preserve the record multiset and all query-result digests agree across layouts/trials. Spark listener metrics retain input bytes, stages/tasks and shuffle reads/writes by job group, with plans and trial orders. Task input bytes are not physical disk reads. Storage excludes sidecars/event logs. This is a bounded local scaling experiment, not evidence of cluster throughput.
 
-## 8. Reproduction and provenance
+## 9. Exact-plan audit and completion boundary
 
-The current baseline pointer is [active_pipeline.json](../../outputs/handoff/active_pipeline.json). Exact discovery/source reproduction is documented in [Steps 1–12](../steps_1_12.md), integration in [Step 14](../step_14_integration.md), and frozen analytical reproduction in [Steps 15–22](../steps_15_22.md). Local Python/Java dependencies are pinned in requirements.lock. Install the analysis extra for Matplotlib. Original acquisition or model downloads require network access, but this report uses existing local snapshots and makes no new paid queries.
+The [28-step audit](../../outputs/tables/remediation/step23-20261201-v1_1/PROJECT_AUDIT.md) checks the exact build order, equation/storage evidence, source provenance, canonical scope, validation and final outputs. The original research question stays unchanged. The engineering deliverables implement the planned retrospective method; they do not guarantee a positive or predictive answer.
+
+Known source-review findings are operationally closed: confirmed errors are excluded, supported misses recovered, and uncertain records quarantined from primary counts. Remaining limits are not silently erased: incomplete archive/media periods, unverified original event-ID deduplication in the mirror, unavailable publisher dates, broader-than-mainstream media mix, current source metadata, sparse series and retrospective selection/calibration. Independent team review and presentation browser/print verification remain explicitly deferred to Ankush.
+
+## 10. Reproduction
+
+Reuse frozen source snapshots and publisher-date evidence for deterministic rebuilds. Re-polling live pages creates a new audit and must not silently alter the frozen correction version. Use copied configs under config/ with new output/run names to preserve completed runs. The narrative is generated from current tables, and the report generator checks input/figure checksums. The presentation retains the approved HTML design, inline SVG figures, native text/tables, notes and citations. Arrow keys navigate, N toggles notes and P opens printing.
 
 ```sh
-.venv/bin/python -m pytest -q
-.venv/bin/python -m signalfusion.evaluation.spark_benchmark --config config/benchmark.yml
+.venv/bin/python -m signalfusion.cli --config config/research.yml research-monthly --acquisition data/bronze/openalex/research/strict-20261124 --run research-reproduction
+.venv/bin/python -m signalfusion.transform.media_monthly_v1_1 --config config/media_v1_6.yml --run media-reproduction --candidates data/bronze/gdelt/gdelt-v1.4-20261201/raw/candidates.csv --daily-coverage data/bronze/gdelt/gdelt-v1.4-20261201/raw/daily_coverage.csv
+# Point a copied integration config to those source runs.
+.venv/bin/python -m signalfusion.transform.build_gold --config config/integration.yml --run integration-reproduction
+# Point a copied analytics config to the new integration run.
+.venv/bin/python -m signalfusion.scoring.pipeline --config config/analytics.yml --run analytics-reproduction
+.venv/bin/python -m signalfusion.evaluation.verify_analytics --analysis outputs/tables/analytics/remediated-final-20261201 --integration outputs/tables/integration/remediated-final-20261201
+.venv/bin/python -m signalfusion.evaluation.case_studies --config config/case_studies.yml
 .venv/bin/python -m signalfusion.evaluation.final_charts --config config/final_outputs.yml
 .venv/bin/python -m signalfusion.evaluation.final_report --config config/final_outputs.yml
+.venv/bin/python -m pytest -q
 ```
 
-For a new benchmark, set new output/dataset paths in a copied config under config/ first. For a new chart/report run, set new chart/handoff paths and new report/presentation filenames in a copied final-output config. Generators refuse to overwrite run directories. Browser presentation controls support arrow keys, a slide selector, speaker notes and printing. Its HTML embeds the figures and needs no external assets or network. The Markdown and HTML report use repository-relative figure links and travel with the repository.
-
-## 9. Conclusions and remaining scientific work
-
-The implementation delivers a reproducible multi-source comparison, explicit missingness, frozen formulas and code-generated reporting. The local storage experiment measures practical Parquet benefits while exposing the limits of partitioning at modest scale. The analytical baseline supports exploratory differences in activity, not a causal technology lifecycle or an investment recommendation.
-
-Before definitive interpretation, the team must adjudicate and version corrections for the five media errors, research terminology misses, unclear scope cases and publisher/detection-date discrepancies, rebuild affected source and downstream tables, and conduct independent review. Current source gaps, mirror event-ID limitations, retrospective repository selection, full-window calibration and sparse series must remain in the report even after corrections. Final report/presentation artifacts exist, but the broader scientific definition of done is still conditional on those review gates.
+Source acquisition, exact discovery and alias/model setup are documented in [Steps 1–12](../steps_1_12.md). The measured benchmark is reproducible from config/benchmark.yml with fresh paths. Rendering commands also need new output directories, and copied report configs need new report/deck filenames. The dependency environment is pinned in requirements.lock; Matplotlib is supplied by the analysis extra. No new paid queries were used for remediation.
 
 ## Evidence index
 
-- [Discovery and shortlist record](../steps_1_12.md).
-- [Analytical methods and verification](../steps_15_22.md).
-- [Assistant source review](../../outputs/tables/validation/step23-20261201/REPORT.md).
-- [Case-study methods and source citations](../../outputs/case_studies/step24-20261201/README.md).
-- [Benchmark trial evidence](../../outputs/tables/benchmark/step25-20261201/trials.csv).
-- [Benchmark storage evidence](../../outputs/tables/benchmark/step25-20261201/storage.csv).
-- [Benchmark listener metadata and checksums](../../outputs/tables/benchmark/step25-20261201/run.json).
-- [Final figure manifest](../../outputs/charts/final/step26-20261201/manifest.json).
+- [Active pipeline](../../outputs/handoff/active_pipeline.json).
+- [Correction report](../../outputs/tables/remediation/step23-20261201-v1_1/REPORT.md).
+- [Project audit](../../outputs/tables/remediation/step23-20261201-v1_1/PROJECT_AUDIT.md).
+- [Source change summary](../../outputs/tables/remediation/step23-20261201-v1_1/summary.json).
+- [Publisher metadata audit](../../outputs/tables/remediation/step23-20261201-v1_1/publisher_dates.csv).
+- [Additional review labels](../../outputs/tables/remediation/step23-20261201-v1_1/fresh_review.csv).
+- [Independent numerical replay](../../outputs/tables/analytics/remediated-final-20261201/independent_verification.json).
+- [Case studies](../../outputs/case_studies/step24-remediated-20261201/README.md).
+- [Benchmark](../../outputs/tables/benchmark/step25-20261201/README.md).
+- [Figure gallery](../../outputs/charts/final/step26-remediated-20261201/README.md).

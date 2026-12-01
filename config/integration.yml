@@ -6,18 +6,52 @@ spark:
   shuffle_partitions: 2
 sources:
   research:
-    path: outputs/tables/research/research_monthly.csv
-    metrics: [publication_count, unique_institutions]
-    primary: [publication_count, unique_institutions]
+    path: outputs/tables/research/remediated-final-20261201/research_monthly.csv
+    metrics:
+    - publication_count
+    - unique_institutions
+    primary:
+    - publication_count
+    - unique_institutions
   developer:
     path: outputs/tables/github/developer_monthly.csv
-    metrics: [push_events, active_repositories, pull_request_events, fork_events, issue_events, watch_events, missing_archive_hours, observed_push_events, observed_active_repositories, observed_pull_request_events, observed_fork_events, observed_issue_events, observed_watch_events]
-    primary: [push_events, active_repositories]
-    nullable: [push_events, active_repositories, pull_request_events, fork_events, issue_events, watch_events]
+    metrics:
+    - push_events
+    - active_repositories
+    - pull_request_events
+    - fork_events
+    - issue_events
+    - watch_events
+    - missing_archive_hours
+    - observed_push_events
+    - observed_active_repositories
+    - observed_pull_request_events
+    - observed_fork_events
+    - observed_issue_events
+    - observed_watch_events
+    primary:
+    - push_events
+    - active_repositories
+    nullable:
+    - push_events
+    - active_repositories
+    - pull_request_events
+    - fork_events
+    - issue_events
+    - watch_events
   media:
-    path: outputs/tables/media/media_monthly.csv
-    metrics: [unique_articles, distinct_sources, incomplete_source_days, observed_unique_articles, observed_distinct_sources]
-    primary: [unique_articles, distinct_sources]
-    nullable: [unique_articles, distinct_sources]
+    path: outputs/tables/media/gdelt-v1.6-20261201/media_monthly.csv
+    metrics:
+    - unique_articles
+    - distinct_sources
+    - incomplete_source_days
+    - observed_unique_articles
+    - observed_distinct_sources
+    primary:
+    - unique_articles
+    - distinct_sources
+    nullable:
+    - unique_articles
+    - distinct_sources
 paths:
   outputs: outputs/tables/integration

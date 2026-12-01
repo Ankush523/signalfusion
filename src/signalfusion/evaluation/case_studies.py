@@ -62,6 +62,9 @@ def lag_summary(rows,tech,leading,following,maximum_lag=12,minimum_pairs=8):
 def build(config_path):
     config_path=Path(config_path).resolve();root=config_path.parent.parent
     config=yaml.safe_load(config_path.read_text())
+    if config.get('previous_analytics'):
+        from signalfusion.evaluation.corrected_case_studies import build as corrected_build
+        return corrected_build(config_path)
     for key in ['project_config','analytics_config','analytics_run','integration_run','media_run','validation_run','repository_map','technology_map','output']:
         config[key]=root/config[key]
     techs=config['technologies']
@@ -161,7 +164,7 @@ def build(config_path):
     return output
 
 
-def render_plots(scenarios,techs,names,output):
+def render_plots(scenarios,techs,names,output,comparison=False):
     os.environ.setdefault('MPLCONFIGDIR',str(Path('data/cache/matplotlib').resolve()))
     import matplotlib
     matplotlib.use('Agg')
@@ -171,6 +174,9 @@ def render_plots(scenarios,techs,names,output):
     styles={'baseline':('#202b38','-','Baseline'),
             'reviewed_media_exclusions':('#ae397b','--','Five reviewed exclusions'),
             'reviewed_exclusions_plus_known_old_article':('#8a6f00',':','Also exclude one known-old article')}
+    if comparison:
+        styles['baseline']=('#202b38','-','Current corrected version')
+        styles['previous_version']=('#ae397b','--','Previous v1.0.0 version')
     for tech in techs:
         rows=sorted([r for (t,m),r in scenarios['baseline'].items() if t==tech],key=lambda r:r['month'])
         dates=[date.fromisoformat(r['month']) for r in rows]
@@ -196,7 +202,9 @@ def render_plots(scenarios,techs,names,output):
                     d=date.fromisoformat(r['month']);ax.axvspan(d,date(d.year+(d.month==12),d.month%12+1,1),color='#d8dde3',alpha=.35,zorder=-1)
         axes[-1].xaxis.set_major_locator(mdates.MonthLocator(interval=4));axes[-1].xaxis.set_major_formatter(mdates.DateFormatter('%b %Y'))
         fig.suptitle(f'{tech} · {names[tech]}',fontsize=15,y=.995)
-        fig.text(.5,.966,'PROVISIONAL · Nov 2024–Oct 2026 · gray bands = unknown coverage · dashed lines = sensitivity, not revised data',ha='center',fontsize=8.5)
+        caption=('CORRECTED · Independent review pending · gray = unknown coverage · dashed = previous version, with its own bounds'
+                 if comparison else 'PROVISIONAL · Nov 2024–Oct 2026 · gray bands = unknown coverage · dashed lines = sensitivity, not revised data')
+        fig.text(.5,.966,caption,ha='center',fontsize=8.5)
         fig.tight_layout(rect=(0,0,1,.945));fig.savefig(output/(tech+'_case.png'),dpi=155);plt.close(fig)
 
 

@@ -1,0 +1,24 @@
+# Same complete-month window and canonical technology IDs as developer.yml.
+start_month: '2024-11-01'
+end_month: '2026-10-01'
+technology_map: config/openalex_technology_map.csv
+aliases: config/research_aliases.csv
+developer_monthly: outputs/tables/github/developer_monthly.csv
+dictionary_lock: config/dictionary_lock.json
+paths:
+  raw: data/bronze/openalex/research
+  interim: data/interim/openalex/research
+  silver: data/silver/openalex_tech_mentions
+  gold: data/gold/research_monthly
+  outputs: outputs/tables/research
+openalex:
+  types: [article, preprint]
+  # Documented legacy size is currently accepted. Client validates it and falls
+  # back to the supported size (100) if rejected; saved pages freeze actual size.
+  page_size: 200
+  fallback_page_size: 100
+  workers: 3
+  min_request_interval_seconds: 0.25
+spark:
+  master: local[2]
+  shuffle_partitions: 4

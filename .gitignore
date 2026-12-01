@@ -27,3 +27,6 @@ data/bronze/openalex/research/**/*.part
 data/interim/openalex/research/**/*.jsonl
 data/cache/
 data/interim/alias_discovery/**/chroma/
+
+# Publisher HTML evidence remains local; CSV audits preserve URLs, dates and hashes.
+data/bronze/gdelt/publisher_dates/

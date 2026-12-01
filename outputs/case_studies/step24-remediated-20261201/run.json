@@ -1,0 +1,83 @@
+{
+  "artifacts": {
+    "README.md": "7ef96e28970c38198bdfbe47748eaaa800ec1b92534b566f8b33a535fc800535",
+    "SF002_case.md": "ada7ef8955ba46932405123a7386e62011693d1061276b64c8aec4ba047910f1",
+    "SF002_case.png": "470f8a67c9a8300b91af1b51104910505e8aec5bd3171e670007000de806be8f",
+    "SF002_monthly_evidence.csv": "da3252e3c303a15b1ada07afcfb9cbe9b783bac49c54b42b4cff2ebb3360f563",
+    "SF004_case.md": "678d0d49d58a9a2737bd56ce457113d126e08f602f8ef14f36dff9f2749c256c",
+    "SF004_case.png": "1cfcee2e610884d0f760b93f02b999ecd0010490334684b7c6f4cecfb7e95d5a",
+    "SF004_monthly_evidence.csv": "52a88922429747b81d5d892e5572174192258e03fd5b475b59d1cbbf7c13f429",
+    "SF015_case.md": "1009df7722deac2eea011fc43512b20f6aeb64a9757a50919215df1b2591cfac",
+    "SF015_case.png": "59749703640b717da2284c0ee48485799860731bdce4bc70b88c1727f70344ac",
+    "SF015_monthly_evidence.csv": "40086e3960d89775a3caf0bfd2daaa509c95cadf094b0eff718017dfeb3101b1",
+    "SF018_case.md": "77b58233ff2f36326639b992bc8e1510a74514218212c76074ee6d8b0ed56b9b",
+    "SF018_case.png": "6964709e094e2ed9dacddd541eb284acb377db118fcebd1976f5a26ee8234396",
+    "SF018_monthly_evidence.csv": "2271afe1d4820ce508161e8778ffe041f1888c3ded6ca4a74ca5a4ca0a20b42f",
+    "SF019_case.md": "2bae438260b57f808098684bd494c6e288f37acc8b55bc8d7bb10b9727bebd3a",
+    "SF019_case.png": "72d9fceb471bd9e48bb955de48e96a9744f87c112fadf5836f49f59f95ba4bee",
+    "SF019_monthly_evidence.csv": "329184ef793344b9712ecc785bfa911a4e0d33aeb868db650e0e75b9583a3634",
+    "case_facts.json": "20e1e0033b8eb4e22d12392abd55351e2b8a62c7e749cd29f1f4b5d144606c82",
+    "cited_evidence.csv": "7b7a70bba79cfbe8a181dea00d1f3dfe065bb71bd3fbf58b51a44949ede581dc",
+    "comparison_latest.csv": "80330e09a65b98bbd5aef59e67b9ae56522ffc16e0f5cbf14a78ff7ed67ccff8",
+    "comparison_monthly.csv": "2da33aa03ab8dfe70bbc9d91ddd5640399cda8d49ff5d31d3abae7d860fd7967",
+    "lag_comparison.csv": "322fa31923a87d15fd00633d65c73b71d0b7fdf6569dd330ec9854529f20388c"
+  },
+  "config_sha256": "a87e10263a946a95d61acdf5c559df512f3829d7ed7885f3ed760e3c86692079",
+  "dictionary_version": "1.1.1",
+  "independent_team_review_complete": false,
+  "scenarios": {
+    "baseline": {
+      "analysis": "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/remediated-final-20261201",
+      "bounds": {
+        "D": {
+          "metric": "push_events",
+          "p5_log": 0.0,
+          "p95_log": 5.472059959331901,
+          "reference_non_null_rows": 253
+        },
+        "M": {
+          "metric": "unique_articles",
+          "p5_log": 0.0,
+          "p95_log": 3.7123374360747894,
+          "reference_non_null_rows": 242
+        },
+        "R": {
+          "metric": "publication_count",
+          "p5_log": 0.0,
+          "p95_log": 4.604346656655571,
+          "reference_non_null_rows": 264
+        }
+      },
+      "features_sha256": "2eeea0648de5240ee9f9f0a63a72c72a053e7536f44b54e4cd06c42ebe15e29e",
+      "score_sha256": "eea9e61ed58ac3e756801e807acd387accbf013cd7b90fe4850524b579fb0741"
+    },
+    "previous_version": {
+      "analysis": "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/momentum-20261201-v2",
+      "bounds": {
+        "D": {
+          "metric": "push_events",
+          "p5_log": 0.0,
+          "p95_log": 5.472059959331901,
+          "reference_non_null_rows": 253
+        },
+        "M": {
+          "metric": "unique_articles",
+          "p5_log": 0.0,
+          "p95_log": 3.736464740704415,
+          "reference_non_null_rows": 242
+        },
+        "R": {
+          "metric": "publication_count",
+          "p5_log": 0.0,
+          "p95_log": 4.3246922554156395,
+          "reference_non_null_rows": 264
+        }
+      },
+      "features_sha256": "14604ca333ffc04f0c7d8af44a410a1b13bc24dc6d26319315a5cdfde9d1c1fe",
+      "score_sha256": "5eaac66b99224e3d8d699aed63af3c94913d9666b997bd081690af3bcfb842d9"
+    }
+  },
+  "source_findings_operationally_addressed": true,
+  "status": "corrected_case_studies",
+  "step": 24
+}

@@ -1,6 +1,5 @@
 {
   "developer_sha256": "bdc3d8916dc7fd78cb93f262e265377aaf0f61bcc84e4d2923fd6beb3933e27f",
-  "dictionary_version": "1.0.0",
   "incomplete_developer_primary_rows": [
     {
       "month": "2025-06-01",
@@ -58,6 +57,7 @@
       "technology_id": "SF019"
     }
   ],
+  "media_calendar_matches": true,
   "media_required_columns": [
     "technology_id",
     "month",
@@ -65,12 +65,12 @@
     "distinct_sources"
   ],
   "media_requirement": "Count distinct normalized article URLs; same technology IDs and complete-month calendar.",
+  "media_sha256": "2d22543f00201c682472ff6fe6b2820fa1884e22f225c842da619ab41ee5ce94",
   "monthly_rows_per_source": 264,
   "research_counts_complete": true,
   "research_developer_calendars_match": true,
-  "research_sha256": "34c51072f47f80917a6c0babb8349f2ad491b9e0db21f9d66d87c0e9b49b9ec2",
+  "research_sha256": "b6f71ff5bfea28a8d75af7c22360143fc1d4369e913938815bbb72854538ba6f",
   "scoring_note": "Exclude or explicitly handle developer source-incomplete rows. Never fill unknown activity with zero.",
-  "status": "awaiting_media_source",
-  "steps_1_12_evidence": "outputs/handoff/steps_1_12_status.json",
+  "status": "ready_with_documented_source_gaps",
   "technology_count": 11
 }

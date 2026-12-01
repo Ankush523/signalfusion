@@ -28,7 +28,7 @@ def indexed_rows(path, required):
     return indexed
 
 
-def assess(research, developer, technology_reference, start, end, output):
+def assess(research, developer, technology_reference, start, end, output, media=None):
     technologies = {row["technology_id"] for row in read_csv(technology_reference)}
     expected = {(tech, month) for tech in technologies for month in months(start, end)}
     research_rows = indexed_rows(research, ["technology_id", "month", "publication_count", "unique_institutions"])
@@ -49,5 +49,15 @@ def assess(research, developer, technology_reference, start, end, output):
               "developer_sha256": sha256(developer), "media_required_columns": ["technology_id", "month", "unique_articles", "distinct_sources"],
               "media_requirement": "Count distinct normalized article URLs; same technology IDs and complete-month calendar.",
               "scoring_note": "Exclude or explicitly handle developer source-incomplete rows. Never fill unknown activity with zero."}
+    if media:
+        media_rows=indexed_rows(media,['technology_id','month','unique_articles','distinct_sources'])
+        if set(media_rows)!=expected:raise ValueError('Media calendar does not match shared scope')
+        for row in media_rows.values():
+            if row.get('coverage_status') not in ['complete','incomplete_source']:
+                raise ValueError('Unsupported media coverage status')
+            complete=row.get('coverage_status')=='complete'
+            if any((row[k]=='')==complete for k in ['unique_articles','distinct_sources']):
+                raise ValueError('Media missingness contradicts coverage')
+        result.update(status='ready_with_documented_source_gaps',media_calendar_matches=True,media_sha256=sha256(media))
     write_json(output, result)
     return result

@@ -1,0 +1,68 @@
+{
+  "completed_through_step": 28,
+  "dictionary_version": "1.1.1",
+  "evidence_sha256": {
+    "outputs/charts/final/step26-remediated-20261201/manifest.json": "e9da59048458e2fa16b0afb3c37808d15ee3b306a9fa2f74bbaf41ec9c39b39a",
+    "outputs/handoff/remediated-final-20261201/run.json": "a2e3cc66d6b409dbe4b55423fde5340c5c704f4f83db6be37eb494ba51441f17",
+    "outputs/tables/remediation/step23-20261201-v1_1/PROJECT_AUDIT.md": "33f3e4b4a6d9c69afa50e602ff33dd13ac8f146fdb7c7ef5636f043d1c68593a",
+    "outputs/tables/remediation/step23-20261201-v1_1/REPORT.md": "b5f7de63ae891b9d263584478156275975744cf551c4af421d85ce07615ea1a9",
+    "outputs/tables/remediation/step23-20261201-v1_1/source_storage_verification.json": "fe6394808cf9fa3de89789f660725ab404e8e58327f177515c99b99ec3cf2d11",
+    "outputs/tables/remediation/step23-20261201-v1_1/summary.json": "42769fc66fda8ce2713e7c345261490283b22f0d984c1d2070271df88f3c0e8d"
+  },
+  "final_checks": {
+    "artifact_input_hashes": "passed",
+    "deck_unique_ids_and_local_references": "passed",
+    "figure_hashes": "passed",
+    "slides": 23
+  },
+  "independent_matching_accuracy_established": false,
+  "independent_team_review": "deferred_to_Ankush",
+  "known_step23_findings": "corrected_or_quarantined",
+  "limitations": [
+    "Publisher dates unavailable for some URLs; detection month remains operational media time.",
+    "Two missing GH Archive hours and low-volume GDELT months remain NULL, with observed lower bounds.",
+    "Current metadata, fixed public repository cohort and full-window calibration support retrospective descriptions, not validated early prediction.",
+    "GDELT news/trade/blog/press-release mix does not establish a strictly mainstream-editorial-only series.",
+    "Correction-development sample results are not independent post-correction accuracy estimates."
+  ],
+  "media_articles": 1187,
+  "media_removed": 71,
+  "numerical_verification": {
+    "as_of_month": "2026-10-01",
+    "feature_rows": 264,
+    "lag_curves_checked": 429,
+    "maximum_absolute_error": 1.4210854715202004e-14,
+    "method": "Independent Python math/linear quantile/statistics.correlation replay",
+    "numerical_checks": 2081,
+    "scope": "Equation/storage/calendaring validation; not independent source matching or predictive validation.",
+    "status": "passed"
+  },
+  "observed_push_events_unchanged": 15779,
+  "original_media_false_positives_resolved": 5,
+  "original_research_misses_recovered": 13,
+  "predictive_hypothesis_established": false,
+  "preserved_baseline_record": "outputs/tables/remediation/step23-20261201-v1_1/baseline.json",
+  "publisher_date_audit": {
+    "available": 750,
+    "unavailable": 470,
+    "urls": 1220
+  },
+  "research_added": 1009,
+  "research_publications": 6821,
+  "research_removed": 40,
+  "separate_user_pptx": "Not modified; maintained regenerated deck is HTML.",
+  "source_storage_verification": "passed",
+  "status": "retrospective_engineering_handoff_complete_with_disclosed_limitations",
+  "strictly_mainstream_only_media_established": false,
+  "test_suite": {
+    "duration_seconds": 26.78,
+    "passed": 118
+  },
+  "visual_review": {
+    "browser_and_print": "deferred_to_Ankush",
+    "case_studies": 5,
+    "figures": 17,
+    "navigation_checks": 11,
+    "offline_slide_proofs": 23
+  }
+}

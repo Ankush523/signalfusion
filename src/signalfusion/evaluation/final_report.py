@@ -46,6 +46,9 @@ def markdown_html(md):
 
 
 def build(config_path):
+    if load_config(config_path).get('remediation_run'):
+        from signalfusion.evaluation.corrected_report import build as corrected_build
+        return corrected_build(config_path)
     c=load_config(config_path);out=c['output'];out.mkdir(parents=True,exist_ok=False)
     analytics=c['analytics_run'];bench=c['benchmark_run'];charts=c['charts'];report=c['report'];report.parent.mkdir(parents=True,exist_ok=True)
     # Keep report copy and figures tied to the same immutable numerical evidence.

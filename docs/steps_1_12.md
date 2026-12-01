@@ -1,3 +1,5 @@
+> Historical checkpoint: current corrected sources/results use dictionary v1.1.1. See the [current audit](../outputs/tables/remediation/step23-20261201-v1_1/PROJECT_AUDIT.md) and [active pointer](../outputs/handoff/active_pipeline.json). Earlier counts and review statuses below describe that prior checkpoint.
+
 # Steps 1–12 completion record
 
 The user explicitly chose a strict rebuild from the corrected global Top 50.

@@ -1,0 +1,46 @@
+{
+  "acquisition_sha256": "7fb74ad3fec403052683a80d76852a0787064fd4ec1e9f9f60f6594bed01e97d",
+  "aliases_sha256": "658249e5180c823edcf6b8b69af94f90fceac67a24936fc1b30ad5ab09e0987a",
+  "candidate_publications": 21853,
+  "coverage_complete": true,
+  "deliverables": {
+    "research_monthly.csv": {
+      "path": "outputs/tables/research/research_monthly.csv",
+      "sha256": "34c51072f47f80917a6c0babb8349f2ad491b9e0db21f9d66d87c0e9b49b9ec2"
+    },
+    "research_quality.csv": {
+      "path": "outputs/tables/research/research_quality.csv",
+      "sha256": "a31320bcd9b88a3e7f3dca9968a29894b82c5dea98c6f4a480c0a90d37325dbd"
+    },
+    "research_topic_monthly.csv": {
+      "path": "outputs/tables/research/research_topic_monthly.csv",
+      "sha256": "e1a5012783f44413c7541f3783a2f97d877d876444eefaeac58d95a3714f76ab"
+    },
+    "technology_topic_map.csv": {
+      "path": "outputs/tables/research/technology_topic_map.csv",
+      "sha256": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb"
+    }
+  },
+  "developer_monthly_sha256": "bdc3d8916dc7fd78cb93f262e265377aaf0f61bcc84e4d2923fd6beb3933e27f",
+  "dictionary_version": "1.0.0",
+  "end_month": "2026-10-01",
+  "historical_metadata_snapshot": false,
+  "limitations": [
+    "Current OpenAlex metadata/classification applied to historical publication dates.",
+    "Conservative text matching can miss relevant works with unavailable abstracts or unlisted terminology.",
+    "Institution counts use known author affiliations; missing source affiliations are reported.",
+    "Topic-only comparison table is broader than the canonical technology definitions."
+  ],
+  "matched_publications": 5852,
+  "measurement_rule": "Mapped primary topic AND approved phrase in title or abstract; article/preprint only.",
+  "monthly_rows": 264,
+  "publication_count_total": 5852,
+  "resolved_truncated_authorships": 7,
+  "run_directory": "outputs/tables/research/strict-20261124",
+  "start_month": "2024-11-01",
+  "status": "frozen_strict_top50_export",
+  "technology_count": 11,
+  "tests_passed": 22,
+  "topic_map_sha256": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb",
+  "verification_report": "outputs/tables/research/output_verification.json"
+}

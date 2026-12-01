@@ -1,0 +1,9 @@
+technology_id,url_norm,publisher_date,publisher_month,detection_month,decision,reason
+SF013,science20.com/news_articles/tiny_works_of_art_with_great_potential-176470,2016-07-15,2016-07,2026-06-01,rejected,publisher_confirmed_pre_window_article
+SF002,blog.hubspot.com/marketing/multi-agent-system-ai,2026-10-22,2026-10,2025-05-01,quarantined,quarantined_publisher_date_after_detection_month
+SF001,distill.pub/2020/growing-ca,2020-02-11,2020-02,2026-05-01,rejected,publisher_confirmed_pre_window_article
+SF015,shahbapress.com/tips-for-optimizing-your-network-access-control-solutions,2023-10-18,2023-10,2024-11-01,rejected,publisher_confirmed_pre_window_article
+SF002,finanznachrichten.de/nachrichten-2025-03/64730323-zte-corporation-china-mobile-and-zte-s-multi-agent-collaboration-solution-wins-gsma-foundry-network-efficiency-and-optimisation-award-008.htm,2026-02-27,2026-02,2025-03-01,quarantined,quarantined_publisher_date_after_detection_month
+SF002,finanznachrichten.de/nachrichten-2025-05/65472094-cognizant-makes-scalable-agent-networks-accessible-to-every-enterprise-008.htm,2026-04-21,2026-04,2025-05-01,quarantined,quarantined_publisher_date_after_detection_month
+SF013,miragenews.com/quasicrystals-fascinating-world-of-impossible-1040924,2023-07-05,2023-07,2024-11-01,rejected,publisher_confirmed_pre_window_article
+SF013,syfy.com/syfy-wire/a-nuclear-test-creates-a-forbidden-crystal-this-is-the-fivefold-way,2021-05-17,2021-05,2026-10-01,rejected,publisher_confirmed_pre_window_article

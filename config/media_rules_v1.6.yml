@@ -1,0 +1,485 @@
+version: 1.6.0
+base_dictionary_version: 1.1.1
+text_fields:
+- title
+- description
+context_outside_alias: true
+context_additions:
+  SF002:
+  - ai
+  - llm
+  - llms
+  - agentic
+  - autonomous
+  - model
+  - models
+  - chatbot
+  - chatbots
+  - generative ai
+  - copilot
+  - workflow automation
+  - orchestration
+context_overrides:
+  SF014:
+  - pddl
+  - planner
+  - planners
+  - symbolic
+  - automated reasoning
+  - heuristic search
+  - task planning
+  - motion planning
+  - path planning
+  - robot
+  - robots
+  - robotics
+  - search algorithm
+  - planning algorithm
+  - planning algorithms
+  - reasoning model
+  - large language model
+  - llm
+  - llms
+  - agent
+  - agents
+  SF015:
+  - rbac
+  - abac
+  - authorization
+  - authorisation
+  - zero trust
+  - iam
+  - identity and access management
+  - privileged access
+  - least privilege
+  - access policy
+  - access policies
+  - policy engine
+  - entitlements
+  - permissions
+  - saas
+  - api
+  - apis
+  - kubernetes
+  - cloud security
+  - active directory
+  - single sign-on
+  - sso
+  - oauth
+  - data access
+  - database
+  - databases
+  - ai agents
+  - agentic
+  SF016:
+  - cognitive architecture
+  - cognitive architectures
+  - soar
+  - act-r
+  - neuro-symbolic
+  - neurosymbolic
+  - symbolic ai
+  - ibm watson
+  - watson
+  - artificial general intelligence
+  - agi
+  - robot
+  - robots
+  - robotics
+  - reasoning
+  - active inference
+  SF017:
+  - autonomous
+  - autonomy
+  - self-driving
+  - driverless
+  - robotaxi
+  - robot
+  - robots
+  - robotics
+  - drone
+  - drones
+  - uav
+  - bvlos
+  - aviation
+  - aircraft
+  - avionics
+  - vehicle
+  - vehicles
+  - automotive
+  - rail
+  - railway
+  - nuclear
+  - software
+  - ai system
+  - ai systems
+  - machine learning
+  - iso 26262
+  - ul 4600
+  - sotif
+  - do-178c
+  - functional safety
+alias_context:
+  genetic programming:
+  - algorithm
+  - algorithms
+  - optimization
+  - optimisation
+  - software
+  - computing
+  - computer
+  - machine learning
+  - ai
+  - artificial intelligence
+  - code
+  - neural network
+  - symbolic regression
+  evolution strategies:
+  - algorithm
+  - algorithms
+  - optimization
+  - optimisation
+  - reinforcement learning
+  - machine learning
+  - neural network
+  - ai
+  evolutionary search:
+  - algorithm
+  - algorithms
+  - optimization
+  - optimisation
+  - machine learning
+  - neural network
+  - ai
+  - llm
+  - llms
+  - code
+  - program
+  - programs
+  - software
+  differential evolution:
+  - algorithm
+  - algorithms
+  - optimization
+  - optimisation
+  - machine learning
+  - neural network
+  - ai
+  - software
+  - solver
+exclusions:
+  SF014:
+    reason: non_technical_planning
+    terms:
+    - holiday
+    - holidays
+    - travel
+    - trip
+    - trips
+    - vacation
+    - tourism
+    - destination
+    - financial planning
+    - wealth
+    - retirement
+    - advisor
+    - advisors
+    - permit
+    - permits
+    - permitting
+    - zoning
+    - urban planning
+    - planning application
+    - planning applications
+    - council
+    - regulatory
+    - compliance
+    - budget
+    - tax
+    - wedding
+    - event planning
+    - media agencies
+    - media agency
+    - media planning
+    - advertising
+    - advertisers
+    - brands
+    - marketing
+    - ad buying
+    - business data
+    - semantic layer
+    - business planning
+    - what-if
+    - essbase
+    - financial planning and analysis
+    - fp&a
+    - sales planning
+  SF015:
+    reason: physical_access_control
+    terms:
+    - door
+    - doors
+    - door lock
+    - door locks
+    - smart lock
+    - smart locks
+    - electronic lock
+    - electronic locks
+    - locker
+    - lockers
+    - card reader
+    - card readers
+    - badge reader
+    - badge readers
+    - employee badge
+    - turnstile
+    - turnstiles
+    - keycard
+    - keycards
+    - key card
+    - intercom
+    - video surveillance
+    - cctv
+    - security camera
+    - security cameras
+    - surveillance camera
+    - surveillance cameras
+    - cameras
+    - physical security
+    - physical access
+    - building access
+    - visitor management
+    - door entry
+    - parking
+    - perimeter security
+    - intrusion detection system
+    - alarm system
+    - alarm systems
+    - gsoc
+    - security integrator
+    - security integrators
+    - biometric reader
+    - assa abloy
+    - allegion
+    - genetec
+    - brivo
+    - lenel
+    - lenels2
+    - dormakaba
+    - wavelynx
+    - suprema
+    - kisi
+    - verkada
+    - spintly
+    - alcatraz ai
+    - matchday
+    - stadium
+    - stadiums
+    - football
+    - spectators
+    - accreditation
+    - inner perimeter
+    - construction site
+    - construction sites
+    - worksite
+    - worksites
+    - building security
+    - video management
+    - video management system
+    - smart home
+    - smart apartment
+    - apartment
+    - apartments
+    - residential
+    - aiphone
+    - xprotect
+    - avigilon
+  SF015_health:
+    technology_id: SF015
+    reason: healthcare_prior_authorization
+    terms:
+    - prior authorization
+    - prior authorisation
+    - insurer
+    - insurers
+    - payer
+    - payers
+    - medicare
+    - medicaid
+    - health plan
+    - health plans
+  SF017:
+    reason: non_engineering_safety
+    terms:
+    - court
+    - courts
+    - lawsuit
+    - settlement
+    - prosecution
+    - prosecutor
+    - police
+    - judge
+    - trial
+    - child safety
+    - children
+    - feed safety
+    - food safety
+    - gmp
+    - iso 9001
+    - bank
+    - banking
+    - insurance
+    - insurer
+    - raksha bandhan
+  SF004:
+    reason: biological_genetics
+    terms:
+    - gene expression
+    - cells
+    - cellular reprogramming
+    - embryo
+    - dna methylation
+    - epigenetic
+    - fetal
+    - prenatal
+    - mice
+    - patients
+    - eukaryotic
+    - organisms
+    - natural selection
+review_overrides: config/media_review_overrides_v1.6.csv
+article_eligibility:
+  non_news_domains:
+    reason: non_article_page
+    domains:
+    - github.com
+    - gitlab.com
+    - bitbucket.org
+    - npmjs.com
+    - pypi.org
+    - huggingface.co
+    - sourceforge.net
+    - crunchbase.com
+    - linkedin.com
+    - karriere.at
+    - procurement-notices.undp.org
+    - devsparks.yourstory.com
+  url_paths:
+    reason: non_article_page
+    patterns:
+    - ^/?$
+    - /(author|authors|profile|profiles|people|person)/[^/]+/?$
+    - /company/\d+/
+    - /(tag|tags|topic|topics|category|categories|channel|section)/[^/]+/?$
+    - /(forum|forums|foros|thread|threads)/
+    - /(jobs?|careers?|parking-jobs|vacancies)/
+    - /(suppliers?|vendors?)/
+    - /(sponsored|white-?papers?|whitepaper)/
+    - /(package|packages)/
+    - ^/(book|journal|referencework|series)/
+    - ^/(tenders?|events?)/
+  titles:
+  - reason: non_article_page
+    patterns:
+    - '^github - '
+    - \bjobs?\b.*\|
+    - ^procurement notices\b
+    - ^[A-Z][\w.'-]+( [A-Z][\w.'-]+){1,3}, (ceo|cto|cfo|coo|founder|co-founder|president|vp|director),?
+      [\w&.' ]{1,30}$
+    - "^((senior|junior|lead|principal|intermediate)\\s+)?[\\w/&\\- ]{0,40}\\b(developer|engineer|analyst|architect|specialist|administrator|technician|consultant)\\\
+      b(\\s*[-\u2013(|].*)?$"
+    - \barchives?\b
+    - \b(consultant|developer|engineer|analyst|manager|specialist|administrator) at
+      [^|]+ (recruitment|staffing|careers)\b
+    - '^(tag|category|topics?)\s*:'
+  - reason: market_research_release
+    patterns:
+    - \bmarket (size|share|to reach|worth|valuation|forecast|outlook|report|analysis|research|trends?|growth|insights|study|landscape)\b
+    - \bmarket\b.{0,40}\b(projected|expected|set|poised) to (reach|grow|hit)\b
+    - \bmarket (to|will) (witness|grow|expand|see|register|exhibit|surge|hit|reach)\b
+    - \bcagr\b
+    - ^gigaom radar for\b
+  - reason: corporate_filing
+    patterns:
+    - \bearnings call\b
+    - \bform 10-[qk]\b
+    - \b(quarterly|annual) report\b
+    - \bprivate placement\b
+    - \bconvertible debenture
+    - \btranche\b
+    - \bfinancing arrangement\b
+    - \bunit financing\b
+    - \bcompany overview\b
+  section_pages:
+    reason: non_article_page
+    max_title_words: 3
+    max_path_segments: 2
+    max_last_segment_tokens: 1
+  normalized_url_patterns:
+  - ^flipso\.com/p/
+  - ^biztoc\.com/x/
+  - ^digg\.com/(ai|tech)/[a-z0-9]{8}$
+publisher_url_rules:
+  newswise.com:
+    drop_params:
+    - ad2f
+    - aid
+  news.ustv.com.tw:
+    drop_params:
+    - newsall
+    - type
+  azom.com:
+    lowercase_param_names: true
+  azooptics.com:
+    lowercase_param_names: true
+  azonano.com:
+    lowercase_param_names: true
+  azorobotics.com:
+    lowercase_param_names: true
+  azoai.com:
+    lowercase_param_names: true
+  azosensors.com:
+    lowercase_param_names: true
+  azoquantum.com:
+    lowercase_param_names: true
+  news-medical.net:
+    lowercase_param_names: true
+temporal_eligibility: true
+scope_requirements:
+  SF017:
+    reason: assurance_tooling_not_established
+    any_terms:
+    - software integrity builder
+    - assurance case tool
+    - assurance case software
+    - safety case software
+    - assurance tooling
+    - goal structuring notation
+    - gsn
+    - advocate
+    - asce
+    - fraihmwork
+  SF018:
+    reason: workflow_software_not_established
+    any_terms:
+    - workflow management
+    - workflow orchestration
+    - workflow engine
+    - nextflow
+    - snakemake
+    - cromwell
+    - seqera
+    - galaxy
+    - ai workbench
+    - research workbench
+    - orchestrator
+    - workflow platform
+    - data provenance platform
+    - provenance software
+    - causaly
+    - wispaper
+    - agenticos
+    - l7 informatics
+    - labgistics
+mandatory_article_eligibility: true
+publisher_dates: outputs/tables/remediation/step23-20261201-v1_1/publisher_dates.csv

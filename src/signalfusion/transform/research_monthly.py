@@ -9,10 +9,12 @@ from signalfusion.config import months
 from signalfusion.ingest.openalex import Client, SELECT, read_page, save_page
 from signalfusion.io import read_csv, sha256, write_csv, write_json
 from signalfusion.matching.openalex import match_work, reconstruct_abstract
+from signalfusion.matching.research_rules import load_rules, classify
 
 WORK_SCHEMA = T.StructType([
     *[T.StructField(name, T.StringType()) for name in ["work_id", "doi", "technology_id", "topic_id", "title", "publication_date", "month",
-                                                     "abstract_status", "match_status", "source_file", "metadata_observed_at"]],
+                                                     "abstract_status", "match_status", "source_file", "metadata_observed_at",
+                                                     "abstract", "publication_type", "review_evidence"]],
     T.StructField("institution_ids", T.ArrayType(T.StringType())),
     T.StructField("matched_aliases", T.ArrayType(T.StringType())),
     T.StructField("matched_fields", T.ArrayType(T.StringType())),
@@ -25,6 +27,8 @@ def prepare(config, acquisition_path, run_name):
     manifest = json.loads((raw_directory / "acquisition.json").read_text())
     technologies = read_csv(config["technology_map"])
     aliases = read_csv(config["aliases"])
+    rules = load_rules(config['matching_rules']) if config.get('matching_rules') else None
+    override_keys_seen = set()
     valid_techs = {row["technology_id"] for row in technologies}
     if valid_techs != {row["technology_id"] for row in aliases if row["approved"] == "yes"}:
         raise ValueError("Research aliases must cover exactly the mapped technology scope")
@@ -80,20 +84,31 @@ def prepare(config, acquisition_path, run_name):
                     title = work.get("display_name") or ""
                     aliases_found, fields = match_work(title, abstract, alias_groups[partition["technology_id"]])
                     status = "matched" if aliases_found else "no_approved_alias_in_available_text"
-                    matched_count += bool(aliases_found)
+                    evidence = ''
+                    if rules:
+                        aliases_found,fields,status,evidence=classify(partition['technology_id'],work['id'],title,abstract,
+                                                                   alias_groups[partition['technology_id']],rules)
+                        override_keys_seen.add((partition['technology_id'],work['id']))
+                    if work.get('type') not in config['openalex'].get('types', ['article','preprint']):
+                        status,evidence='excluded_source_publication_type','Source type is outside configured research-publication eligibility.'
+                    matched_count += status == 'matched'
                     row = {"work_id": work["id"], "doi": work.get("doi"), "technology_id": partition["technology_id"],
                            "topic_id": partition["topic_id"], "title": title, "publication_date": work["publication_date"],
                            "month": partition["month"], "institution_ids": institutions, "matched_aliases": aliases_found,
                            "matched_fields": fields, "abstract_status": abstract_status, "match_status": status,
                            "source_file": str(source_file), "metadata_observed_at": snapshot["observed_at"],
                            "full_authorships_resolved": full}
+                    row.update(abstract=abstract,publication_type=work.get('type'),review_evidence=evidence)
                     stream.write(json.dumps(row, ensure_ascii=False) + "\n")
             if count != partition["publication_count"]:
                 raise ValueError("Prepared publication count differs from acquired partition")
             total += count
+    if rules and not set(rules['overrides']) <= override_keys_seen:
+        raise ValueError('Research review override does not match an acquired record')
     write_json(interim / "preparation.json", {"candidate_publications": total, "matched_publications": matched_count,
                "resolved_truncated_authorships": resolved_count, "authorship_sources": authorship_sources,
-               "aliases_sha256": sha256(config["aliases"]), "acquisition_sha256": sha256(raw_directory / "acquisition.json")})
+               "aliases_sha256": sha256(config["aliases"]), "acquisition_sha256": sha256(raw_directory / "acquisition.json"),
+               'matching_rules_sha256':sha256(config['matching_rules']) if rules else None})
     return file
 
 
@@ -138,7 +153,7 @@ def run(spark, config, acquisition_path, run_name):
     write_csv(output / "research_quality.csv", [row.asDict() for row in quality.collect()], quality.columns)
     write_csv(output / "technology_topic_map.csv", technologies, list(technologies[0]))
     # Every excluded work retains its ID and reason; do not silently discard it.
-    audit = unmatched.select("work_id", "technology_id", "month", "title", "match_status", "abstract_status", "source_file")
+    audit = unmatched.select("work_id", "technology_id", "month", "title", "match_status", "abstract_status", "source_file", "review_evidence")
     write_csv(output / "unmatched_publications.csv", (row.asDict() for row in audit.toLocalIterator()), audit.columns)
     preparation = json.loads(prepared.with_name("preparation.json").read_text())
     write_json(output / "run.json", {**preparation, "technology_count": len(ids), "monthly_rows": len(rows),
@@ -146,7 +161,8 @@ def run(spark, config, acquisition_path, run_name):
         "publication_count_total": sum(row["publication_count"] for row in rows),
         "topic_map_sha256": sha256(config["technology_map"]),
         "cross_source_alignment": "Validate separately with source_readiness after both sources exist; Step 10 does not depend on Step 12.",
-        "measurement_rule": "Mapped primary topic AND approved phrase in title or abstract; article/preprint only.",
+        "measurement_rule": "Mapped primary topic AND contextual approved phrase; configured source type, genre/scope gates and reviewed dispositions.",
+        "dictionary_version": json.loads(Path(config['dictionary_lock']).read_text())['version'] if config.get('dictionary_lock') else None,
         "coverage_complete": True, "historical_metadata_snapshot": False,
         "limitations": ["Current OpenAlex metadata/classification applied to historical publication dates.",
             "Conservative text matching can miss relevant works with unavailable abstracts or unlisted terminology.",

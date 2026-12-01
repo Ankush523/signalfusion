@@ -1,0 +1,8 @@
+{
+  "independent_reviewer": false,
+  "media": 30,
+  "method": "SHA256(v1.1-fresh + source ID), five per technology where available, after excluding prior reviewed/correction-development records.",
+  "research": 55,
+  "rows": 85,
+  "sample_is_not_corpus_accuracy": true
+}

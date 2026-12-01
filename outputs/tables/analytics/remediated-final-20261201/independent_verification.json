@@ -1,0 +1,10 @@
+{
+  "as_of_month": "2026-10-01",
+  "feature_rows": 264,
+  "lag_curves_checked": 429,
+  "maximum_absolute_error": 1.4210854715202004e-14,
+  "method": "Independent Python math/linear quantile/statistics.correlation replay",
+  "numerical_checks": 2081,
+  "scope": "Equation/storage/calendaring validation; not independent source matching or predictive validation.",
+  "status": "passed"
+}

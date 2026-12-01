@@ -1,0 +1,21 @@
+start_month: '2024-11-01'
+end_month: '2026-10-01'
+dictionary_version: 1.1.1
+aliases: outputs/handoff/rahul/gdelt_aliases_v1.csv
+technology_reference: outputs/handoff/rahul/technology_reference.csv
+template: outputs/handoff/rahul/media_monthly_template.csv
+media_rules: config/media_rules_v1.6.yml
+bigquery:
+  project: signalfusion-515722
+  dataset: gdelt
+  source_table: gdelt-bq.gdeltv2.gal
+  mode: gal_candidates
+  maximum_gb_billed: 200
+  tables:
+    articles: media_candidates_v1_4
+    coverage: gal_daily_coverage_v1_4
+coverage:
+  min_daily_volume_ratio: 0.5
+paths:
+  bronze: data/bronze/gdelt
+  outputs: outputs/tables/media

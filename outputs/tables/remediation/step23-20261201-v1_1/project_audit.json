@@ -1,0 +1,10 @@
+{
+  "independent_numerical_checks": 2081,
+  "independent_team_review": "deferred_to_user",
+  "predictive_hypothesis_validated": false,
+  "presentation_browser_print_review": "deferred_to_user",
+  "raw_discovery_replay": true,
+  "status": "28_step_method_implemented_with_disclosed_limits",
+  "steps": 28,
+  "strict_mainstream_only_media_claim_established": false
+}

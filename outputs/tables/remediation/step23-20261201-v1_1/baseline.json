@@ -1,0 +1,42 @@
+{
+  "active_pipeline": {
+    "analytics_run": "outputs/tables/analytics/momentum-20261201-v2",
+    "benchmark_run": "outputs/tables/benchmark/step25-20261201",
+    "case_studies_run": "outputs/case_studies/step24-20261201",
+    "completion_evidence": "outputs/tables/analytics/momentum-20261201-v2/completion.json",
+    "delivered_through_step": 28,
+    "diagnostic_charts": "outputs/charts/lead_lag/momentum-20261201-v2",
+    "dictionary_version": "1.0.0",
+    "features_parquet": "data/gold/technology_monthly_features/momentum-20261201-v2",
+    "final_charts_run": "outputs/charts/final/step26-20261201",
+    "independent_matching_validation_complete": false,
+    "integration_run": "outputs/tables/integration/strict-media-v1.4-20261201",
+    "last_completed_step": 22,
+    "media_run": "outputs/tables/media/gdelt-v1.4-20261201",
+    "monthly_rows": 264,
+    "next_action": "Review all Steps 1\u201328; resolve Step 23 source findings and complete independent team validation before definitive conclusions.",
+    "next_computational_step": null,
+    "next_step": 23,
+    "normalization_bounds": "outputs/tables/analytics/momentum-20261201-v2/normalization_bounds.json",
+    "presentation": "docs/presentation/signalfusion_presentation.html",
+    "presentation_format": "self_contained_HTML_not_PPTX",
+    "report": "docs/report/signalfusion_report.md",
+    "report_html": "docs/report/signalfusion_report.html",
+    "scientific_validation_complete": false,
+    "scores_parquet": "data/gold/technology_scores/momentum-20261201-v2",
+    "step23_assistant_review_complete": true,
+    "step23_review_run": "outputs/tables/validation/step23-20261201",
+    "step23_status": "assistant_review_completed_needs_remediation",
+    "step24_status": "provisional_case_studies_completed",
+    "steps25_28_run": "outputs/handoff/steps25_28-20261201",
+    "steps25_28_status": "review_deliverables_completed",
+    "team_review": "outputs/handoff/step23_review",
+    "technology_count": 11,
+    "updated_at": "2026-12-01T20:39:06.409415+00:00"
+  },
+  "source_hashes": {
+    "outputs/tables/github/developer_monthly.csv": "bdc3d8916dc7fd78cb93f262e265377aaf0f61bcc84e4d2923fd6beb3933e27f",
+    "outputs/tables/media/media_monthly.csv": "e1ab2b808be2ba9c8fdd12a62ddb043396e6cae5e9bab7acb101d8f89a11f27c",
+    "outputs/tables/research/research_monthly.csv": "34c51072f47f80917a6c0babb8349f2ad491b9e0db21f9d66d87c0e9b49b9ec2"
+  }
+}

@@ -1,7 +1,13 @@
 review_queue: outputs/handoff/step23_review
-analytics_run: outputs/tables/analytics/momentum-20261201-v2
-output: outputs/tables/validation/step23-20261201
-analytical_technologies: [SF002, SF004, SF015, SF018, SF019]
+analytics_run: outputs/tables/analytics/remediated-final-20261201
+output: outputs/tables/remediation/step23-20261201-v1_1
+analytical_technologies:
+- SF002
+- SF004
+- SF015
+- SF018
+- SF019
 reviewer_type: assistant
-# Relevance labels assess the frozen canonical technology, not scientific truth.
-# Separate timing/scope findings are not hidden inside a precision percentage.
+title: "Step 23 corrected analytical validation \xB7 dictionary 1.1.1"
+interpretation: Known review findings applied through exclusions/quarantine; independent
+  review deferred. Retrospective descriptive diagnostics.

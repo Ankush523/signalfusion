@@ -1,0 +1,14 @@
+start_month: '2024-11-01'
+end_month: '2026-10-01'
+quarter_template: data/bronze/openalex/madeleine/Q{quarter}_topics.csv
+topic_metadata: data/bronze/openalex/madeleine/topic_metadata.csv
+year1_min: 50
+year2_min: 100
+positive_yoy_quarters_min: 3
+top_n: 50
+paths:
+  silver: data/silver/openalex_discovery
+  outputs: outputs/tables/discovery
+spark:
+  master: local[2]
+  shuffle_partitions: 4

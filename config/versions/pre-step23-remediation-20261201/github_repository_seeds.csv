@@ -1,0 +1,49 @@
+technology_id,repository_full_name,review_notes
+SF001,eruditor/glife3,Executable WebGL cellular automata simulator; exclude resource lists.
+SF001,xiazeyu/PyTorchFire,PyTorch cellular automata wildfire simulation implementation.
+SF001,MECLabTUDA/NCALab,Neural cellular automata training code and pretrained models.
+SF001,nramon/FireDynamicsAutomata,Probabilistic cellular automata fire-spread implementation.
+SF001,gollygang/ready,Cellular automata simulation environment; verify metadata match before admission.
+SF002,dimensionalOS/dimos,Multi-agent software framework for physical systems.
+SF002,saigontechnology/AgentCrew,Executable multi-agent application rather than a reading list.
+SF002,ioc-project/mas-lab,Multi-agent systems framework and benchmarking implementation.
+SF002,datallmhub/agentflow4j,Stateful multi-agent JVM framework.
+SF002,microsoft/autogen,Multi-agent application framework; resolve current canonical repository name.
+SF003,chocoteam/choco-solver,Java constraint programming solver.
+SF003,CPMpy/cpmpy,Python constraint modeling library with solver integrations.
+SF003,radsz/jacop,Java constraint programming solver.
+SF003,PyJobShop/PyJobShop,Constraint programming implementation for production scheduling.
+SF003,ConSol-Lab/Pumpkin,Rust lazy-clause-generation constraint solver.
+SF004,jenetics/jenetics,Evolutionary optimization library including genetic algorithms and programming.
+SF004,sherstpasha/thefittest,Evolutionary algorithm implementation library for machine learning.
+SF004,nmichlo/ruck,Modular evolutionary algorithm library.
+SF004,morinim/ultra,C++ evolutionary algorithm framework.
+SF004,s-simoncelli/nsga-rs,Rust multi-objective evolutionary optimization framework.
+SF013,a-prokhoda/Quasicrystals,"Physical quasicrystal structure, simulation or geometry code; exclude purely decorative pattern generation."
+SF013,8me/QuasiCrystal_MC,"Physical quasicrystal structure, simulation or geometry code; exclude purely decorative pattern generation."
+SF013,CrocodileFatGithub/SCFT_BCP_Quasicrystal_2017,"Physical quasicrystal structure, simulation or geometry code; exclude purely decorative pattern generation."
+SF013,leap71/LEAP71_QuasiCrystals,"Physical quasicrystal structure, simulation or geometry code; exclude purely decorative pattern generation."
+SF014,airbus/scikit-decide,Executable automated planning algorithms/framework; exclude course notes and unrelated scheduling apps.
+SF014,plaans/aries,Executable automated planning algorithms/framework; exclude course notes and unrelated scheduling apps.
+SF014,pellierd/pddl4j,Executable automated planning algorithms/framework; exclude course notes and unrelated scheduling apps.
+SF014,miquelramirez/aptk,Executable automated planning algorithms/framework; exclude course notes and unrelated scheduling apps.
+SF015,apache/casbin,Software access-control implementation; exclude physical door/building access systems.
+SF015,nestjsx/nest-access-control,Software access-control implementation; exclude physical door/building access systems.
+SF015,OptimalBits/node_acl,Software access-control implementation; exclude physical door/building access systems.
+SF015,onury/accesscontrol,Software access-control implementation; exclude physical door/building access systems.
+SF016,joschabach/micropsi2,"Executable cognitive architecture; exclude books, reading lists and generic psychology."
+SF016,SoarGroup/Soar,"Executable cognitive architecture; exclude books, reading lists and generic psychology."
+SF016,cram2/cognitive_robot_abstract_machine,"Executable cognitive architecture; exclude books, reading lists and generic psychology."
+SF016,soartech/jsoar,"Executable cognitive architecture; exclude books, reading lists and generic psychology."
+SF017,lasrod/assurance-forge,"Safety/assurance-case construction or evaluation software, not a static safety-case document."
+SF017,jonasthewolf/gsn2x,"Safety/assurance-case construction or evaluation software, not a static safety-case document."
+SF017,Assurance-Workbench/Goal-Structuring-Notation-VSCode,"Safety/assurance-case construction or evaluation software, not a static safety-case document."
+SF017,mairob/bayesianGSN,"Safety/assurance-case construction or evaluation software, not a static safety-case document."
+SF018,broadinstitute/cromwell,"Scientific workflow execution/provenance implementation, not generic business workflow."
+SF018,hyperflow-wms/hyperflow,"Scientific workflow execution/provenance implementation, not generic business workflow."
+SF018,dockstore/dockstore,"Scientific workflow execution/provenance implementation, not generic business workflow."
+SF018,wfcommons/WfCommons,"Scientific workflow execution/provenance implementation, not generic business workflow."
+SF019,CornellDataScience/MathSearch,Mathematical/formula retrieval implementation; exclude generic search and traditional Chinese medicine formula retrieval.
+SF019,wikimedia/mediawiki-extensions-MathSearch,Mathematical/formula retrieval implementation; exclude generic search and traditional Chinese medicine formula retrieval.
+SF019,BehroozMansouri/LtRMathIR,Mathematical/formula retrieval implementation; exclude generic search and traditional Chinese medicine formula retrieval.
+SF019,usm-aiir/formula-search,Mathematical/formula retrieval implementation; exclude generic search and traditional Chinese medicine formula retrieval.

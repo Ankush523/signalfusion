@@ -23,6 +23,8 @@ def load_config(path):
         data[key] = root / data[key]
     if data.get('dictionary_lock'):
         data['dictionary_lock']=root/data['dictionary_lock']
+    if data.get('matching_rules'):
+        data['matching_rules']=root/data['matching_rules']
     data["paths"] = {key: root / value for key, value in data["paths"].items()}
     return data
 
@@ -50,5 +52,7 @@ def load_research_config(path):
         data[key] = root / data[key]
     if data.get('dictionary_lock'):
         data['dictionary_lock']=root/data['dictionary_lock']
+    if data.get('matching_rules'):
+        data['matching_rules']=root/data['matching_rules']
     data["paths"] = {key: root / value for key, value in data["paths"].items()}
     return data

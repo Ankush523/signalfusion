@@ -1,0 +1,63 @@
+{
+  "acquisition_sha256": "7fb74ad3fec403052683a80d76852a0787064fd4ec1e9f9f60f6594bed01e97d",
+  "aliases_sha256": "a056e32e5a4a6e47db9409986c97c3469bcf659a5ab6afb0fff36c7051917685",
+  "authorship_sources": [
+    {
+      "path": "data/bronze/openalex/research/strict-20261124/full_authorships/W7125714233.json.gz",
+      "sha256": "171ecf725db17057826dbbc406a2dacd71fded175e76c8c9e8ee5a32087bb534",
+      "work_id": "https://openalex.org/W7125714233"
+    },
+    {
+      "path": "data/bronze/openalex/research/strict-20261124/full_authorships/W4408688463.json.gz",
+      "sha256": "7c2dbbf2bae3e3b4bf317b8de429628a51ec71465168f622405ef83aad082d25",
+      "work_id": "https://openalex.org/W4408688463"
+    },
+    {
+      "path": "data/bronze/openalex/research/strict-20261124/full_authorships/W4415273092.json.gz",
+      "sha256": "af5689556cbca6cce6a7760367cb50f8ee4c14a31dbde3839649e01148baadf5",
+      "work_id": "https://openalex.org/W4415273092"
+    },
+    {
+      "path": "data/bronze/openalex/research/strict-20261124/full_authorships/W7154474003.json.gz",
+      "sha256": "33dee9522250be10d84fc011811449c0aaddf4f88610937d119a0b8208fc8651",
+      "work_id": "https://openalex.org/W7154474003"
+    },
+    {
+      "path": "data/bronze/openalex/research/strict-20261124/full_authorships/W7147329468.json.gz",
+      "sha256": "476ca8e1d9c1e2b671e2cc65bddd80b9336f68725f3c07ddde4069dc401624ef",
+      "work_id": "https://openalex.org/W7147329468"
+    },
+    {
+      "path": "data/bronze/openalex/research/strict-20261124/full_authorships/W7167382796.json.gz",
+      "sha256": "14c28b02803b65641cfda29594f985e0907bd97317241f5d21cb18354e286e85",
+      "work_id": "https://openalex.org/W7167382796"
+    },
+    {
+      "path": "data/bronze/openalex/research/strict-20261124/full_authorships/W7163996244.json.gz",
+      "sha256": "5dc8a007cb84fd313dc2bc0ee5deb8f707c151293e8402e3512f0647f5e22a9f",
+      "work_id": "https://openalex.org/W7163996244"
+    }
+  ],
+  "candidate_publications": 21853,
+  "coverage_complete": true,
+  "cross_source_alignment": "Validate separately with source_readiness after both sources exist; Step 10 does not depend on Step 12.",
+  "dictionary_version": "1.1.1",
+  "end_month": "2026-10-01",
+  "historical_metadata_snapshot": false,
+  "limitations": [
+    "Current OpenAlex metadata/classification applied to historical publication dates.",
+    "Conservative text matching can miss relevant works with unavailable abstracts or unlisted terminology.",
+    "Institution counts use known author affiliations; missing source affiliations are reported.",
+    "Topic-only comparison table is broader than the canonical technology definitions."
+  ],
+  "matched_publications": 6821,
+  "matching_rules_sha256": "fed4ddbcf0a80b9abf9530bff0b097f9bfe255ba100fea6304e9b162eb867263",
+  "matching_rules_version": "1.1.1",
+  "measurement_rule": "Mapped primary topic AND contextual approved phrase; source-type/genre/scope rules and versioned review dispositions.",
+  "monthly_rows": 264,
+  "publication_count_total": 6821,
+  "resolved_truncated_authorships": 7,
+  "start_month": "2024-11-01",
+  "technology_count": 11,
+  "topic_map_sha256": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb"
+}

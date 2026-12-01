@@ -39,7 +39,7 @@ def test_frozen_dictionary_integrity_and_strict_scope(tmp_path):
         shutil.copy2(Path('config')/name,tmp_path/name)
     shutil.copytree('config/dictionary_versions',tmp_path/'dictionary_versions')
     shutil.copy2('config/dictionary_lock.json',tmp_path/'dictionary_lock.json')
-    assert verify_freeze(tmp_path/'dictionary_lock.json')['version']=='1.0.0'
+    assert verify_freeze(tmp_path/'dictionary_lock.json')['version']==lock['version']
     with (tmp_path/'research_aliases.csv').open('a') as f:f.write('\nchanged')
     with pytest.raises(ValueError,match='changed'):
         verify_freeze(tmp_path/'dictionary_lock.json')

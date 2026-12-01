@@ -1,0 +1,243 @@
+technology_id,canonical_name,alias,source_scope,approved,context_terms,notes
+SF001,Cellular automata,ca,gdelt,no,,Rejected standalone ambiguous acronym; do not match without a separately reviewed disambiguation rule.
+SF001,Cellular automata,cellular automata,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF001,Cellular automata,cellular automaton,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF001,Cellular automata,cellular automata,github,yes,,Working GitHub scope authorized by user on 2026-11-24; reviewed by Codex. Source OpenAlex T12162; review pool rank 14. Exact computational paradigm; media may be sparse.
+SF001,Cellular automata,cellular automaton,github,yes,,Descriptive alias; explicit repository review also required.
+SF001,Cellular automata,cellular automata,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF001,Cellular automata,cellular automaton,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF002,Multi-agent systems,mas,gdelt,no,,Rejected standalone ambiguous acronym; do not match without a separately reviewed disambiguation rule.
+SF002,Multi-agent systems,multi agent,gdelt,yes,artificial intelligence;software;agent;algorithm;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF002,Multi-agent systems,multi agent systems,gdelt,yes,artificial intelligence;software;agent;algorithm;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF002,Multi-agent systems,multi agents,gdelt,yes,artificial intelligence;software;agent;algorithm;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF002,Multi-agent systems,multiagent,gdelt,yes,artificial intelligence;software;agent;algorithm;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF002,Multi-agent systems,multiagents,gdelt,yes,artificial intelligence;software;agent;algorithm;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF002,Multi-agent systems,autogen,github,yes,framework;agentic,Validated implementation name for Microsoft AutoGen; GitHub-only alias with context and explicit repository review.
+SF002,Multi-agent systems,multi agent,github,yes,,"GitHub-only expanded descriptive phrase reviewed by Codex; curated software repository cohort, no automatic acceptance of search hits."
+SF002,Multi-agent systems,multi agent applications,github,yes,,"GitHub-only expanded descriptive phrase reviewed by Codex; curated software repository cohort, no automatic acceptance of search hits."
+SF002,Multi-agent systems,multi agent systems,github,yes,,Working GitHub scope authorized by user on 2026-11-24; reviewed by Codex. Source OpenAlex T10456; review pool rank 25. Matches the source topic; exclude generic business agents and unrelated automation.
+SF002,Multi-agent systems,multi agents,github,yes,,Descriptive alias; explicit repository review also required.
+SF002,Multi-agent systems,multiagent,github,yes,,Descriptive alias; explicit repository review also required.
+SF002,Multi-agent systems,multiagent systems,github,yes,,"GitHub-only expanded descriptive phrase reviewed by Codex; curated software repository cohort, no automatic acceptance of search hits."
+SF002,Multi-agent systems,multiagents,github,yes,,Descriptive alias; explicit repository review also required.
+SF002,Multi-agent systems,multi agent,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF002,Multi-agent systems,multi agent systems,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF002,Multi-agent systems,multi agents,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF002,Multi-agent systems,multiagent,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF002,Multi-agent systems,multiagents,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF003,Constraint programming,constraint optimisation,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF003,Constraint programming,constraint optimization,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF003,Constraint programming,constraint programming,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF003,Constraint programming,constraint satisfaction,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF003,Constraint programming,constraint satisfaction problems,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF003,Constraint programming,constraint solver,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF003,Constraint programming,constraint solvers,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF003,Constraint programming,cp,gdelt,no,,Rejected standalone ambiguous acronym; do not match without a separately reviewed disambiguation rule.
+SF003,Constraint programming,constraint optimisation,github,yes,,Descriptive alias; explicit repository review also required.
+SF003,Constraint programming,constraint optimization,github,yes,,Descriptive alias; explicit repository review also required.
+SF003,Constraint programming,constraint programming,github,yes,,Working GitHub scope authorized by user on 2026-11-24; reviewed by Codex. Source OpenAlex T11596; review pool rank 29. Narrower implementation-oriented part of constraint satisfaction; confirm research measurement scope.
+SF003,Constraint programming,constraint satisfaction,github,yes,,Descriptive alias; explicit repository review also required.
+SF003,Constraint programming,constraint satisfaction problems,github,yes,,Descriptive alias; explicit repository review also required.
+SF003,Constraint programming,constraint solver,github,yes,,Descriptive alias; explicit repository review also required.
+SF003,Constraint programming,constraint solvers,github,yes,,Descriptive alias; explicit repository review also required.
+SF003,Constraint programming,constraint optimisation,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF003,Constraint programming,constraint optimization,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF003,Constraint programming,constraint programming,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF003,Constraint programming,constraint satisfaction,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF003,Constraint programming,constraint satisfaction problems,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF003,Constraint programming,constraint solver,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF003,Constraint programming,constraint solvers,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF004,Evolutionary algorithms,differential evolution,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF004,Evolutionary algorithms,evolution strategies,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF004,Evolutionary algorithms,evolutionary algorithm,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF004,Evolutionary algorithms,evolutionary algorithms,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF004,Evolutionary algorithms,evolutionary computation,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF004,Evolutionary algorithms,evolutionary search,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF004,Evolutionary algorithms,genetic algorithm,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF004,Evolutionary algorithms,genetic algorithms,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF004,Evolutionary algorithms,genetic programming,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF004,Evolutionary algorithms,gp,gdelt,no,,Rejected standalone ambiguous acronym; do not match without a separately reviewed disambiguation rule.
+SF004,Evolutionary algorithms,differential evolution,github,yes,,Descriptive alias; explicit repository review also required.
+SF004,Evolutionary algorithms,evolution strategies,github,yes,,Descriptive alias; explicit repository review also required.
+SF004,Evolutionary algorithms,evolutionary algorithm,github,yes,,"GitHub-only expanded descriptive phrase reviewed by Codex; curated software repository cohort, no automatic acceptance of search hits."
+SF004,Evolutionary algorithms,evolutionary algorithms,github,yes,,Working GitHub scope authorized by user on 2026-11-24; reviewed by Codex. Source OpenAlex T11975; review pool rank 30. Recognizable algorithm family; mature baseline rather than presumed new technology.
+SF004,Evolutionary algorithms,evolutionary computation,github,yes,,Descriptive alias; explicit repository review also required.
+SF004,Evolutionary algorithms,evolutionary search,github,yes,,Descriptive alias; explicit repository review also required.
+SF004,Evolutionary algorithms,genetic algorithm,github,yes,,Descriptive alias; explicit repository review also required.
+SF004,Evolutionary algorithms,genetic algorithms,github,yes,,Descriptive alias; explicit repository review also required.
+SF004,Evolutionary algorithms,genetic programming,github,yes,,Descriptive alias; explicit repository review also required.
+SF004,Evolutionary algorithms,differential evolution,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF004,Evolutionary algorithms,evolution strategies,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF004,Evolutionary algorithms,evolutionary algorithm,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF004,Evolutionary algorithms,evolutionary algorithms,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF004,Evolutionary algorithms,evolutionary computation,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF004,Evolutionary algorithms,evolutionary search,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF004,Evolutionary algorithms,genetic algorithm,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF004,Evolutionary algorithms,genetic algorithms,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF004,Evolutionary algorithms,genetic programming,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF013,Quasicrystalline materials,quasicrystal,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF013,Quasicrystalline materials,quasicrystalline,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF013,Quasicrystalline materials,quasicrystalline structures,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF013,Quasicrystalline materials,quasicrystals,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF013,Quasicrystalline materials,quasiperiodic materials,gdelt,yes,,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF013,Quasicrystalline materials,quasicrystal,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF013,Quasicrystalline materials,quasicrystalline,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF013,Quasicrystalline materials,quasicrystalline structures,github,yes,,Descriptive alias; explicit repository review also required.
+SF013,Quasicrystalline materials,quasicrystals,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF013,Quasicrystalline materials,quasiperiodic materials,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF013,Quasicrystalline materials,quasicrystal,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF013,Quasicrystalline materials,quasicrystalline,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF013,Quasicrystalline materials,quasicrystalline structures,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF013,Quasicrystalline materials,quasicrystals,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF013,Quasicrystalline materials,quasiperiodic materials,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF014,AI planning,ai planning,gdelt,yes,artificial intelligence;pddl;planner;algorithm;robot;software,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF014,AI planning,artificial intelligence planning,gdelt,yes,artificial intelligence;pddl;planner;algorithm;robot;software,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF014,AI planning,automated planning,gdelt,yes,artificial intelligence;pddl;planner;algorithm;robot;software,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF014,AI planning,classical planning,gdelt,yes,artificial intelligence;pddl;planner;algorithm;robot;software,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF014,AI planning,heuristic planning,gdelt,yes,artificial intelligence;pddl;planner;algorithm;robot;software,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF014,AI planning,planning domain definition language,gdelt,yes,artificial intelligence;pddl;planner;algorithm;robot;software,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF014,AI planning,symbolic planning,gdelt,yes,artificial intelligence;pddl;planner;algorithm;robot;software,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF014,AI planning,temporal planning,gdelt,yes,artificial intelligence;pddl;planner;algorithm;robot;software,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF014,AI planning,ai planning,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF014,AI planning,artificial intelligence planning,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF014,AI planning,automated planning,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF014,AI planning,classical planning,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF014,AI planning,heuristic planning,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF014,AI planning,planning domain definition language,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF014,AI planning,symbolic planning,github,yes,,Descriptive alias; explicit repository review also required.
+SF014,AI planning,temporal planning,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF014,AI planning,ai planning,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF014,AI planning,artificial intelligence planning,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF014,AI planning,automated planning,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF014,AI planning,classical planning,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF014,AI planning,heuristic planning,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF014,AI planning,planning domain definition language,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF014,AI planning,symbolic planning,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF014,AI planning,temporal planning,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF015,Access control systems,access control,gdelt,yes,software;authorization;authentication;cybersecurity;rbac;abac;identity,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF015,Access control systems,attribute based access,gdelt,yes,software;authorization;authentication;cybersecurity;rbac;abac;identity,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF015,Access control systems,authorization policies,gdelt,yes,software;authorization;authentication;cybersecurity;rbac;abac;identity,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF015,Access control systems,authorization policy,gdelt,yes,software;authorization;authentication;cybersecurity;rbac;abac;identity,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF015,Access control systems,role based access,gdelt,yes,software;authorization;authentication;cybersecurity;rbac;abac;identity,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF015,Access control systems,role based access control,gdelt,yes,software;authorization;authentication;cybersecurity;rbac;abac;identity,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF015,Access control systems,access control,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF015,Access control systems,attribute based access,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF015,Access control systems,authorization policies,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF015,Access control systems,authorization policy,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF015,Access control systems,role based access,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF015,Access control systems,role based access control,github,yes,,Descriptive alias; explicit repository review also required.
+SF015,Access control systems,access control,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF015,Access control systems,attribute based access,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF015,Access control systems,authorization policies,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF015,Access control systems,authorization policy,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF015,Access control systems,role based access,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF015,Access control systems,role based access control,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF016,Cognitive computing,cognitive architecture,gdelt,yes,software;artificial intelligence;architecture;computing;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF016,Cognitive computing,cognitive architectures,gdelt,yes,software;artificial intelligence;architecture;computing;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF016,Cognitive computing,cognitive computing,gdelt,yes,software;artificial intelligence;architecture;computing;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF016,Cognitive computing,cognitive informatics,gdelt,yes,software;artificial intelligence;architecture;computing;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF016,Cognitive computing,cognitive system,gdelt,yes,software;artificial intelligence;architecture;computing;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF016,Cognitive computing,cognitive systems,gdelt,yes,software;artificial intelligence;architecture;computing;robot,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF016,Cognitive computing,cognitive architecture,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF016,Cognitive computing,cognitive architectures,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF016,Cognitive computing,cognitive computing,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF016,Cognitive computing,cognitive informatics,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF016,Cognitive computing,cognitive system,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF016,Cognitive computing,cognitive systems,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF016,Cognitive computing,cognitive architecture,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF016,Cognitive computing,cognitive architectures,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF016,Cognitive computing,cognitive computing,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF016,Cognitive computing,cognitive informatics,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF016,Cognitive computing,cognitive system,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF016,Cognitive computing,cognitive systems,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF017,Safety assurance tooling,assurance case,gdelt,yes,software;engineering;autonomous;certification;assurance;gsn,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF017,Safety assurance tooling,assurance cases,gdelt,yes,software;engineering;autonomous;certification;assurance;gsn,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF017,Safety assurance tooling,goal structuring notation,gdelt,yes,software;engineering;autonomous;certification;assurance;gsn,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF017,Safety assurance tooling,gsn,gdelt,no,,Rejected standalone ambiguous acronym; do not match without a separately reviewed disambiguation rule.
+SF017,Safety assurance tooling,safety assurance,gdelt,yes,software;engineering;autonomous;certification;assurance;gsn,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF017,Safety assurance tooling,safety case,gdelt,yes,software;engineering;autonomous;certification;assurance;gsn,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF017,Safety assurance tooling,safety cases,gdelt,yes,software;engineering;autonomous;certification;assurance;gsn,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF017,Safety assurance tooling,assurance case,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF017,Safety assurance tooling,assurance cases,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF017,Safety assurance tooling,goal structured notation,github,yes,,GitHub-specific spelling/source phrase; not an automatically approved media alias.
+SF017,Safety assurance tooling,goal structuring notation,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF017,Safety assurance tooling,goal structuring notations,github,yes,,GitHub-specific spelling/source phrase; not an automatically approved media alias.
+SF017,Safety assurance tooling,safety assurance,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF017,Safety assurance tooling,safety case,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF017,Safety assurance tooling,safety cases,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF017,Safety assurance tooling,assurance case,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF017,Safety assurance tooling,assurance cases,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF017,Safety assurance tooling,goal structuring notation,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF017,Safety assurance tooling,safety assurance,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF017,Safety assurance tooling,safety case,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF017,Safety assurance tooling,safety cases,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF018,Scientific workflow systems,computational workflow,gdelt,yes,science;scientific;research;computational;bioinformatics,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF018,Scientific workflow systems,computational workflows,gdelt,yes,science;scientific;research;computational;bioinformatics,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF018,Scientific workflow systems,data provenance,gdelt,yes,science;scientific;research;computational;bioinformatics,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF018,Scientific workflow systems,scientific workflow,gdelt,yes,science;scientific;research;computational;bioinformatics,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF018,Scientific workflow systems,scientific workflows,gdelt,yes,science;scientific;research;computational;bioinformatics,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF018,Scientific workflow systems,workflow management system,gdelt,yes,science;scientific;research;computational;bioinformatics,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF018,Scientific workflow systems,workflow management systems,gdelt,yes,science;scientific;research;computational;bioinformatics,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF018,Scientific workflow systems,workflow provenance,gdelt,yes,science;scientific;research;computational;bioinformatics,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF018,Scientific workflow systems,computational workflow,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF018,Scientific workflow systems,computational workflows,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF018,Scientific workflow systems,data provenance,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF018,Scientific workflow systems,scientific workflow,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF018,Scientific workflow systems,scientific workflows,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF018,Scientific workflow systems,workflow management system,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF018,Scientific workflow systems,workflow management systems,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF018,Scientific workflow systems,workflow provenance,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF018,Scientific workflow systems,computational workflow,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF018,Scientific workflow systems,computational workflows,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF018,Scientific workflow systems,data provenance,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF018,Scientific workflow systems,scientific workflow,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF018,Scientific workflow systems,scientific workflows,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF018,Scientific workflow systems,workflow management system,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF018,Scientific workflow systems,workflow management systems,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF018,Scientific workflow systems,workflow provenance,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF019,Mathematical information retrieval,formula retrieval,gdelt,yes,mathematical;mathematics;latex;formula;math,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF019,Mathematical information retrieval,math aware search,gdelt,yes,mathematical;mathematics;latex;formula;math,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF019,Mathematical information retrieval,math information retrieval,gdelt,yes,mathematical;mathematics;latex;formula;math,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF019,Mathematical information retrieval,math search,gdelt,yes,mathematical;mathematics;latex;formula;math,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF019,Mathematical information retrieval,mathematical expression retrieval,gdelt,yes,mathematical;mathematics;latex;formula;math,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF019,Mathematical information retrieval,mathematical formula retrieval,gdelt,yes,mathematical;mathematics;latex;formula;math,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF019,Mathematical information retrieval,mathematical information retrieval,gdelt,yes,mathematical;mathematics;latex;formula;math,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF019,Mathematical information retrieval,mathematical search,gdelt,yes,mathematical;mathematics;latex;formula;math,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF019,Mathematical information retrieval,mir,gdelt,no,,Rejected standalone ambiguous acronym; do not match without a separately reviewed disambiguation rule.
+SF019,Mathematical information retrieval,theorem retrieval,gdelt,yes,mathematical;mathematics;latex;formula;math,Descriptive source-scoped phrase; media context terms must be enforced when nonempty. Article-level validation remains Step 23.
+SF019,Mathematical information retrieval,formula retrieval,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF019,Mathematical information retrieval,formula search,github,yes,,GitHub-specific spelling/source phrase; not an automatically approved media alias.
+SF019,Mathematical information retrieval,math aware search,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF019,Mathematical information retrieval,math information retrieval,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF019,Mathematical information retrieval,math search,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF019,Mathematical information retrieval,mathematical expression retrieval,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF019,Mathematical information retrieval,mathematical formula retrieval,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF019,Mathematical information retrieval,mathematical information retrieval,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF019,Mathematical information retrieval,mathematical search,github,yes,,Descriptive phrase; explicit curated repository review required.
+SF019,Mathematical information retrieval,mathsearch,github,yes,,GitHub-specific spelling/source phrase; not an automatically approved media alias.
+SF019,Mathematical information retrieval,theorem retrieval,github,yes,,Descriptive alias; explicit repository review also required.
+SF019,Mathematical information retrieval,formula retrieval,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF019,Mathematical information retrieval,math aware search,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF019,Mathematical information retrieval,math information retrieval,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF019,Mathematical information retrieval,math search,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF019,Mathematical information retrieval,mathematical expression retrieval,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF019,Mathematical information retrieval,mathematical formula retrieval,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF019,Mathematical information retrieval,mathematical information retrieval,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF019,Mathematical information retrieval,mathematical search,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF019,Mathematical information retrieval,theorem retrieval,openalex,yes,,Require configured primary topic plus title/abstract match; source-scope review completed by Codex.
+SF001,Cellular automata,life like,openalex,yes,automata;automaton;conway;drylife;llna,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF002,Multi-agent systems,agent based,openalex,yes,simulation;simulations;netlogo;agents;modeling;modelling,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF002,Multi-agent systems,multiagente,openalex,yes,arquitetura;sistemas;agentes,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF002,Multi-agent systems,multiagentes,openalex,yes,arquitetura;sistemas;agentes,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF003,Constraint programming,sat,openalex,yes,solver;solvers;formula;formulas;unsat;satisfiability;boolean;symmetry breaking,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF003,Constraint programming,backtracking,openalex,yes,sudoku;kakuro;constraint satisfaction,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF003,Constraint programming,pseudo boolean optimization,openalex,yes,solver;solvers;algorithm;algorithms;optimization,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF004,Evolutionary algorithms,algoritmos evolutivos,openalex,yes,selección;mutación;robótica;genéticos,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF004,Evolutionary algorithms,robótica evolutiva,openalex,yes,algoritmos;selección;mutación,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF014,AI planning,task planning,openalex,yes,agent;agents;robot;robots;robotics;llm;llms;computer use,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF014,AI planning,multitask planning,openalex,yes,agents;llm;llms;large language;recipe2plan,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF014,AI planning,hierarchical planning,openalex,yes,agent;agents;robot;robots;llm;llms,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF015,Access control systems,consent enforcement,openalex,yes,protocol;protocols;credential;credentials;security,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF015,Access control systems,authorization,openalex,yes,enforced;enforcement;policy;policies;permissions,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF015,Access control systems,authorisation,openalex,yes,enforced;enforcement;policy;policies;permissions,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.
+SF016,Cognitive computing,exocortex,openalex,yes,architecture;architectures;workspace;workspaces;computing;llm,v1.1.0 contextual alias correction from saved source evidence; independent team review remains separate.

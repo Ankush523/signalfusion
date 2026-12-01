@@ -24,7 +24,9 @@ def match_work(title, abstract, aliases):
         if row["approved"] != "yes":
             continue
         hits = [name for name, value in [("title", title), ("abstract", abstract)] if contains(value, row["alias"])]
-        if hits:
+        context = [term.strip() for term in row.get('context_terms', '').split(';') if term.strip()]
+        # Ambiguous/multilingual expansions require separate contextual evidence.
+        if hits and (not context or any(contains(title + ' ' + abstract, term) for term in context)):
             matched.append(row["alias"])
             fields.update(hits)
     return sorted(set(matched)), sorted(fields)

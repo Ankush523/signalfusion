@@ -1,0 +1,70 @@
+{
+  "additional_fresh_findings_not_counted": 14,
+  "current_sample_retained": {
+    "media": 24,
+    "research": 45
+  },
+  "dictionary_version": "1.1.1",
+  "independent_team_review_complete": false,
+  "limitations": [
+    "Publisher dates unavailable for some URLs; detection month remains operational media time.",
+    "Two missing GH Archive hours and low-volume GDELT months remain NULL, with observed lower bounds.",
+    "Current metadata, fixed public repository cohort and full-window calibration support retrospective descriptions, not validated early prediction.",
+    "GDELT news/trade/blog/press-release mix does not establish a strictly mainstream-editorial-only series.",
+    "Correction-development sample results are not independent post-correction accuracy estimates."
+  ],
+  "media_counted_articles": 1187,
+  "media_removed": 71,
+  "numerical_verification": {
+    "as_of_month": "2026-10-01",
+    "feature_rows": 264,
+    "lag_curves_checked": 429,
+    "maximum_absolute_error": 1.4210854715202004e-14,
+    "method": "Independent Python math/linear quantile/statistics.correlation replay",
+    "numerical_checks": 2081,
+    "scope": "Equation/storage/calendaring validation; not independent source matching or predictive validation.",
+    "status": "passed"
+  },
+  "original_media_false_positives_resolved": 5,
+  "original_research_misses_recovered": 13,
+  "original_unclear_media_not_counted": 4,
+  "original_unclear_research_quarantined": 17,
+  "publisher_date_status_counts": {
+    "consistent_publisher_month": 20,
+    "fetch_unresolved": 22,
+    "http_unavailable": 257,
+    "no_supported_publication_metadata": 191,
+    "verified_metadata": 730
+  },
+  "publisher_dates_available": 750,
+  "publisher_temporal_corrections": 8,
+  "publisher_urls_audited": 1220,
+  "research_added": 1009,
+  "research_candidates": 21853,
+  "research_publications": 6821,
+  "research_removed": 40,
+  "sample_precision": [
+    {
+      "confirmed_fraction_all": 0.8181818181818182,
+      "correct": 45,
+      "decided_precision": 0.9183673469387755,
+      "incorrect": 4,
+      "sampled": 55,
+      "scope": "Development review before final correction; not independent holdout or population accuracy.",
+      "source": "research",
+      "unclear": 6
+    },
+    {
+      "confirmed_fraction_all": 0.8666666666666667,
+      "correct": 26,
+      "decided_precision": 0.896551724137931,
+      "incorrect": 3,
+      "sampled": 30,
+      "scope": "Development review before final correction; not independent holdout or population accuracy.",
+      "source": "media",
+      "unclear": 1
+    }
+  ],
+  "source_uncertainty_policy": "Known unsupported records are quarantined and logged, not guessed relevant. Missing publisher dates are not invented.",
+  "status": "known_findings_operationally_addressed"
+}

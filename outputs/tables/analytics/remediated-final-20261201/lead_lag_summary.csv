@@ -1,0 +1,34 @@
+technology_id,pair,best_lag_months,best_correlation,best_n_pairs,zero_lag_correlation,status,canonical_name
+SF001,developer_to_media,7,0.4365603603572878,14,0.2612648218335341,positive_descriptive_peak,Cellular automata
+SF001,research_to_developer,12,0.017721059019365718,12,-0.30738832883493533,positive_descriptive_peak,Cellular automata
+SF001,research_to_media,9,0.14049556283473735,15,-0.3942883700109664,positive_descriptive_peak,Cellular automata
+SF002,developer_to_media,12,-0.14591191653563595,11,-0.24794115563479655,no_positive_association,Multi-agent systems
+SF002,research_to_developer,9,0.3461256140796681,15,0.06893765299661238,positive_descriptive_peak,Multi-agent systems
+SF002,research_to_media,0,0.6704965299716452,22,0.6704965299716452,contemporaneous_peak,Multi-agent systems
+SF003,developer_to_media,2,0.45906856411876096,19,0.33767921135744733,positive_descriptive_peak,Constraint programming
+SF003,research_to_developer,12,0.2839665261525126,12,-0.28387665969780645,positive_descriptive_peak,Constraint programming
+SF003,research_to_media,9,0.13235150043789518,15,-0.4375749050301449,positive_descriptive_peak,Constraint programming
+SF004,developer_to_media,4,0.40148356664969836,17,0.21407690218601674,positive_descriptive_peak,Evolutionary algorithms
+SF004,research_to_developer,12,0.6163217787516508,12,0.005647095261163667,positive_descriptive_peak,Evolutionary algorithms
+SF004,research_to_media,10,0.44945527624443765,14,-0.3364764230085811,positive_descriptive_peak,Evolutionary algorithms
+SF013,developer_to_media,2,0.1654323608596833,19,-0.23624736685466471,positive_descriptive_peak,Quasicrystalline materials
+SF013,research_to_developer,11,0.4040415189465121,13,0.1414935467781559,positive_descriptive_peak,Quasicrystalline materials
+SF013,research_to_media,12,0.2888634037758324,12,-0.3040076815255908,positive_descriptive_peak,Quasicrystalline materials
+SF014,developer_to_media,0,0.20700340998182337,22,0.20700340998182337,contemporaneous_peak,AI planning
+SF014,research_to_developer,11,0.1898053345002432,13,-0.43663192549585317,positive_descriptive_peak,AI planning
+SF014,research_to_media,5,0.48123764234079636,17,0.21150633742393593,positive_descriptive_peak,AI planning
+SF015,developer_to_media,9,0.5523077308406715,14,0.02181114896285909,positive_descriptive_peak,Access control systems
+SF015,research_to_developer,12,0.6902230386969795,12,0.19255124825991746,positive_descriptive_peak,Access control systems
+SF015,research_to_media,0,0.46256533175696457,22,0.46256533175696457,contemporaneous_peak,Access control systems
+SF016,developer_to_media,,,,,no_valid_lag,Cognitive computing
+SF016,research_to_developer,0,0.5747818853704997,23,0.5747818853704997,contemporaneous_peak,Cognitive computing
+SF016,research_to_media,,,,,no_valid_lag,Cognitive computing
+SF017,developer_to_media,4,0.4207841329939862,17,0.09720794538120946,positive_descriptive_peak,Safety assurance tooling
+SF017,research_to_developer,4,0.6426002610641102,19,0.11517963440437104,positive_descriptive_peak,Safety assurance tooling
+SF017,research_to_media,8,0.6350278627725976,15,0.3635896168411392,positive_descriptive_peak,Safety assurance tooling
+SF018,developer_to_media,11,-0.21297352960478216,12,-0.4365717174049858,no_positive_association,Scientific workflow systems
+SF018,research_to_developer,10,-0.17805423295937042,14,-0.6488985003462164,no_positive_association,Scientific workflow systems
+SF018,research_to_media,3,0.5993175403596372,19,0.29682834394952506,positive_descriptive_peak,Scientific workflow systems
+SF019,developer_to_media,,,,,no_valid_lag,Mathematical information retrieval
+SF019,research_to_developer,10,0.5241206101792361,14,0.14523883607003824,positive_descriptive_peak,Mathematical information retrieval
+SF019,research_to_media,,,,,no_valid_lag,Mathematical information retrieval

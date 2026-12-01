@@ -24,11 +24,14 @@ from signalfusion.ingest.media_snapshot import freeze_inputs, verify_inputs
 from signalfusion.io import read_csv, sha256, write_csv, write_json
 from signalfusion.matching.media import clean_text, coverage_by_month, load_rules, match_article, normalize_url
 from signalfusion.matching.media import TEXT_NORMALIZATION_VERSION
+from signalfusion.matching.media import article_ineligibility
+from signalfusion.matching.temporal import temporal_status
 
 MONTHLY_COLUMNS = ["technology_id", "month", "unique_articles", "distinct_sources", "coverage_status",
                    "incomplete_source_days", "observed_unique_articles", "observed_distinct_sources"]
 ARTICLE_COLUMNS = ["technology_id", "month", "first_seen_at", "url_norm", "url", "source", "outlet", "lang",
-                   "title", "matched_aliases", "counted", "reasons", "review_note", "raw_rows"]
+                   "title", "matched_aliases", "counted", "reasons", "review_note", "raw_rows",
+                   "review_status", "publication_date_status", "url_date_hint", "publisher_date"]
 AUDIT_COLUMNS = ["technology_id", "gdelt_seen_at", "url", "url_norm", "source", "title", "matched_aliases",
                  "decision", "reason"]
 COVERAGE_COLUMNS = ["month", "calendar_days", "days_with_data", "low_volume_days", "incomplete_source_days",
@@ -82,12 +85,49 @@ def build_articles(candidates, rules, months):
         art["counted"] = ov["decision"] == "counted"
         art["reasons"] = set() if art["counted"] else {"manual_review"}
         art["review_note"] = ov["reason"]
+        art['review_status'] = ov['decision']
+        if ov.get('publisher_date'):
+            art['publisher_date'] = ov['publisher_date']
+            art['publication_date_status'] = 'reviewed_publisher_date'
         audit.append({"technology_id": tech, "gdelt_seen_at": art["first_seen_at"], "url": art["url"],
                       "url_norm": url_norm, "source": art["source"], "title": art["title"],
                       "matched_aliases": ";".join(sorted(art["aliases"])),
                       "decision": ov["decision"], "reason": "manual_review"})
     rows = []
     for art in sorted(articles.values(), key=lambda a: (a["technology_id"], a["first_seen_at"], a["url_norm"])):
+        art.setdefault('review_status', 'rule_decision')
+        art.setdefault('publication_date_status','unknown_publisher_date')
+        art['url_date_hint'] = ''
+        required_reason = article_ineligibility(art['url_norm'],art['title'],rules) if rules.get('mandatory_article_eligibility') else ''
+        publisher = rules.get('publisher_dates',{}).get(art['url_norm'])
+        if publisher:
+            art['publication_date_status'] = publisher['status']
+            art['publisher_date'] = publisher.get('publisher_date','')
+            publication_month = publisher.get('publisher_month','')
+            if publication_month and publication_month < min(allowed)[:7]:
+                required_reason = 'publisher_confirmed_pre_window_article'
+            elif publication_month and publication_month > art['month'][:7]:
+                required_reason = 'quarantined_publisher_date_after_detection_month'
+            elif publisher['status']=='conflicting_publisher_dates':
+                required_reason = 'quarantined_publisher_date_conflict'
+        if required_reason and art['counted']:
+            art['counted'] = False
+            art['review_status'] = 'quarantined' if required_reason.startswith('quarantined') else 'rejected'
+            art['reasons'].add(required_reason)
+            audit.append(dict(technology_id=art['technology_id'],gdelt_seen_at=art['first_seen_at'],url=art['url'],
+                url_norm=art['url_norm'],source=art['source'],title=art['title'],matched_aliases=';'.join(sorted(art['aliases'])),
+                decision=art['review_status'],reason=required_reason))
+        if rules.get('temporal_eligibility'):
+            reason,basis,hint = temporal_status(art['url_norm'], art['month'], min(allowed), max(allowed))
+            art['publication_date_status'] = art['publication_date_status'] if publisher or art.get('publisher_date') else basis
+            art['url_date_hint'] = hint
+            if reason and art['counted']:
+                art['counted'] = False
+                art['review_status'] = 'quarantined'
+                art['reasons'].add(reason)
+                audit.append(dict(technology_id=art['technology_id'],gdelt_seen_at=art['first_seen_at'],url=art['url'],
+                    url_norm=art['url_norm'],source=art['source'],title=art['title'],matched_aliases=';'.join(sorted(art['aliases'])),
+                    decision='quarantined',reason=reason))
         rows.append(dict(art, review_note=art.get("review_note", ""),
                          matched_aliases=";".join(sorted(art["aliases"])),
                          counted=str(art["counted"]).lower(),

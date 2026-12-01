@@ -1,0 +1,11 @@
+{
+  "csv_parquet_rows": 264,
+  "dictionary_version": "1.0.0",
+  "run": "strict-20261124",
+  "status": "passed",
+  "technology_count": 11,
+  "verified_columns": [
+    "publication_count",
+    "unique_institutions"
+  ]
+}

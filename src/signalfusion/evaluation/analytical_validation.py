@@ -42,12 +42,12 @@ def render(config_path):
                     ax.axvspan(d,end,color='#d8dde3',alpha=.35,zorder=-1)
         last=rows[-1];latest.append({k:last[k] for k in ['technology_id','canonical_name','month','R','D','M','TMI','TMI_Change_3M','Hype_Gap']})
     handles,labels=axes[0,0].get_legend_handles_labels();fig.legend(handles,labels,loc='upper center',ncol=4,bbox_to_anchor=(.33,.974))
-    fig.suptitle('Step 23 analytical validation · frozen v1.4 baseline',fontsize=14,y=.995)
+    fig.suptitle(config.get('title','Step 23 analytical validation · frozen v1.4 baseline'),fontsize=14,y=.995)
     fig.text(.5,.977,'Left: component scores and TMI. Right: Hype Gap. Gray bands: incomplete source coverage.',ha='center',fontsize=9)
     fig.tight_layout(rect=(0,0,1,.95));fig.savefig(out/'analytical_validation.png',dpi=160);plt.close(fig)
     write_csv(out/'analytical_latest.csv',latest,list(latest[0]))
     write_json(out/'analytical_evidence.json',{'technology_ids':ids,'scores_sha256':sha256(source/'technology_scores.csv'),
-        'plot_sha256':sha256(out/'analytical_validation.png'),'interpretation':'Retrospective descriptive diagnostics; source validation findings have not been applied to baseline metrics.'})
+        'plot_sha256':sha256(out/'analytical_validation.png'),'interpretation':config.get('interpretation','Retrospective descriptive diagnostics; source validation findings have not been applied to baseline metrics.')})
     return out
 
 

@@ -360,6 +360,10 @@ Rules:
 - store as Parquet;
 - this is the core Gold analytical table.
 
+Coverage clarification: zero means known absence in a covered source month.
+Incomplete or unavailable source acquisition remains NULL, with observed lower
+bounds retained. Never zero-fill unknown source activity.
+
 ---
 
 ## 9. Storage layout
@@ -901,85 +905,78 @@ Start only with:
 
 ## 26. Current implementation checkpoint
 
-Steps 1–22 in §21 are implemented. The scope remains 11 technologies selected
-strictly from the corrected global Top 50, dictionary v1.0.0, and 24 complete
-months (November 2024–October 2026). Prior cohorts and outputs remain history.
-Steps 1–12 evidence and source limitations are in `docs/steps_1_12.md`.
+The exact 28-step method in §21 is implemented and the known Step 23 findings
+have been operationally addressed. The current dictionary is **v1.1.1**; scope is
+still the same 11 technologies from the corrected global Top 50 and November
+2024–October 2026. Historical dictionaries, outputs and pre-correction report/deck
+snapshots remain preserved. Source evidence and the step-by-step audit are in
+`outputs/tables/remediation/step23-20261201-v1_1/`.
 
-Rahul's corrected v1.4 raw exports were received December 1, 2026, archived with
-checksums and replayed. The active media CSV now uses `gdelt-v1.4-20261201`:
-5,714 candidates, 1,258 counted article matches, and 264 monthly rows. The 11 new
-matches have an assistant review, including two borderline SF017 records requiring
-team attention. The fresh Step 14 run is `strict-media-v1.4-20261201`.
+Current runs:
 
-The active analytical run is `momentum-20261201-v2`. Steps 15–22 produced verified
-features/media/scores Parquet, frozen exact global P5/P95 bounds, R/D/M, TMI,
-3-Month TMI Change, Hype Gap, the October 2026 ranking, and 429 lag correlations
-with 33 summaries. Diagnostic plots for all technologies were visually inspected.
-All 101 tests passed; an independent numerical replay checked 2,081 values.
-See `docs/steps_15_22.md` and `outputs/handoff/active_pipeline.json` for evidence,
-paths, reproduction, and interpretation. An earlier failed analytics attempt is
-explicitly marked incomplete and is not an active dataset.
+- Research: `outputs/tables/research/remediated-final-20261201/`, **6,821**
+  publications from 21,853 acquired candidates. Sixteen contextual aliases recover
+  all 13 confirmed misses and 1,009 records in total. Forty previously counted
+  records are excluded/quarantined for genre/scope/timing findings.
+- Developer: `outputs/tables/github/developer_monthly.csv`, unchanged **15,779**
+  observed PushEvents across 47 stable-ID mappings. GitHub aliases/cohort are
+  unchanged; the retained source run keeps its original provenance/version.
+- Media: `outputs/tables/media/gdelt-v1.6-20261201/`, **1,187** counted matches
+  from the same 5,714 raw candidates. Seventy-one formerly counted URL matches
+  are excluded by article, scope or temporal checks. Every original confirmed
+  false positive is absent from primary counts.
+- Integration and analytics: `remediated-final-20261201` under their table
+  directories. All 264 keys remain; 242 TMI values and 187 three-month changes
+  are defined. New global exact P5/P95 bounds are frozen for this version.
+- Case studies: `outputs/case_studies/step24-remediated-20261201/`, five rebuilt
+  cases with source evidence and previous-version comparisons using each
+  version's own bounds.
+- Final figures: `outputs/charts/final/step26-remediated-20261201/`, 17 PNG/SVG
+  figures. Report and 23-slide HTML presentation are regenerated at their
+  canonical paths under `docs/report/` and `docs/presentation/`.
 
-Known source gaps remain NULL: June 2025 developer and June/July 2025 media
-metrics. There are 242 fully observed TMI rows and 187 defined three-month changes.
-The ranking uses TMI >=30 exactly as planned: six technologies qualify, but only
-Access control systems has a positive current three-month change. Negative changes
-are retained in rank order, not described as acceleration.
+The corrected emerging ranking has seven eligible technologies. Access control
+systems (+11.94) and Constraint programming (+0.21) have positive current
+three-month changes. The latter is small, not proof of reliable acceleration.
+An independent Python replay verifies 2,081 values including all 429 lag curves,
+with maximum absolute error 1.4210854715202004e-14. Source CSV aggregates and
+Parquet are checked; the full regression suite and final artifact checks are
+recorded in `outputs/handoff/remediated-final-20261201/completion.json`.
 
-Step 23 assistant review has been performed and has open findings. All 198
-queued records were reviewed: 52/55 counted research matches supported with
-three unclear, 47/47 repository mappings supported, and 32/41 media matches
-supported with five incorrect and four unclear. A separate 55-record excluded
-research spot check found 13 semantically relevant misses; this is not a recall
-estimate. Timing/genre anomalies were also flagged. Five technologies have
-reviewed R/D/M/TMI/Hype Gap validation plots. All 104 current tests pass.
+The original 198-record validation remains unchanged. A further 85-record
+assistant development review found 14 incorrect/unclear records, all now removed
+from primary counts. This is not an independent post-correction holdout. Known
+uncertainties are quarantined and logged rather than guessed relevant. The
+publisher metadata audit covers all 1,220 URLs counted at the first correction
+pass: 750 have a supported date/month, 470 remain unavailable/unsupported.
+Pre-window articles are excluded and contradictory timing quarantined. Detection
+month is not publisher month or first-ever discovery; no date is invented.
 
-See `outputs/tables/validation/step23-20261201/REPORT.md` for label provenance,
-precision denominators, exact proposed media exclusions and follow-up work.
-The dictionary, active source tables and baseline analytics remain unchanged;
-confirmed matching errors and temporal-validity questions need remediation
-before definitive case-study/report conclusions. Independent human/team review
-is not claimed complete; its queues remain in `outputs/handoff/step23_review/`.
-Full-window technology selection/calibration and current source metadata make
-this a retrospective analysis, not prospective prediction or causal evidence.
-Step 24 has five provisional case studies in
-`outputs/case_studies/step24-20261201/README.md`, covering multi-agent systems,
-evolutionary algorithms, access control systems, scientific workflow systems,
-and mathematical information retrieval. Each includes a monthly R/D/M, TMI,
-3-Month TMI Change and Hype Gap chart, numeric evidence, reviewed source examples,
-lead-lag interpretation and explicit source limitations. Counterfactual checks
-remove the five confirmed media false positives and then one publisher-confirmed
-2021 article, without changing active source tables, bounds or scores. The latter
-changes evolutionary algorithms' R→M lag peak from eight to ten months; workflow
-systems' recent change remains negative after exclusions. These are sensitivity
-checks, not remediation or independent validation. All five figures were inspected;
-107 tests pass. Configuration and generator are `config/case_studies.yml` and
-`src/signalfusion/evaluation/case_studies.py`.
+The Step 25 benchmark is retained because its raw data are unchanged: 197,569 vs
+545,401 real events, three layouts and 36 measured queries. Larger unpartitioned
+Parquet uses 72.4% less storage and is 1.69× as fast as CSV for the full scan in
+this local run. Month partitioning is slower here. See `docs/steps_25_28.md`.
 
-Steps 25–28 have review deliverables, recorded in `docs/steps_25_28.md`:
+Ankush explicitly deferred **independent team review** and **presentation browser/
+print verification** to himself. The approved HTML presentation design is retained;
+only its data/content are refreshed. A separately present PowerPoint file is not
+the maintained pipeline-generated deck. `active_pipeline.json` points to the
+current HTML, source tables, frozen bounds and scoring artifacts.
 
-- Step 25: `outputs/tables/benchmark/step25-20261201/`, comparing CSV,
-  unpartitioned Parquet and month-partitioned Parquet on 197,569 and 545,401 real
-  GH Archive events. Thirty-six measured trials include Spark task input bytes,
-  stages and shuffle metrics. Result digests and record-multiset round trips
-  agree. The larger full-scan Parquet median is 0.209 s versus 0.354 s for CSV;
-  storage is 72.4% smaller. Partitioning is slower here. This is a local warm
-  process experiment, not cluster-scale validation.
-- Step 26: `outputs/charts/final/step26-20261201/`, 17 inspected PNG/SVG figures
-  covering all 11 technologies, ranking, Hype Gap, lags and benchmark evidence.
-- Step 27: `docs/report/signalfusion_report.md` and its HTML reading version,
-  with methods, results, validation, case studies, systems experiment, limitations
-  and evidence/reproduction links.
-- Step 28: `docs/presentation/signalfusion_presentation.html`, a self-contained
-  23-slide browser presentation with inline SVG evidence, notes and citations.
-  Spaces creation and the prescribed PowerPoint runtime were unavailable, so
-  this deliverable is HTML, not PPTX. The cover was previewed in Chrome; all
-  slides have inspected offline layout proofs. Full native browser/print review
-  is not claimed.
+## 27. Goal-alignment boundary after corrections
 
-All 110 tests pass, with navigation, links, manifests and artifact checks recorded
-in `outputs/handoff/steps25_28-20261201/completion.json`. The active source tables
-and scores remain unchanged. The computational/reporting sequence through 28 is
-delivered for review; the scientific definition of done remains conditional on
-resolving Step 23 findings and independent team validation.
+The implementation performs the exact planned retrospective discovery, scoring,
+ranking, lag, validation, case-study and systems experiment workflow. It does not
+require a positive answer to the research question. The current evidence does
+not establish a universal research-first sequence or validated early prediction.
+Full-window selection/calibration, fixed current public-repository mappings,
+sparse signals and only 24 observations constrain interpretation. Hype Gap is a
+proxy, not proof of genuine emergence, research quality, adoption or valuation.
+
+The actual GDELT scope includes news/trade/editorial/blog/press coverage and is
+broader than strictly mainstream independent journalism. Publisher metadata is
+not available for every URL. June 2025 developer and June/July 2025 media source
+gaps remain NULL with observed lower bounds; whole-mirror original event-ID
+independent deduplication remains unverified. These are disclosed limitations,
+not values that can be repaired by fabrication. The final report and full audit
+state this boundary explicitly.

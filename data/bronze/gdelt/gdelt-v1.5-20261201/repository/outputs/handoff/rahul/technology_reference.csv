@@ -1,0 +1,12 @@
+technology_id,canonical_name,openalex_topic_id,global_discovery_rank,scope_notes
+SF001,Cellular automata,T12162,20,Explicit computational technology; existing ID retained.
+SF002,Multi-agent systems,T10456,41,Specific distributed agent software technology; existing ID retained.
+SF003,Constraint programming,T11596,47,Constraint-solving technology named in topic scope; existing ID retained.
+SF004,Evolutionary algorithms,T11975,48,Evolutionary and genetic programming methods; existing ID retained.
+SF013,Quasicrystalline materials,T11887,8,"Engineered aperiodic materials; restrict software mapping to quasicrystal structure/simulation code, not decorative tiling."
+SF014,AI planning,T10906,11,Planning systems and heuristic/temporal planning are identifiable computational technologies.
+SF015,Access control systems,T10927,23,Specific access-control policies and implementations; exclude generic trust/reputation-only discussion.
+SF016,Cognitive computing,T13062,26,Operationalize as cognitive architectures/computing systems; exclude generic semantic analysis and cultural discussion.
+SF017,Safety assurance tooling,T13295,35,Specific assurance-case and safety-case software; exclude generic risk/business compliance.
+SF018,Scientific workflow systems,T11986,37,"Description explicitly identifies scientific workflow management, provenance and reproducibility software; narrower than topic title."
+SF019,Mathematical information retrieval,T13523,50,Description identifies math-aware search and formula retrieval systems; not generic mathematics or generic search.

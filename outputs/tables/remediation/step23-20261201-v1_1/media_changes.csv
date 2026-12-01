@@ -1,0 +1,72 @@
+technology_id,url_norm,previous_counted,current_counted,decision,reason,note
+SF001,paraschopra.github.io/1d-ca,true,false,rejected,manual_review,"Primary page is an interactive simulator/playground, not a news/editorial article."
+SF001,scienceblogs.com/startswithabang/2017/09/26/it-from-bit-is-the-universe-a-cellular-automaton-synopsis,true,false,rejected,manual_review,Publisher confirms a 2017 article; exclude old re-detection from the current publication window.
+SF001,distill.pub/2020/growing-ca,true,false,rejected,publisher_confirmed_pre_window_article,
+SF001,flipso.com/p/qrs65a9jg,true,false,rule_decision,non_article_aggregation_page,
+SF001,flipso.com/p/tvmiqs7si,true,false,rule_decision,non_article_aggregation_page,
+SF001,digg.com/tech/m0qe2pbx,true,false,rule_decision,non_article_aggregation_page,
+SF002,finanznachrichten.de/nachrichten-2025-03/64730323-zte-corporation-china-mobile-and-zte-s-multi-agent-collaboration-solution-wins-gsma-foundry-network-efficiency-and-optimisation-award-008.htm,true,false,quarantined,quarantined_publisher_date_after_detection_month,
+SF002,biztoc.com/x/c68b615128aeef0f,true,false,rule_decision,non_article_aggregation_page,
+SF002,finanznachrichten.de/nachrichten-2025-05/65472094-cognizant-makes-scalable-agent-networks-accessible-to-every-enterprise-008.htm,true,false,quarantined,quarantined_publisher_date_after_detection_month,
+SF002,biztoc.com/x/7b42f8065cdc2609,true,false,rule_decision,non_article_aggregation_page,
+SF002,blog.hubspot.com/marketing/multi-agent-system-ai,true,false,quarantined,quarantined_publisher_date_after_detection_month,
+SF002,biztoc.com/x/5f80553811b32714,true,false,rule_decision,non_article_aggregation_page,
+SF002,biztoc.com/x/994aaab6fa2db599,true,false,rule_decision,non_article_aggregation_page,
+SF002,biztoc.com/x/a78cdabe3e98fe62,true,false,rule_decision,non_article_aggregation_page,
+SF002,biztoc.com/x/bca6df84133fcb5c,true,false,rule_decision,non_article_aggregation_page,
+SF002,biztoc.com/x/bacab3115b226207,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/ai/d1m4joln,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/ai/kpvv4lds,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/ai/8wam584q,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/ai/65jm7pfc,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/ai/5rbia2h1,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/ai/1j0kes8f,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/ai/j6smdivz,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/tech/wvwg0rfy,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/tech/tjvpljse,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/tech/tg62wbtb,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/tech/f9dqe1ax,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/tech/atwhbwwf,true,false,rule_decision,non_article_aggregation_page,
+SF002,digg.com/ai/xt4lhmcf,true,false,rule_decision,non_article_aggregation_page,
+SF003,naturalnews.com/2026-05-30-the-void-age-bootstrap-protocol-by-daniel-lee.html,true,false,rejected,manual_review,"Book-promotion scenario uses constraint satisfaction as a generic survival objective, not identifiable constraint-programming/solver coverage."
+SF004,trekhleb.dev/blog/2021/self-parking-car-evolution,true,false,rejected,manual_review,"Publisher-confirmed 2021 article is outside the publication window, although GDELT re-detected it in September 2026."
+SF013,miragenews.com/quasicrystals-fascinating-world-of-impossible-1040924,true,false,rejected,publisher_confirmed_pre_window_article,
+SF013,flipso.com/p/tyabxij54,true,false,rule_decision,non_article_aggregation_page,
+SF013,science20.com/news_articles/tiny_works_of_art_with_great_potential-176470,true,false,rejected,publisher_confirmed_pre_window_article,
+SF013,syfy.com/syfy-wire/a-nuclear-test-creates-a-forbidden-crystal-this-is-the-fivefold-way,true,false,rejected,publisher_confirmed_pre_window_article,
+SF015,shahbapress.com/tips-for-optimizing-your-network-access-control-solutions,true,false,rejected,publisher_confirmed_pre_window_article,
+SF015,gigaom.com/report/gigaom-radar-for-data-access-governance-4,true,false,rejected,manual_review,"Market/vendor research report, outside the news-article eligibility policy."
+SF017,theconstructionindex.co.uk/tenders/view/26934,true,false,rejected,manual_review,"Tender/event listing, not an eligible news article."
+SF017,world-nuclear-news.org/articles/iaea-safety-case-belene-khmelnitsky-units,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,theverge.com/tesla/617230/doge-is-axing-federal-employees-in-charge-of-regulating-robotaxis,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,bdtonline.com/news/nation_world/correcting-and-replacing-gatik-s-safety-case-and-functional-safety-approaches-underwent-independent-assessment-from/article_3c96caad-8d26-5a77-8258-2703cf37e83b.html,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,autoconnectedcar.com/2025/04/autonomous-self-driving-vehicle-news-gatik-waymo-uber-acm-helm-ai-horizon-robotics,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,allafrica.com/stories/202510100169.html,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,world-nuclear-news.org/articles/regulator-approves-safety-case-for-french-repository,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,suasnews.com/2026/02/atkinsrealis-teams-with-anduril-uk-to-accelerate-sovereign-autonomous-systems-for-british-defence,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,halldale.com/aviation_digital_safety_assurance,true,false,rejected,manual_review,"Primary page advertises a paid training workshop/event, not an individual news article."
+SF017,suasnews.com/2026/06/the-hidden-planning-problem-that-could-slow-uk-drone-delivery-before-it-even-starts,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,trucknews.com/technology/third-party-audit-endorses-auroras-autonomous-trucking-safety-case/1003217603,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,suasnews.com/2026/07/plowman-craven-secures-caa-authorisation-for-more-flexible-uas-operations,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,finance.yahoo.com/technology/ai/articles/aurora-aur-safety-case-earns-212240830.html,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,australianflying.com.au/latest/sydney-drone-company-achieves-australian-first-certification-milestone,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,australiandefence.com.au/news/news/carbonix-achieves-sail-iii-drone-certification,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,australianflying.com.au/advanced-air-mobility/sydney-drone-company-achieves-australian-first-certification-milestone,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,railwaygazette.com/high-speed/2026/07/24/partnership-to-provide-international-expertise-for-newcastle-to-sydney-high-speed-rail-project,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,newcivilengineer.com/latest/nws-seeking-vendors-for-17-8m-environmental-safety-case-framework-27-07-2026,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,techtimes.com/articles/323433/20260806/tesla-emails-reveal-fsd-safety-case-sealed-before-october-eu-wide-vote.htm,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,autoconnectedcar.com/2026/08/autonomous-self-driving-vehicle-news-15,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,cleantechnica.com/2026/09/01/the-zoox-safety-case-framework,true,false,quarantined,manual_review,Saved title/description does not establish the selected assurance-case tooling technology; generic safety-case/certification/services coverage is insufficient.
+SF017,manilatimes.net/2026/09/08/tmt-newswire/globenewswire/kodiak-ai-on-track-for-year-end-driverless-long-haul-launch-as-safety-case-readiness-reaches-93/2420759,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,truckinginfo.com/news/kodiak-says-driverless-long-haul-launch-on-track-for-2026,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF017,manilatimes.net/2026/09/25/tmt-newswire/globenewswire/kodiak-ai-names-dallas-houston-as-long-haul-driverless-launch-lane-consistently-completes-intervention-free-end-to-end-deliveries/2433082,true,false,rejected,manual_review,"Coverage concerns regulation, procurement, operational certification or safety-case documents; no assurance-case software technology is established."
+SF018,phys.org/news/2025-07-scientists-stable-enzymes-natural-reactions.html,true,false,rejected,manual_review,"General scientific/AI method, writing workspace, evaluation tasks, guidance or data-quality analysis, without a scientific workflow-management/provenance software system."
+SF018,newswise.com/articles/new-diffusion-modeling-approach-developed-for-scientific-workflow-applications,true,false,rejected,manual_review,"General scientific/AI method, writing workspace, evaluation tasks, guidance or data-quality analysis, without a scientific workflow-management/provenance software system."
+SF018,economictimes.indiatimes.com/tech/artificial-intelligence/openai-launches-prism-heres-all-you-need-to-know-about-the-free-ai-workspace-for-scientific-research/articleshow/127684206.cms,true,false,rejected,manual_review,"General scientific/AI method, writing workspace, evaluation tasks, guidance or data-quality analysis, without a scientific workflow-management/provenance software system."
+SF018,economictimes.indiatimes.com/tech/artificial-intelligence/after-vibe-coding-what-is-vibe-physics-anthropics-claude-can-research-like-a-grad-student/articleshow/129780914.cms,true,false,rejected,manual_review,"General-purpose LLM-assisted physics work is reported, without an identifiable scientific workflow manager/provenance system."
+SF018,jdsupra.com/legalnews/q-a-why-data-provenance-is-critical-to-9402044,true,false,quarantined,manual_review,Available description does not establish workflow-management/provenance software; quarantine rather than infer eligibility.
+SF018,digg.com/ai/b1k65bb7,true,false,rejected,manual_review,"General scientific/AI method, writing workspace, evaluation tasks, guidance or data-quality analysis, without a scientific workflow-management/provenance software system."
+SF018,digg.com/ai/68knu7h7,true,false,rejected,manual_review,"General scientific/AI method, writing workspace, evaluation tasks, guidance or data-quality analysis, without a scientific workflow-management/provenance software system."
+SF018,news-medical.net/news/20260714/Unreliable-datasets-are-shaping-clinical-prediction-models.aspx,true,false,rejected,manual_review,Article audits provenance quality of clinical datasets; it does not cover a scientific workflow-management or provenance software system.
+SF018,princeton.edu/news/2026/07/22/princeton-researchers-awarded-genesis-mission-grants-department-energy-accelerate,true,false,rejected,manual_review,"General scientific/AI method, writing workspace, evaluation tasks, guidance or data-quality analysis, without a scientific workflow-management/provenance software system."
+SF018,digitaljournal.com/article/machine-learning-powered-protein-engineering-lab-could-accelerate-biotech-innovation,true,false,quarantined,manual_review,Available description does not establish workflow-management/provenance software; quarantine rather than infer eligibility.

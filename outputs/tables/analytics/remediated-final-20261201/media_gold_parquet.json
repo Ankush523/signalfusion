@@ -1,0 +1,65 @@
+{
+  "files": {
+    "part-00000-efadd1dd-826d-4a9f-bb3f-132e9019f55b-c000.snappy.parquet": {
+      "bytes": 4064,
+      "sha256": "61aa7c23d5eabf1db2ac2b0709f54ffc4ab3da279fdf51f24575b6774414634b"
+    }
+  },
+  "partitioning": "unpartitioned baseline",
+  "path": "/Users/ankush/Developer/signalfusion/data/gold/media_monthly/remediated-final-20261201",
+  "round_trip_verified": true,
+  "rows": 264,
+  "schema": {
+    "fields": [
+      {
+        "metadata": {},
+        "name": "technology_id",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "month",
+        "nullable": true,
+        "type": "date"
+      },
+      {
+        "metadata": {},
+        "name": "unique_articles",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "distinct_sources",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "coverage_status",
+        "nullable": true,
+        "type": "string"
+      },
+      {
+        "metadata": {},
+        "name": "incomplete_source_days",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_unique_articles",
+        "nullable": true,
+        "type": "long"
+      },
+      {
+        "metadata": {},
+        "name": "observed_distinct_sources",
+        "nullable": true,
+        "type": "long"
+      }
+    ],
+    "type": "struct"
+  }
+}

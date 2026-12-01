@@ -19,6 +19,8 @@ def freeze_inputs(config, candidates, daily_coverage, run_name):
                'media_rules': rules_path, 'candidates': Path(candidates), 'daily_coverage': Path(daily_coverage)}
     if rules.get('review_overrides'):
         sources['review_overrides'] = config['root']/rules['review_overrides']
+    if rules.get('publisher_dates'):
+        sources['publisher_dates'] = config['root']/rules['publisher_dates']
     # Validate paths before creating a snapshot. No processed exports substitute for raw data.
     for name, source in sources.items():
         if not source.is_file():

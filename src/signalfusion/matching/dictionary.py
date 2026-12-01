@@ -25,4 +25,8 @@ def verify_freeze(lock_path):
     research={(r['technology_id'],r['alias']) for r in read_csv(root/'research_aliases.csv') if r['approved']=='yes'}
     frozen={(r['technology_id'],r['alias']) for r in rows if r['source_scope']=='openalex' and r['approved']=='yes'}
     if research!=frozen:raise ValueError('Research aliases differ from frozen source scope')
+    research_context={(r['technology_id'],r['alias']):r.get('context_terms','') for r in read_csv(root/'research_aliases.csv') if r['approved']=='yes'}
+    for r in rows:
+        if r['source_scope']=='openalex' and r['approved']=='yes' and r.get('context_terms','')!=research_context[r['technology_id'],r['alias']]:
+            raise ValueError('Research context requirements differ from frozen dictionary')
     return lock

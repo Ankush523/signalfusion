@@ -1,0 +1,9 @@
+analytics_run: outputs/tables/analytics/momentum-20261201-v2
+benchmark_run: outputs/tables/benchmark/step25-20261201
+case_studies: outputs/case_studies/step24-20261201
+validation_run: outputs/tables/validation/step23-20261201
+charts: outputs/charts/final/step26-20261201
+report: docs/report/signalfusion_report.md
+report_html: docs/report/signalfusion_report.html
+presentation: docs/presentation/signalfusion_presentation.html
+output: outputs/handoff/steps25_28-20261201

@@ -31,7 +31,8 @@ def build(path):
     def val(r,k):return float(r[k]) if r[k]!='' else math.nan
     def save(fig,name):
         fig.savefig(out/(name+'.png'),dpi=170,bbox_inches='tight');fig.savefig(out/(name+'.svg'),bbox_inches='tight');plt.close(fig)
-    subtitle='Provisional baseline · Nov 2024–Oct 2026 · unresolved Step 23 source findings'
+    subtitle=('Corrected baseline · Nov 2024–Oct 2026 · independent team review pending'
+              if c.get('remediation_run') else 'Provisional baseline · Nov 2024–Oct 2026 · unresolved Step 23 source findings')
     ranking=read_csv(c['analytics_run']/'emerging_ranking.csv')
     fig,ax=plt.subplots(figsize=(10,4.7));y=list(range(len(ranking)));values=[val(r,'TMI_Change_3M') for r in ranking]
     ax.barh(y,values,color=['#167963' if x>0 else '#a85249' for x in values]);ax.set_yticks(y,[r['canonical_name'] for r in ranking]);ax.invert_yaxis();ax.axvline(0,color='#334155',lw=.8)

@@ -1,0 +1,16 @@
+project_config: config/project.yml
+analytics_config: config/analytics.yml
+analytics_run: outputs/tables/analytics/momentum-20261201-v2
+integration_run: outputs/tables/integration/strict-media-v1.4-20261201
+media_run: outputs/tables/media/gdelt-v1.4-20261201
+validation_run: outputs/tables/validation/step23-20261201
+repository_map: outputs/tables/github/github_repo_map.csv
+technology_map: config/openalex_technology_map.csv
+output: outputs/case_studies/step24-20261201
+technologies: [SF002, SF004, SF015, SF018, SF019]
+scenarios:
+  - id: reviewed_media_exclusions
+    description: Remove the five confirmed media false positives from Step 23.
+  - id: reviewed_exclusions_plus_known_old_article
+    description: Also remove the one publisher-confirmed 2021 tutorial; other publisher dates remain unaudited.
+# Scenarios use fixed baseline bounds. Exact hypothetical refits are compared separately.

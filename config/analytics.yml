@@ -1,8 +1,8 @@
 project_config: config/project.yml
-integration_run: outputs/tables/integration/strict-media-v1.4-20261201
+integration_run: outputs/tables/integration/remediated-final-20261201
 technology_map: config/openalex_technology_map.csv
 dictionary_lock: config/dictionary_lock.json
-media_run: outputs/tables/media/gdelt-v1.4-20261201
+media_run: outputs/tables/media/gdelt-v1.6-20261201
 reference_period:
   start_month: '2024-11-01'
   end_month: '2026-10-01'

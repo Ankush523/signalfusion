@@ -6,7 +6,7 @@
       "body": "<p class=\"authors\">Ankush Dutta<br>Madeleine Pelli<br>Rahul Radhakrishna</p><p class=\"date\">December 1, 2026</p><p class=\"period\">November 2024\u2013October 2026</p>",
       "figure": null,
       "flag": false,
-      "notes": "Introduce the question: how do research, public developer activity and media attention compare for technologies selected from growing research topics? Explain that the team is reviewing a frozen baseline with known source findings.",
+      "notes": "Introduce the original question: can sustained research growth precede similar developer and media acceleration? This corrected retrospective analysis does not establish validated early prediction.",
       "sources": [
         "PROJECT_CONTEXT.md \u00a7\u00a71,21,22"
       ],
@@ -14,281 +14,268 @@
       "title": "SignalFusion"
     },
     {
-      "body": "<div class=\"split\"><div><strong class=\"big\">61.74</strong><h2>Access control TMI</h2><p>Its +12.07 three-month change is the only positive value among six ranking-eligible technologies.</p></div><div><strong class=\"big\">99.01</strong><h2>Multi-agent systems TMI</h2><p>Its three-month change is \u22120.99 despite a high current score.</p></div></div>",
-      "figure": null,
-      "flag": true,
-      "notes": "Ask the audience to distinguish a high level from recent acceleration. Both findings use the same frozen global calibration.",
-      "sources": [
-        "outputs/tables/analytics/momentum-20261201-v2/emerging_ranking.csv"
-      ],
-      "subtitle": "October 2026 baseline, 11 technologies",
-      "title": "Activity and recent momentum give different answers"
-    },
-    {
-      "body": "<p class=\"lead\">Which growing research topics also show public developer activity and media attention?</p><div class=\"split\"><div><h2>Unit of analysis</h2><p>One technology per calendar month.<br>11 technologies, 24 months.</p></div><div><h2>Interpretation</h2><p>Exploratory activity comparison.<br>Retrospective cohort and calibration.</p></div></div>",
+      "body": "<div class=\"split\"><div><strong class=\"big\">64.34</strong><h2>Access control systems</h2><p>Highest ranked by three-month change: +11.94 points.</p></div><div><h2>Positive eligible movers</h2><p>Access control systems, Constraint programming.</p><p>A small positive change does not establish reliable acceleration.</p></div></div>",
       "figure": null,
       "flag": false,
-      "notes": "Technology selection uses the full discovery window. Do not present this as a historical real-time investment screen.",
+      "notes": "Ranking uses TMI at least 30 then sorts by three-month change. Current TMI and acceleration differ. These values include refrozen global bounds after corrections.",
       "sources": [
-        "PROJECT_CONTEXT.md \u00a7\u00a71\u20133",
-        "config/project.yml"
+        "outputs/tables/analytics/remediated-final-20261201/emerging_ranking.csv"
       ],
-      "subtitle": "Compare monthly signals after narrowing the research candidates",
-      "title": "The question starts with research discovery"
+      "subtitle": "7 technologies qualify and 2 have positive recent change",
+      "title": "Corrected data changes the emerging ranking"
     },
     {
-      "body": "<div class=\"flow\"><div><h2>Bronze</h2><p>OpenAlex snapshots<br>GH Archive events<br>GDELT raw exports</p></div><div><h2>Silver</h2><p>Canonical technology matches<br>Source IDs and exclusions<br>Coverage evidence</p></div><div><h2>Gold</h2><p>Monthly features in Parquet<br>R / D / M and TMI<br>Rankings and lag summaries</p></div></div><p>SentenceTransformers and Chroma suggest aliases. Reviewed rules determine matches.</p>",
+      "body": "<p class=\"lead\">Can sustained research growth identify technologies before developer and mainstream media activity accelerates?</p><div class=\"split\"><div><h2>Measured</h2><p>Monthly publications, public PushEvents and GDELT article URLs.</p></div><div><h2>Interpretation</h2><p>Technology-specific associations.<br>No universal sequence or validated prediction claim.</p></div></div>",
       "figure": null,
       "flag": false,
-      "notes": "Explain where raw provenance is retained and why the Gold table stays at one row per technology-month. Notebooks remain exploratory.",
+      "notes": "The media mix includes technical blogs, trade sites and press releases. A strictly mainstream-editorial-only result is not established.",
       "sources": [
-        "docs/steps_1_12.md",
-        "docs/steps_15_22.md"
+        "PROJECT_CONTEXT.md \u00a71",
+        "docs/report/signalfusion_report.md"
       ],
-      "subtitle": "Python and PySpark keep acquisition, matching and scoring separate",
-      "title": "Production transforms connect the source layers"
+      "subtitle": "Retrospective evidence supports descriptive comparisons",
+      "title": "The original question remains the target"
     },
     {
-      "body": "<div class=\"split\"><div><strong class=\"big\">4,516</strong><h2>Metadata topics</h2><p>3,406 pass the volume and growth filters.<br>The pipeline ranks the global Top 50.</p></div><div><strong class=\"big\">11</strong><h2>Selected technologies</h2><p>All are within the Top 50.<br>Every candidate has a recorded disposition.</p></div></div>",
+      "body": "<div class=\"flow\"><div><h2>Bronze</h2><p>OpenAlex snapshots<br>GH Archive events<br>GDELT exports and publisher evidence</p></div><div><h2>Silver</h2><p>Canonical matches<br>Source IDs and exclusions<br>Explicit quarantines</p></div><div><h2>Gold</h2><p>Monthly Parquet<br>Frozen R / D / M scores<br>TMI, rankings and lags</p></div></div><p>Chroma proposes terminology. Reviewed rules determine matches.</p>",
       "figure": null,
       "flag": false,
-      "notes": "State filters: Year 1 at least 50, Year 2 at least 100, positive annual growth, at least three positive corresponding-quarter comparisons. Frozen contributor snapshots support local reproduction, not a new global refresh.",
-      "sources": [
-        "docs/steps_1_12.md",
-        "outputs/tables/discovery/exact-20261124/top50_review.csv"
-      ],
-      "subtitle": "Eight quarterly primary-topic snapshots support reproducible discovery",
-      "title": "The shortlist stays inside the corrected Top 50"
-    },
-    {
-      "body": "<div class=\"split\"><div><h2>Alias discovery</h2><p>Pinned MiniLM model.<br>Persistent Chroma index.<br>631 proposals with dispositions.</p></div><div><h2>Matching rules</h2><p>226 source-scoped rows.<br>Explicit acronym rejections.<br>Ambiguous and unmatched records stay in audit logs.</p></div></div>",
-      "figure": null,
-      "flag": false,
-      "notes": "Vector distance proposes terminology but never sets counts or scores. Assistant review is not independent human validation.",
+      "notes": "Notebooks remain exploratory. This is batch-first and uses no streaming or orchestration dependency.",
       "sources": [
         "docs/steps_1_12.md",
         "config/dictionary_lock.json"
       ],
-      "subtitle": "Version 1.0.0 preserves source-specific aliases and context rules",
-      "title": "The dictionary fixes cross-source identity"
+      "subtitle": "Production Python and PySpark build reproducible monthly tables",
+      "title": "The source layers preserve identity and coverage"
     },
     {
-      "body": "<div class=\"formula\">x_log = log(1 + x)<br>score = clip(100 \u00d7 (x_log \u2212 P5) / (P95 \u2212 P5), 0, 100)</div><div class=\"split\"><div><p>R = publications<br>D = PushEvents<br>M = unique article URLs</p></div><div><p>TMI = (R + D + M) / 3<br>3M Change = TMI(t) \u2212 TMI(t\u22123)<br>Hype Gap = M \u2212 (R + D) / 2</p></div></div><p>Bounds are global per metric across the selected cohort and full reference period.</p>",
+      "body": "<div class=\"split\"><div><strong class=\"big\">4,516</strong><h2>Metadata topics</h2><p>3,406 pass the volume and sustained-growth filters.</p></div><div><strong class=\"big\">11</strong><h2>Selected technologies</h2><p>Every candidate has a disposition.<br>Every selected technology ranks within the Top 50.</p></div></div>",
       "figure": null,
       "flag": false,
-      "notes": "Equal weights are the project convention. A score of 100 can conceal further raw growth. Calibration is retrospective, not leakage-free forecasting.",
+      "notes": "Discovery uses complete-quarter contributor snapshots. It is reproducible from those frozen inputs, not a new global API refresh.",
       "sources": [
-        "outputs/tables/analytics/momentum-20261201-v2/normalization_bounds.json",
-        "PROJECT_CONTEXT.md frozen formulas"
+        "outputs/tables/discovery/exact-20261124/top50_topics.csv",
+        "docs/steps_1_12.md"
       ],
-      "subtitle": "Logarithm, exact P5/P95 bounds and clipping are frozen",
-      "title": "Global bounds put the signals on a common scale"
+      "subtitle": "The cohort and discovery filters remain unchanged",
+      "title": "The shortlist stays inside the corrected Top 50"
     },
     {
-      "body": "<div class=\"split\"><div><strong class=\"big\">264</strong><h2>Technology-month rows</h2><p>The grid retains every selected month.</p></div><div><strong class=\"big\">242</strong><h2>Known TMI values</h2><p>187 defined three-month changes.<br>Observed lower bounds remain separate.</p></div></div><p>Missing primary counts stay NULL. The pipeline does not impute zeros.</p>",
+      "body": "<div class=\"split\"><div><strong class=\"big\">13 / 13</strong><h2>Original misses recovered</h2><p>16 contextual research phrases address vocabulary and language gaps.</p></div><div><h2>Scope controls</h2><p>Known genre errors are excluded.<br>Insufficient evidence stays quarantined.<br>GitHub and media aliases remain unchanged.</p></div></div>",
       "figure": null,
       "flag": false,
-      "notes": "The 77 undefined changes include startup months and dependencies on source gaps. Optional December fork gaps do not invalidate primary PushEvents.",
+      "notes": "Alias matching stays inside acquired primary-topic pools. Recovery of these records is not an estimate of corpus recall.",
+      "sources": [
+        "config/dictionary_lock.json",
+        "outputs/tables/remediation/step23-20261201-v1_1/known_findings_checks.csv"
+      ],
+      "subtitle": "Dictionary 1.1.1 preserves the same technology definitions",
+      "title": "Contextual aliases recover the confirmed research misses"
+    },
+    {
+      "body": "<div class=\"formula\">x_log = log(1 + x)<br>score = clip(100 \u00d7 (x_log \u2212 P5) / (P95 \u2212 P5), 0, 100)</div><div class=\"split\"><div><p>R = publications<br>D = PushEvents<br>M = unique article URLs</p></div><div><p>TMI = (R + D + M) / 3<br>3M Change = TMI(t) \u2212 TMI(t\u22123)<br>Hype Gap = M \u2212 (R + D) / 2</p></div></div><p>One bound pair per metric across the full cohort and reference period.</p>",
+      "figure": null,
+      "flag": false,
+      "notes": "Each historical version retains its own bounds. Between-version differences combine source corrections and recalibration. This is retrospective calibration.",
+      "sources": [
+        "outputs/tables/analytics/remediated-final-20261201/normalization_bounds.json"
+      ],
+      "subtitle": "Global percentile calibration is refrozen for the corrected inputs",
+      "title": "The frozen equations remain unchanged"
+    },
+    {
+      "body": "<div class=\"split\"><div><strong class=\"big\">264</strong><h2>Technology-month rows</h2><p>The full calendar stays intact.</p></div><div><strong class=\"big\">242</strong><h2>Known TMI values</h2><p>187 defined three-month changes.<br>Observed lower bounds remain separate.</p></div></div><p>June 2025 developer and June/July 2025 media gaps stay NULL.</p>",
+      "figure": null,
+      "flag": false,
+      "notes": "Zero means known absence in complete coverage. Optional December fork gaps do not invalidate primary PushEvents.",
       "sources": [
         "docs/steps_15_22.md",
-        "outputs/tables/analytics/momentum-20261201-v2/technology_scores.csv"
+        "outputs/tables/analytics/remediated-final-20261201/validation.json"
       ],
-      "subtitle": "June 2025 developer and June/July 2025 media gaps affect composite scores",
-      "title": "Unknown source coverage remains missing"
+      "subtitle": "Source coverage gaps propagate into composite scores",
+      "title": "Unknown source periods remain missing"
     },
     {
       "body": "",
       "figure": "emerging_ranking",
-      "flag": true,
-      "notes": "Negative movers remain eligible under the frozen ranking. The rank is not a list of all positive growth technologies or a ranking by current TMI.",
+      "flag": false,
+      "notes": "Retain negative changes as specified. Read small changes cautiously rather than call every eligible technology fast-growing.",
       "sources": [
-        "outputs/tables/analytics/momentum-20261201-v2/emerging_ranking.csv"
+        "outputs/tables/analytics/remediated-final-20261201/emerging_ranking.csv"
       ],
-      "subtitle": "Latest TMI \u226530, sorted by three-month change",
-      "title": "Only access control has positive eligible momentum"
+      "subtitle": "October 2026, TMI at least 30",
+      "title": "Recent change determines the eligible rank order"
     },
     {
       "body": "",
       "figure": "tmi_overview",
-      "flag": true,
-      "notes": "Gray cells represent missing composite scores. Saturation and different repository coverage limit cross-technology interpretation.",
+      "flag": false,
+      "notes": "Gray cells are NULL. High TMI can reflect mature activity, while clipped scores compress further raw growth.",
       "sources": [
-        "outputs/tables/analytics/momentum-20261201-v2/technology_scores.csv"
+        "outputs/tables/analytics/remediated-final-20261201/technology_scores.csv"
       ],
-      "subtitle": "Global calibration allows comparison while preserving NULL months",
-      "title": "The full cohort shows different activity trajectories"
+      "subtitle": "Corrected scores preserve missing observations",
+      "title": "Monthly momentum differs across the cohort"
     },
     {
       "body": "",
       "figure": "hype_gap",
-      "flag": true,
-      "notes": "The diagonal marks equal media and technical activity. Positive Hype Gap does not establish irrational attention, and negative values do not establish undervaluation. Technology ID key is in the report.",
+      "flag": false,
+      "notes": "The diagonal is M equal to the mean of R and D. The score balance does not establish irrational hype or undervaluation.",
       "sources": [
-        "outputs/charts/final/step26-20261201/hype_gap.csv"
+        "outputs/tables/analytics/remediated-final-20261201/technology_scores.csv"
       ],
       "subtitle": "October 2026, all 11 technologies",
-      "title": "Hype Gap describes a relative score balance"
+      "title": "Hype Gap compares media with technical activity"
     },
     {
       "body": "",
       "figure": "lead_lag",
-      "flag": true,
-      "notes": "Negative maxima mean no positive association. Constant media produces undefined peaks. Search-boundary peaks and multiple comparisons make these descriptive rather than causal.",
+      "flag": false,
+      "notes": "Maximum signed Pearson correlation is descriptive. Negative maxima mean no positive association; constant series have undefined peaks. Boundary maxima and trying 13 lags limit inference.",
       "sources": [
-        "outputs/tables/analytics/momentum-20261201-v2/lead_lag_summary.csv"
+        "outputs/tables/analytics/remediated-final-20261201/lead_lag_summary.csv"
       ],
-      "subtitle": "Signed Pearson correlation, lags 0\u201312, at least eight complete pairs",
-      "title": "Lag maxima vary across technologies and pairs"
+      "subtitle": "Calendar lags 0\u201312, at least eight complete pairs",
+      "title": "The lag results do not show one universal sequence"
     },
     {
       "body": "",
       "figure": "SF002_timeseries",
-      "flag": true,
-      "notes": "July to October: publications 97 to 180, PushEvents 451 to 208, article URLs 74 to 40. R stays clipped at 100. The tested exclusions leave this case unchanged. Source examples establish topic relevance, not causality.",
+      "flag": false,
+      "notes": "Current TMI 99.00; three-month change -1.00; Hype Gap +0.55. Contributions: D -0.79, M -0.21, R +0.00. Fixed public repositories and current source metadata limit interpretation.",
       "sources": [
-        "outputs/case_studies/step24-20261201/SF002_monthly_evidence.csv",
-        "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-        "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
+        "outputs/case_studies/step24-remediated-20261201/SF002_monthly_evidence.csv",
         "https://openalex.org/W7166539655",
         "https://github.com/microsoft/autogen",
         "https://www.floydct.com/online_features/press_releases/cognizant-leads-enterprises-into-next-generation-of-ai-adoption-with-neuro-ai-multi-agent-accelerator/article_d5872a87-780b-5461-a426-611cfe5c5a04.html"
       ],
-      "subtitle": "Raw publications rise while developer and media counts fall",
+      "subtitle": "Saturation makes raw-count evidence essential",
       "title": "Multi-agent systems stays near the index ceiling"
     },
     {
-      "body": "<table><thead><tr><th>Measure</th><th>Baseline</th><th>Five exclusions</th><th>Also exclude old article</th></tr></thead><tbody><tr><td>Research/media lag</td><td>8 months</td><td>8 months</td><td>10 months</td></tr><tr><td>Pearson r</td><td>0.548</td><td>0.548</td><td>0.449</td></tr><tr><td>October TMI</td><td>37.21</td><td>37.21</td><td>37.21</td></tr><tr><td>3-Month TMI Change</td><td>\u221213.08</td><td>\u221213.08</td><td>\u221213.08</td></tr></tbody></table><p>The publisher dates the tutorial to 2021. GDELT assigns its detection to September 2026.</p>",
-      "figure": null,
-      "flag": true,
-      "notes": "Excluding the publisher-confirmed 2021 tutorial moves the R-to-M peak from eight to ten months. October TMI and its three-month change stay unchanged. Source examples establish topic relevance, not causality.",
+      "body": "",
+      "figure": "SF004_timeseries",
+      "flag": false,
+      "notes": "Current TMI 35.75; three-month change -13.09; Hype Gap -53.62. Contributions: D -9.80, M -6.22, R +2.94. Fixed public repositories and current source metadata limit interpretation.",
       "sources": [
-        "outputs/case_studies/step24-20261201/SF004_monthly_evidence.csv",
-        "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-        "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
+        "outputs/case_studies/step24-remediated-20261201/SF004_monthly_evidence.csv",
         "https://openalex.org/W4408806422",
         "https://github.com/jenetics/jenetics",
         "https://venturebeat.com/ai/how-sakana-ais-new-evolutionary-algorithm-builds-powerful-ai-models-without-expensive-retraining/"
       ],
-      "subtitle": "The selected research/media peak shifts from eight to ten months",
-      "title": "One old article changes the evolutionary media lag"
+      "subtitle": "Old-article exclusions change the historical media series",
+      "title": "Evolutionary activity diverges across sources"
     },
     {
       "body": "",
       "figure": "SF015_timeseries",
-      "flag": true,
-      "notes": "July to October publications rise from 40 to 54 and article matches from four to 14. PushEvents stay at two. Four public repositories cannot measure private enterprise deployment. Source examples establish topic relevance, not causality.",
+      "flag": false,
+      "notes": "Current TMI 64.34; three-month change +11.94; Hype Gap +12.91. Contributions: D +0.00, M +9.86, R +2.08. Fixed public repositories and current source metadata limit interpretation.",
       "sources": [
-        "outputs/case_studies/step24-20261201/SF015_monthly_evidence.csv",
-        "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-        "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
+        "outputs/case_studies/step24-remediated-20261201/SF015_monthly_evidence.csv",
         "https://openalex.org/W7128959189",
         "https://github.com/apache/casbin",
         "https://www.infoworld.com/article/4122386/descope-introduces-agentic-identity-hub-2-0-for-managing-ai-agents.html"
       ],
-      "subtitle": "Media contributes 9.80 of the 12.07-point TMI increase",
-      "title": "Access control momentum is mainly media-led"
+      "subtitle": "Read the source contributions before inferring deployment",
+      "title": "Access control has positive recent momentum"
     },
     {
-      "body": "<table><thead><tr><th>Measure</th><th>Baseline</th><th>Five reviewed exclusions</th></tr></thead><tbody><tr><td>July TMI</td><td>58.53</td><td>56.54</td></tr><tr><td>October TMI</td><td>37.11</td><td>37.11</td></tr><tr><td>3-Month TMI Change</td><td>\u221221.41</td><td>\u221219.42</td></tr><tr><td>Research/media lag</td><td>3 months</td><td>3 months</td></tr></tbody></table><p>Two confirmed workflow media errors change the earlier comparator. The direction remains negative.</p>",
-      "figure": null,
-      "flag": true,
-      "notes": "Removing two incorrect workflow media matches changes recent TMI movement from \u221221.41 to \u221219.42. R-to-M still peaks at three months, but R-to-D has no positive association. Source examples establish topic relevance, not causality.",
+      "body": "",
+      "figure": "SF018_timeseries",
+      "flag": false,
+      "notes": "Current TMI 35.77; three-month change -16.75; Hype Gap -9.27. Contributions: D -15.14, M +0.00, R -1.62. Fixed public repositories and current source metadata limit interpretation.",
       "sources": [
-        "outputs/case_studies/step24-20261201/SF018_monthly_evidence.csv",
-        "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-        "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
+        "outputs/case_studies/step24-remediated-20261201/SF018_monthly_evidence.csv",
         "https://openalex.org/W7202024966",
         "https://github.com/broadinstitute/cromwell",
         "https://campustechnology.com/articles/2026/07/01/anthropic-nvidia-move-ai-agents-deeper-into-scientific-workflows.aspx"
       ],
-      "subtitle": "The July comparator changes even when October TMI stays fixed",
-      "title": "Workflow systems still decline after exclusions"
+      "subtitle": "Both the final month and its earlier comparator matter",
+      "title": "Workflow scope corrections affect recent change"
     },
     {
       "body": "",
       "figure": "SF019_timeseries",
-      "flag": true,
-      "notes": "Only 13 publications match across the window. One October paper versus zero in July drives the positive 5.34-point change. TMI 13.79 stays below the ranking threshold. MathSearch also includes Gerrit mirror activity. Source examples establish topic relevance, not causality.",
+      "flag": false,
+      "notes": "Current TMI 13.46; three-month change +5.02; Hype Gap -20.19. Contributions: D +0.00, M +0.00, R +5.02. Fixed public repositories and current source metadata limit interpretation. MathSearch also includes Gerrit mirroring, and zero news matches do not establish zero attention.",
       "sources": [
-        "outputs/case_studies/step24-20261201/SF019_monthly_evidence.csv",
-        "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-        "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
+        "outputs/case_studies/step24-remediated-20261201/SF019_monthly_evidence.csv",
         "https://openalex.org/W7155056609",
         "https://github.com/wikimedia/mediawiki-extensions-MathSearch"
       ],
-      "subtitle": "Zero matched media makes media-related correlations undefined",
+      "subtitle": "Constant-zero matched media gives undefined media lags",
       "title": "Sparse coverage limits the math retrieval case"
     },
     {
-      "body": "<table><thead><tr><th>Counted sample</th><th>Correct</th><th>Incorrect</th><th>Unclear</th><th>Decided precision</th></tr></thead><tbody><tr><td>Research</td><td>52</td><td>0</td><td>3</td><td>52/52</td></tr><tr><td>Repositories</td><td>47</td><td>0</td><td>0</td><td>47/47</td></tr><tr><td>Media</td><td>32</td><td>5</td><td>4</td><td>32/37</td></tr></tbody></table><p>An excluded-research spot check found 13 relevant misses among 55 records. It does not estimate recall.</p>",
-      "figure": null,
-      "flag": true,
-      "notes": "Confirmed-correct fractions across all sampled counted matches are research 52/55 and media 32/41. Independent team review remains open. The current baseline retains identified errors.",
-      "sources": [
-        "outputs/tables/validation/step23-20261201/REPORT.md"
-      ],
-      "subtitle": "Assistant checks are technology-stratified and unweighted",
-      "title": "Source review found errors that need correction"
-    },
-    {
-      "body": "<div class=\"split\"><div><strong class=\"big\">197,569</strong><h2>One source hour</h2><p>November 2024.</p></div><div><strong class=\"big\">545,401</strong><h2>Three source hours</h2><p>November 2024, April and August 2025.</p></div></div><p>CSV, Snappy Parquet and month-partitioned Parquet.<br>Full aggregation and a selective-month aggregation.<br>One warmup and three shuffled-order measured trials per query/layout.</p>",
+      "body": "<table><thead><tr><th>Additional review</th><th>Correct</th><th>Incorrect</th><th>Unclear</th><th>Reviewed</th></tr></thead><tbody><tr><td>research</td><td>45</td><td>4</td><td>6</td><td>55</td></tr><tr><td>media</td><td>26</td><td>3</td><td>1</td><td>30</td></tr></tbody></table><p>All 14 incorrect or unclear records are no longer in primary counts.</p>",
       "figure": null,
       "flag": false,
-      "notes": "The benchmark projects eight common fields from original GH Archive JSON without replication. It measures local[2] with four shuffle partitions. Conversion/write times are separate single observations. No cold-cache or cluster-scale claim.",
+      "notes": "The original 198-record review remains unchanged. The additional 85 records were reviewed before the final correction. Do not present the retained sample as a 100 percent independent holdout result.",
       "sources": [
-        "config/benchmark.yml",
+        "outputs/tables/remediation/step23-20261201-v1_1/fresh_review.csv"
+      ],
+      "subtitle": "These samples informed fixes and are not independent post-correction accuracy",
+      "title": "The correction review keeps its original denominators"
+    },
+    {
+      "body": "<div class=\"split\"><div><strong class=\"big\">197,569</strong><h2>One source hour</h2><p>November 2024.</p></div><div><strong class=\"big\">545,401</strong><h2>Three source hours</h2><p>November 2024, April and August 2025.</p></div></div><p>CSV, Snappy Parquet and month-partitioned Parquet.<br>One warmup and three shuffled-order trials per layout/query.</p>",
+      "figure": null,
+      "flag": false,
+      "notes": "No row replication. This is local[2], with warm filesystem caches and four shuffle partitions. The benchmark raw source inputs are unchanged by source-match corrections.",
+      "sources": [
         "outputs/tables/benchmark/step25-20261201/run.json"
       ],
-      "subtitle": "One hour vs three hours, with identical projected records in each layout",
+      "subtitle": "Identical eight-column projection across the storage layouts",
       "title": "The benchmark uses actual source records"
     },
     {
       "body": "",
       "figure": "benchmark_runtime",
       "flag": false,
-      "notes": "The larger full-scan Parquet speedup over CSV is 1.69 times. Inspect ranges in summary.csv. Partitioned Parquet is slower than unpartitioned for both larger queries. One-hour CSV is slightly faster. Spark input-byte counters are not physical disk I/O.",
+      "notes": "The larger full-scan Parquet speedup is 1.69 times. Partitioned Parquet is slower than unpartitioned here, and one-hour CSV is slightly faster. Task bytes are not physical disk reads.",
       "sources": [
         "outputs/tables/benchmark/step25-20261201/summary.csv"
       ],
-      "subtitle": "Month partitioning adds overhead at this modest scale",
+      "subtitle": "Partitioning adds overhead at this modest scale",
       "title": "Parquet is faster for the larger scan in this run"
     },
     {
       "body": "",
       "figure": "benchmark_storage",
       "flag": false,
-      "notes": "Exact storage reduction is 72.4 percent for unpartitioned Parquet versus uncompressed CSV. All six record-multiset round trips and query-result checks pass. This comparison does not compare full raw JSON with a smaller projection.",
+      "notes": "Exact larger-scale reduction is 72.4 percent. All six multiset round trips and query digests pass. This is not a full-JSON versus reduced-projection comparison.",
       "sources": [
         "outputs/tables/benchmark/step25-20261201/storage.csv"
       ],
-      "subtitle": "Larger dataset, identical eight-column projection",
+      "subtitle": "Same records and columns, CSV vs Snappy Parquet",
       "title": "Parquet reduces projected storage by about 72%"
     },
     {
-      "body": "<div class=\"split\"><div><h2>Delivered</h2><p>Frozen scores and ranked outputs.<br>Five evidence-backed case studies.<br>Measured Spark benchmark.<br>Final figures and report.</p></div><div><h2>Next review</h2><p>Adjudicate matching and timing findings.<br>Version source corrections and rebuild.<br>Complete independent team validation.<br>Retain coverage and cohort limitations.</p></div></div>",
+      "body": "<div class=\"split\"><div><h2>Corrected and rebuilt</h2><p>Research and media source tables.<br>Frozen bounds, scores and lags.<br>Five cases, figures and report.</p></div><div><h2>Retained limits</h2><p>Missing archive/media coverage.<br>Unavailable publisher dates.<br>Retrospective cohort and calibration.<br>Independent review and print checks.</p></div></div>",
       "figure": null,
       "flag": false,
-      "notes": "The engineering artifacts are complete for review. Do not say the scientific definition of done has passed. The team should check all steps together next, as requested.",
+      "notes": "Operationally closed means errors are excluded, supported misses recovered and uncertainty quarantined. It does not mean all records are scientifically true or that early prediction is validated.",
       "sources": [
-        "PROJECT_CONTEXT.md \u00a723",
-        "outputs/tables/validation/step23-20261201/REPORT.md"
+        "outputs/tables/remediation/step23-20261201-v1_1/REPORT.md"
       ],
-      "subtitle": "Scientific conclusions remain provisional until source corrections close",
-      "title": "The deliverables support a reproducible review"
+      "subtitle": "The remaining review tasks belong to Ankush",
+      "title": "Known findings are handled, while limits stay visible"
     },
     {
-      "body": "<p class=\"lead\">Reproduce the benchmark, regenerate figures, then assemble the report and presentation.</p><div class=\"commands\">python -m signalfusion.evaluation.spark_benchmark<br>python -m signalfusion.evaluation.final_charts<br>python -m signalfusion.evaluation.final_report</div><p>Use the pinned environment and new run paths. Read the report for exact commands and the full evidence index.</p>",
+      "body": "<p class=\"lead\">Every score traces back to source metrics, versioned matching decisions and saved evidence.</p><div class=\"commands\">python -m signalfusion.evaluation.verify_analytics<br>python -m signalfusion.evaluation.case_studies<br>python -m signalfusion.evaluation.final_report</div><p>Use the pinned environment, frozen snapshots and new run paths.</p>",
       "figure": null,
       "flag": false,
-      "notes": "The report links to acquisition, integration and analytical reproduction instructions. Speaker notes and source citations remain embedded in this offline deck. Arrow keys navigate, N toggles notes and P opens printing.",
+      "notes": "The report includes exact reproduction commands and the project audit. Publisher re-polling creates a new evidence version. Presentation design and controls remain the approved HTML format.",
       "sources": [
-        "docs/report/signalfusion_report.md",
-        "README.md"
+        "README.md",
+        "outputs/tables/remediation/step23-20261201-v1_1/PROJECT_AUDIT.md"
       ],
-      "subtitle": "The repository carries code, configuration, tables and source checksums",
-      "title": "All figures trace back to saved evidence"
+      "subtitle": "Review the 28-step checklist alongside the source limitations",
+      "title": "The full plan has an auditable evidence trail"
     }
   ],
-  "status": "provisional_review_deck",
+  "status": "corrected_review_deck",
   "title": "SignalFusion"
 }

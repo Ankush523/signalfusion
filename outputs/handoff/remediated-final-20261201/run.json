@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "/Users/ankush/Developer/signalfusion/docs/presentation/signalfusion_presentation.html": "fa407959354ad878e3bdc845bd1da2ad12d9f35c89d3ce1c6ca1e1cf49829afc",
+    "/Users/ankush/Developer/signalfusion/docs/presentation/signalfusion_presentation.json": "1fafa916727fc64852fb00c552b42d2f9501cbbb28c9add4623e34c84e86d82e",
+    "/Users/ankush/Developer/signalfusion/docs/report/signalfusion_report.html": "b9cd8c0c831a11bfd8ae9987d295e120a6e3ab44934611ac3d18afd68ae8617d",
+    "/Users/ankush/Developer/signalfusion/docs/report/signalfusion_report.md": "c7b0c814ae509fc2bea592df5920f6e9dfaba9995083fe85075645b215572b00"
+  },
+  "dictionary_version": "1.1.1",
+  "independent_team_review_complete": false,
+  "inputs": {
+    "/Users/ankush/Developer/signalfusion/outputs/case_studies/step24-remediated-20261201/case_facts.json": "20e1e0033b8eb4e22d12392abd55351e2b8a62c7e749cd29f1f4b5d144606c82",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/remediated-final-20261201/emerging_ranking.csv": "d1928bf8626fa7230a463e827cbe92c0529a49fbd1f110f4a882186d86f6219c",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/remediated-final-20261201/lead_lag_summary.csv": "bd21c4e8d64434de7bb265bdb28386fbec2e6cf421fb014ffc8ed2ebc012911d",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/remediated-final-20261201/normalization_bounds.json": "31c4c9f78463116060b493578e00990e7cb7eb132e6ed5a7a1ff2ac78ee00dca",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/analytics/remediated-final-20261201/technology_scores.csv": "eea9e61ed58ac3e756801e807acd387accbf013cd7b90fe4850524b579fb0741",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/benchmark/step25-20261201/run.json": "a5686be88c82cdff074a891eca22dc3fe5bf5523115754fce22d65d9fc8a77e4",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/remediation/step23-20261201-v1_1/fresh_review.csv": "c8831e1a7898f941db1c465329c0ec53ee55f9ade70c5f16679e038235696e73",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/remediation/step23-20261201-v1_1/publisher_dates.csv": "bd734cdc17a62d469f16235f266216e96f6946dc468b43bbb4bac3df9e7649bf",
+    "/Users/ankush/Developer/signalfusion/outputs/tables/remediation/step23-20261201-v1_1/summary.json": "42769fc66fda8ce2713e7c345261490283b22f0d984c1d2070271df88f3c0e8d"
+  },
+  "presentation_verification": "Deferred to user; prior design retained.",
+  "status": "corrected_review_deliverables",
+  "steps": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ]
+}

@@ -1,0 +1,7 @@
+articles: outputs/tables/media/gdelt-v1.5-20261201/media_articles.csv
+output: outputs/tables/remediation/step23-20261201-v1_1/publisher_dates.csv
+raw: data/bronze/gdelt/publisher_dates/20261201
+workers: 12
+connect_timeout: 4
+read_timeout: 8
+maximum_response_bytes: 2097152

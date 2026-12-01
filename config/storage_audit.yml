@@ -1,0 +1,12 @@
+spark:
+  master: local[2]
+  shuffle_partitions: 2
+sources:
+  research:
+    csv: outputs/tables/research/remediated-final-20261201/research_monthly.csv
+    parquet: data/gold/research_monthly/remediated-final-20261201
+  developer:
+    csv: outputs/tables/github/developer_monthly.csv
+    parquet: data/gold/developer_monthly/strict-20261124
+    empty_string_columns: [optional_metric_warnings]
+output: outputs/tables/remediation/step23-20261201-v1_1/source_storage_verification.json

@@ -115,6 +115,8 @@ def join_monthly(calendar, sources):
 def run(spark, config, run_name):
     if Path(run_name).name != run_name or run_name in ('', '.', '..'):
         raise ValueError('Run name must be a single directory name')
+    if (config['paths']['outputs']/run_name).exists():
+        raise ValueError('Integration run already exists; use a new run name')
     lock = verify_freeze(config['dictionary_lock'])
     if lock['version'] != config['dictionary_version']:
         raise ValueError('Dictionary/project version mismatch')

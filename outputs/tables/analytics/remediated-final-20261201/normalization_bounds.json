@@ -1,0 +1,50 @@
+{
+  "bounds": {
+    "D": {
+      "metric": "push_events",
+      "p5_log": 0.0,
+      "p95_log": 5.472059959331901,
+      "reference_non_null_rows": 253
+    },
+    "M": {
+      "metric": "unique_articles",
+      "p5_log": 0.0,
+      "p95_log": 3.7123374360747894,
+      "reference_non_null_rows": 242
+    },
+    "R": {
+      "metric": "publication_count",
+      "p5_log": 0.0,
+      "p95_log": 4.604346656655571,
+      "reference_non_null_rows": 264
+    }
+  },
+  "dictionary_version": "1.1.1",
+  "frozen_at": "2026-12-01T21:10:43.170352+00:00",
+  "interpretation": "Full-window retrospective calibration; not point-in-time forecasting or leakage-free historical prediction.",
+  "method": "exact continuous linear percentile of log1p(non-null primary count)",
+  "null_policy": "Exclude unknown counts from fitting; retain unknown component scores.",
+  "percentiles": [
+    0.05,
+    0.95
+  ],
+  "reference_period": {
+    "end_month": "2026-10-01",
+    "interpretation": "retrospective_full_window",
+    "start_month": "2024-11-01"
+  },
+  "source_sha256": "2eeea0648de5240ee9f9f0a63a72c72a053e7536f44b54e4cd06c42ebe15e29e",
+  "technology_ids": [
+    "SF001",
+    "SF002",
+    "SF003",
+    "SF004",
+    "SF013",
+    "SF014",
+    "SF015",
+    "SF016",
+    "SF017",
+    "SF018",
+    "SF019"
+  ]
+}

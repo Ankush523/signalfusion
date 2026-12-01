@@ -1,14 +1,11 @@
 # SignalFusion presentation
 
-Open [the 23-slide deck](signalfusion_presentation.html) in a browser. It is a
-self-contained HTML file with inline SVG evidence, editable source text/tables,
-speaker notes and source locators. It is not a PowerPoint file.
+Open [the corrected 23-slide HTML deck](signalfusion_presentation.html). The design
+accepted by Ankush is retained, with refreshed source counts, rankings, plots,
+notes and citations from dictionary v1.1.1. It is self-contained and offline.
 
-Use arrow keys or the slide dropdown to navigate, **N** to toggle notes and **P**
-to print. Browser print layout targets one 16:9 slide per page; printer settings
-can affect pagination. Full native print verification remains for team review.
-
-[Slide specification](signalfusion_presentation.json) preserves all copy and
-notes. [Generation and validation record](../steps_25_28.md) explains the available
-format and checks. Results remain provisional while Step 23 source corrections
-and independent review are open.
+Arrow keys navigate, **N** toggles notes and **P** opens printing.
+[The slide specification](signalfusion_presentation.json) preserves all copy and
+source locators. Independent review and native browser/print verification are
+explicitly deferred to Ankush. The pipeline-generated deliverable is HTML, not a
+separately exported PPTX. Pre-correction HTML/JSON snapshots remain in versions/.

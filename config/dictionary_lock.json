@@ -1,18 +1,25 @@
 {
   "alias_discovery_run": "outputs/tables/aliases/strict-20261124-v2/run.json",
-  "alias_review_sha256": "a364d20806f0ac0f4b8edca589b3a1c921459e9298ed79966c69425df6a2d6bb",
-  "approved_alias_rows": 220,
+  "approved_alias_rows": 236,
   "files": {
+    "media_review_overrides_v1.6.csv": "55a656bb097010fe4b5f225966a353f21bd5f4725a44279d65f50ec86a58b355",
+    "media_rules_v1.6.yml": "9d41c1c4a23029fd203176e7a6a72f7c108af235f6c19225fb091905324c4831",
     "openalex_technology_map.csv": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb",
-    "research_aliases.csv": "658249e5180c823edcf6b8b69af94f90fceac67a24936fc1b30ad5ab09e0987a",
-    "technology_dictionary.csv": "b74eef6530b0d73162da269e78f5fc362c1e168fcc01046f961cb91fb76ade10"
+    "research_aliases.csv": "a056e32e5a4a6e47db9409986c97c3469bcf659a5ab6afb0fff36c7051917685",
+    "research_review_overrides_v1.1.1.csv": "d68762829c352ba885947f3e29056d8839ef6366f211d985d78e31102894ab32",
+    "research_rules_v1.1.1.yml": "fed4ddbcf0a80b9abf9530bff0b097f9bfe255ba100fea6304e9b162eb867263",
+    "technology_dictionary.csv": "c99b7fdf3f44731b06d9bc7e40bb94b7274170d701d6ef10ef8fa4cab5656962"
   },
-  "frozen_at": "2026-11-24T22:58:34.064524+00:00",
+  "frozen_at": "2026-12-01T21:07:44.555962+00:00",
   "independent_human_review": false,
-  "media_rule": "Enforce context_terms and count distinct normalized URLs. No media data has been processed.",
+  "media_rule": "v1.6 scope/genre rules, publisher metadata checks and explicit quarantine. Detection month retained; no publisher-date backfill.",
+  "parent_version": "1.1.0",
+  "publisher_date_audit_sha256": "bd734cdc17a62d469f16235f266216e96f6946dc468b43bbb4bac3df9e7649bf",
   "rejected_alias_rows": 6,
-  "reviewed_by": "Codex qualitative source/alias review under explicit user authorization",
-  "source_selection": "Strict subset of exact global Top 50; no wider-pool exception",
+  "remediation_alias_review_sha256": "94c622f1d5757e34d20c51598f9b9af88daee1fb93feebd614af77388322a3a2",
+  "remediation_review": "outputs/tables/remediation/step23-20261201-v1_1",
+  "reviewed_by": "Codex assistant, explicit user authorization to resolve Step 23 findings",
+  "source_selection": "Same strict Top 50 cohort; GitHub and GDELT aliases unchanged.",
   "technology_count": 11,
-  "version": "1.0.0"
+  "version": "1.1.1"
 }

@@ -1,4 +1,3 @@
-# Same complete-month window and canonical technology IDs as developer.yml.
 start_month: '2024-11-01'
 end_month: '2026-10-01'
 technology_map: config/openalex_technology_map.csv
@@ -12,9 +11,9 @@ paths:
   gold: data/gold/research_monthly
   outputs: outputs/tables/research
 openalex:
-  types: [article, preprint]
-  # Documented legacy size is currently accepted. Client validates it and falls
-  # back to the supported size (100) if rejected; saved pages freeze actual size.
+  types:
+  - article
+  - preprint
   page_size: 200
   fallback_page_size: 100
   workers: 3
@@ -22,3 +21,4 @@ openalex:
 spark:
   master: local[2]
   shuffle_partitions: 4
+matching_rules: config/research_rules_v1.1.1.yml

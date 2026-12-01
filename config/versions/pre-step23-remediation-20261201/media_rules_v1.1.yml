@@ -1,0 +1,47 @@
+# Media matching rules v1.1 — an overlay on the frozen dictionary v1.0.0.
+# The frozen alias file (outputs/handoff/rahul/gdelt_aliases_v1.csv) is NOT edited.
+# These rules answer the Step 13 review (Ankush, 2026-11-24):
+#   1. eligibility uses headline + description text only (never URL paths);
+#   2. context terms are versioned here; SF002 gains common media wording;
+#   3. physical-security and biology false positives get explicit exclusions.
+version: '1.1.0'
+base_dictionary_version: '1.0.0'
+text_fields: [title, description]
+
+# Context terms must appear in the eligible text OUTSIDE the matched alias
+# phrase (an alias cannot satisfy its own context requirement).
+context_outside_alias: true
+
+# Extra context terms appended to every alias of a technology that already has
+# context terms in the frozen dictionary.
+context_additions:
+  SF002: [ai, llm, llms, agentic, autonomous, model, models, chatbot, chatbots,
+          generative ai, copilot, workflow automation, orchestration]
+
+# Context requirements added for aliases that had none in v1.0.0.
+alias_context:
+  "genetic programming": [algorithm, algorithms, optimization, optimisation, software,
+                          computing, computer, machine learning, ai, artificial intelligence,
+                          code, neural network, symbolic regression]
+  "evolution strategies": [algorithm, algorithms, optimization, optimisation,
+                           reinforcement learning, machine learning, neural network, ai]
+
+# Matches are rejected when any of these terms appears in the eligible text.
+exclusions:
+  SF015:
+    reason: physical_access_control
+    terms: [door, doors, lock, locks, smart lock, locker, lockers, reader, readers,
+            turnstile, turnstiles, gate, gates, keycard, key card, intercom, badge,
+            biometric reader, entrance, building access, perimeter, parking, elevator,
+            video surveillance, cctv, security camera, cameras]
+  SF004:
+    reason: biological_genetics
+    terms: [gene expression, cells, cellular reprogramming, embryo, dna methylation,
+            epigenetic, fetal, prenatal, mice, patients]
+
+# Pages that are not single articles.
+non_article_title_patterns:
+  - '\barchives?\b'
+  - '^tag:'
+  - '^category:'
+  - '\btopics?\s*:'

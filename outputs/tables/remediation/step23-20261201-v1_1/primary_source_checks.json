@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-01T20:49:52.090462+00:00",
+  "checks": [
+    {
+      "record_id": "W7137671096",
+      "result": "Official 2016 conference abstract matches saved text; exclude old work without inventing a replacement month.",
+      "url": "https://automata2016.ini.uzh.ch/abstracts.html"
+    },
+    {
+      "record_id": "W7204886584",
+      "result": "Saved abstract identifies presentation/talk; genre exclusion does not rely on guessing a date.",
+      "url": "https://doi.org/10.5281/zenodo.22215749"
+    },
+    {
+      "result": "Publisher displays 2021-09-28; reject as an old article.",
+      "url": "https://trekhleb.dev/blog/2021/self-parking-car-evolution/"
+    },
+    {
+      "result": "Bot blocked; quarantine insufficient workflow-system evidence.",
+      "url": "https://www.jdsupra.com/legalnews/q-a-why-data-provenance-is-critical-to-9402044/"
+    },
+    {
+      "result": "Scientific AI applications rather than workflow-management software.",
+      "url": "https://www.princeton.edu/news/2026/07/22/princeton-researchers-awarded-genesis-mission-grants-department-energy-accelerate"
+    },
+    {
+      "result": "Vendor confirms named AI safety evidence software. Matching press coverage retained.",
+      "url": "https://www.keysight.com/us/en/product/AX1000A/ai-software-integrity-builder.html"
+    },
+    {
+      "result": "Original release identifies IASMS/FRAIHMWORK assurance software. Retain topical match.",
+      "url": "https://www.suasnews.com/2025/01/resilienx-publishes-white-paper-highlighting-results-from-faa-rd-project-to-advance-bvlos-operations/"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+version: 1.1.0
+base_dictionary_version: 1.1.0
+review_overrides: config/research_review_overrides_v1.1.csv
+scope_evidence:
+  SF013:
+    reason: materials_scope_not_established
+    any_terms:
+    - material
+    - materials
+    - alloy
+    - alloys
+    - metallic
+    - metal
+    - metals
+    - atom
+    - atoms
+    - atomic
+    - photonic
+    - photonics
+    - phononic
+    - phonon
+    - electron
+    - electrons
+    - electronic
+    - quantum
+    - hamiltonian
+    - diffraction
+    - scattering
+    - elasticity
+    - elastic
+    - optical
+    - mechanical
+    - conductivity
+    - thermal
+    - magnetic
+    - magnetism
+    - structure factor
+    - band structure
+    - condensed matter
+    only_aliases:
+    - penrose tiling
+    - penrose tilings
+    - aperiodic tiling
+    - aperiodic tilings
+  SF017:
+    reason: assurance_tooling_not_established
+    any_terms:
+    - tool
+    - tools
+    - tooling
+    - software tool
+    - software tools
+    - automated
+    - automation
+    - algorithm
+    - algorithms
+    - implementation
+    - implemented
+    - prototype
+    - programming
+    - goal structuring notation
+    - gsn
+    - assurancase
+    - advoCATE
+    - software
+    - framework
+    - frameworks
+    - method
+    - methods
+    - methodology
+    - model
+    - models
+    - formal
+    - argument
+    - argumentation
+    - gsn
+genre_patterns:
+- \bthis (presentation|talk|poster) (will|presents|describes|shares|aims)\b
+- \bthe (presentation|talk|poster) will\b
+- \bworkshop documents\b
+- ^review of:.*(round.?[0-9]|reviewer.?[0-9])
+- \b(peer review report|reviewer report|review report for)\b
+require_abstract_for_aliases:
+- exocortex

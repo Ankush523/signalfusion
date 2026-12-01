@@ -19,6 +19,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 import yaml
 
 from signalfusion.matching.github import normalize
+from signalfusion.io import read_csv
 
 SEP = r"\s+"
 TEXT_NORMALIZATION_VERSION = 'nfkc-casefold-alphanumeric-v1'
@@ -117,6 +118,7 @@ def load_rules(alias_path, rules_path):
     non_article = [re.compile(p, re.IGNORECASE) for p in rules.get("non_article_title_patterns") or []]
     elig = rules.get("article_eligibility") or {}
     eligibility = {
+        "normalized_url_patterns": [re.compile(p, re.IGNORECASE) for p in elig.get('normalized_url_patterns', [])],
         "domains": (elig.get("non_news_domains") or {}).get("reason", "non_article_page"),
         "domain_set": {d.lower() for d in (elig.get("non_news_domains") or {}).get("domains", [])},
         "paths": [re.compile(p, re.IGNORECASE) for p in (elig.get("url_paths") or {}).get("patterns", [])],
@@ -130,12 +132,21 @@ def load_rules(alias_path, rules_path):
         root = Path(rules_path).resolve().parent.parent
         with (root / rules["review_overrides"]).open(newline="", encoding="utf-8-sig") as stream:
             for row in csv.DictReader(stream):
-                if row["decision"] not in ("counted", "rejected"):
+                if row["decision"] not in ("counted", "rejected", "quarantined"):
                     raise ValueError(f"bad override decision: {row}")
                 overrides[(row["technology_id"], row["url_norm"])] = row
+    publisher_dates = {}
+    if rules.get('publisher_dates'):
+        root = Path(rules_path).resolve().parent.parent
+        for row in read_csv(root/rules['publisher_dates']):
+            publisher_dates[normalize_url(row['url'],rules.get('publisher_url_rules'))] = row
     return {"version": rules["version"], "aliases": aliases, "exclusions": exclusions,
             "non_article": non_article, "eligibility": eligibility, "overrides": overrides,
             "publisher_rules": {k.lower(): v for k, v in (rules.get("publisher_url_rules") or {}).items()},
+            "scope_requirements": rules.get('scope_requirements', {}),
+            "temporal_eligibility": bool(rules.get('temporal_eligibility', False)),
+            "mandatory_article_eligibility": bool(rules.get('mandatory_article_eligibility', False)),
+            "publisher_dates": publisher_dates,
             "context_outside_alias": bool(rules.get("context_outside_alias", True))}
 
 
@@ -145,6 +156,8 @@ def article_ineligibility(url_norm, title, rules):
     title = clean_text(title)
     host, _, rest = (url_norm or "").partition("/")
     path = "/" + rest.split("?", 1)[0]
+    if any(p.search(url_norm) for p in e.get('normalized_url_patterns', [])):
+        return 'non_article_aggregation_page'
     if host in e.get("domain_set", set()) or any(host.endswith("." + d) for d in e.get("domain_set", set())):
         return e["domains"]
     for p in e.get("paths", []):
@@ -200,6 +213,9 @@ def match_article(title, description, rules, url_norm=""):
                 if excl["re"] and excl["re"].search(text):
                     reason = excl["reason"]
                     break
+        scope = rules.get('scope_requirements', {}).get(tech)
+        if not reason and scope and not any(re.search(phrase_regex(term), text) for term in scope['any_terms']):
+            reason = scope['reason']
         decisions.append({"technology_id": tech, "matched_aliases": ";".join(sorted(entry["aliases"])),
                           "decision": "rejected" if reason else "counted", "reason": reason})
     return decisions

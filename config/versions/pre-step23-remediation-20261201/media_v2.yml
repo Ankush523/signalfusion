@@ -1,0 +1,22 @@
+# GDELT media source v2 (Article List title + description). Owner: Rahul.
+start_month: '2024-11-01'
+end_month: '2026-10-01'
+dictionary_version: '1.0.0'
+aliases: outputs/handoff/rahul/gdelt_aliases_v1.csv
+technology_reference: outputs/handoff/rahul/technology_reference.csv
+template: outputs/handoff/rahul/media_monthly_template.csv
+bigquery:
+  project: signalfusion-515722          # Rahul's BigQuery sandbox project
+  dataset: gdelt
+  source_table: gdelt-bq.gdeltv2.gal
+  mode: gal_title_desc                  # v2: Article List title + description
+  maximum_gb_billed: 200                # 24 months of GAL title+desc+url
+  tables:
+    articles: media_articles_v2
+    coverage: gal_monthly_coverage_v2
+coverage:
+  # A month whose GDELT web-row volume is below this share of the window median
+  # is reported as partial_source_volume (GDELT's own collection gap).
+  partial_volume_ratio: 0.6
+paths:
+  outputs: outputs/tables/media

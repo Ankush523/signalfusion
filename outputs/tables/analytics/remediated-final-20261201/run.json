@@ -1,0 +1,58 @@
+{
+  "artifacts": {
+    "emerging_ranking.csv": "d1928bf8626fa7230a463e827cbe92c0529a49fbd1f110f4a882186d86f6219c",
+    "lead_lag_correlations.csv": "c4416ac9cefaf4c49f93fcfdd86d36541d251a949d94858aec7f7d3d522cb041",
+    "lead_lag_summary.csv": "bd21c4e8d64434de7bb265bdb28386fbec2e6cf421fb014ffc8ed2ebc012911d",
+    "ranking_audit.csv": "d812dce8f0f0795762573cbd9d60256f7819163c46d714902990a98d9147b326",
+    "technology_scores.csv": "eea9e61ed58ac3e756801e807acd387accbf013cd7b90fe4850524b579fb0741"
+  },
+  "bounds_sha256": "31c4c9f78463116060b493578e00990e7cb7eb132e6ed5a7a1ff2ac78ee00dca",
+  "completed_steps": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "config_sha256": "a2f9da453228e994f80e9f6e837528a20ad5578dc33437a8f3cd18ba9ec0963d",
+  "dictionary_version": "1.1.1",
+  "generated_at": "2026-12-01T21:10:47.054211+00:00",
+  "integration_manifest_sha256": "eb2a383285fab54ec08a2a5a0b287e8ebad4284e82db5a3b8e7eaa4270dc02ed",
+  "limitations": [
+    "Assistant matching review; independent team validation remains.",
+    "Retrospective full-window technology selection, current repository metadata, and global calibration.",
+    "Pairwise deletion of unknown source observations; no interpolation or zero imputation.",
+    "Only 24 months; searching 13 lags is exploratory and not significance-tested or causal.",
+    "Constant series have undefined correlations; zero media matches do not prove absence of coverage.",
+    "Lead-lag results require joint inspection with monthly time-series plots."
+  ],
+  "media_articles_sha256": "637152d1fbcb924c924c6fff1a96237c75756041c2ce6e5517b41a59b31c1078",
+  "next_step": 23,
+  "project_config_sha256": "2962e889495c6a106162e3d3fd3dc698286280e61e983ea7a0f5152bda7b4fe0",
+  "spark_version": "3.5.8",
+  "technology_map_sha256": "52b90aa7fb36fbdf2bf038bf05f045bdab11e1eba25498a5b452b99044538eeb",
+  "validation": {
+    "lead_lag_rows": 429,
+    "lead_lag_status_counts": {
+      "contemporaneous_peak": 4,
+      "no_positive_association": 3,
+      "no_valid_lag": 4,
+      "positive_descriptive_peak": 22
+    },
+    "lead_lag_summary_rows": 33,
+    "null_counts": {
+      "D": 11,
+      "Hype_Gap": 22,
+      "M": 22,
+      "R": 0,
+      "TMI": 22,
+      "TMI_Change_3M": 77
+    },
+    "ranking_eligible_rows": 7,
+    "rows": 264,
+    "technology_count": 11
+  }
+}

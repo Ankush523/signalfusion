@@ -1,0 +1,12 @@
+{
+  "interpretation": "Known review findings applied through exclusions/quarantine; independent review deferred. Retrospective descriptive diagnostics.",
+  "plot_sha256": "2f28cc0a71c0fe4bf012714e891206d6d173b0b53dc962e971ae16881f979630",
+  "scores_sha256": "eea9e61ed58ac3e756801e807acd387accbf013cd7b90fe4850524b579fb0741",
+  "technology_ids": [
+    "SF002",
+    "SF004",
+    "SF015",
+    "SF018",
+    "SF019"
+  ]
+}

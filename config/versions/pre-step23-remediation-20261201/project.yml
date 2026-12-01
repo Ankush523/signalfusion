@@ -1,0 +1,12 @@
+project: SignalFusion
+historical_window:
+  start_month: '2024-11-01'
+  end_month: '2026-10-01'
+  complete_months: 24
+  quarter_months: 3
+dictionary_version: '1.0.0'
+shortlist_policy: strict_global_top50
+owners:
+  github_gharchive: Ankush Dutta
+  openalex_research: Madeleine Pelli
+  gdelt_media: Rahul Radhakrishna
