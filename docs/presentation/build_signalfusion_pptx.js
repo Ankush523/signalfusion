@@ -7,7 +7,7 @@ const PptxGenJS = require("pptxgenjs");
 const { applyTheme } = require("/Users/ankush/.agents/skills/pptx/scripts/apply_theme.js");
 
 const ROOT = "/Users/ankush/Developer/signalfusion";
-const CHARTS = path.join(ROOT, "outputs/charts/final/step26-20261201");
+const CHARTS = path.join(ROOT, "outputs/charts/final/step26-remediated-20261201");
 const OUT = path.join(ROOT, "docs/presentation/signalfusion_presentation.pptx");
 
 const THEME = {
@@ -130,7 +130,7 @@ async function main() {
     objects: [
       {
         text: {
-          text: "SignalFusion   ·   provisional research review",
+          text: "SignalFusion   ·   corrected research review",
           options: {
             x: 0.55,
             y: 7.08,
@@ -277,7 +277,7 @@ async function main() {
       fill: { color: C.accent1 },
       objectName: "Signal mark",
     });
-    text(slide, "Research review  ·  1 December 2026", {
+    text(slide, "Corrected review  ·  1 December 2026", {
       x: 1.02, y: 1.14, w: 8, h: 0.32,
       fontSize: 14, color: C.accent6, valign: "middle",
     });
@@ -298,31 +298,31 @@ async function main() {
       x: 0.7, y: 6.45, w: 6, h: 0.34,
       fontSize: 16, color: C.accent6,
     });
-    text(slide, "11 technologies  ·  24 months  ·  frozen baseline", {
+    text(slide, "11 technologies  ·  dictionary 1.1.1", {
       x: 6.4, y: 6.45, w: 6.2, h: 0.34,
       fontSize: 16, color: C.background2, align: "right",
     });
     cite(slide,
-      "Introduce the question: how do research, public developer activity and media attention compare for technologies selected from growing research topics? Explain that the team is reviewing a frozen baseline with known source findings.",
+      "Introduce the original question: can sustained research growth precede similar developer and media acceleration? This corrected retrospective analysis does not establish validated early prediction.",
       ["PROJECT_CONTEXT.md §§1, 21, 22"]);
   }
 
   {
     const slide = contentSlide("Open",
-      "Activity and recent momentum give different answers",
-      "October 2026 baseline, 11 technologies, one frozen calibration");
+      "Corrected data changes the emerging ranking",
+      "Seven technologies qualify. Two have a positive recent change.");
     const cards = [
       {
-        x: 0.55, kicker: "Only positive eligible mover", value: "61.74",
-        name: "Access control systems", delta: "+12.07",
+        x: 0.55, kicker: "Highest ranked change", value: "64.34",
+        name: "Access control systems", delta: "+11.94",
         deltaColor: C.accent1,
-        body: "Three-month TMI change. The only positive value among six technologies with TMI at or above 30.",
+        body: "Three-month TMI change. Ranked first among seven technologies with TMI at least 30.",
       },
       {
-        x: 6.95, kicker: "High level, not acceleration", value: "99.01",
-        name: "Multi-agent systems", delta: "−0.99",
-        deltaColor: C.accent3,
-        body: "Three-month TMI change. The index is near the ceiling, and the recent move is still slightly down.",
+        x: 6.95, kicker: "Also positive, and small", value: "+0.21",
+        name: "Constraint programming", delta: "Second mover",
+        deltaColor: C.text1,
+        body: "A small positive change does not establish reliable acceleration. Current TMI and recent change answer different questions.",
       },
     ];
     cards.forEach((card) => {
@@ -349,9 +349,8 @@ async function main() {
       });
     });
     cite(slide,
-      "Ask the audience to distinguish a high level from recent acceleration. Both findings use the same frozen global calibration.",
-      ["outputs/tables/analytics/momentum-20261201-v2/emerging_ranking.csv"],
-      true);
+      "Ranking uses TMI at least 30, then sorts by three-month change. Current TMI and acceleration differ. These values include refrozen global bounds after the dictionary 1.1.1 corrections. Multi-agent systems remains near 99 and is slightly down.",
+      ["outputs/tables/analytics/remediated-final-20261201/emerging_ranking.csv"]);
   }
 
   // ---------------------------------------------------------------------------
@@ -359,15 +358,15 @@ async function main() {
 
   {
     const slide = contentSlide("Method",
-      "The question starts with research discovery",
-      "Compare monthly signals after narrowing the research candidates");
-    text(slide, "Which growing research topics also show public developer activity and media attention?", {
-      x: 0.55, y: 1.65, w: 12.2, h: 1.15,
-      fontFace: HEAD, fontSize: 28, color: C.text1,
+      "The original question remains the target",
+      "Retrospective evidence supports descriptive comparisons");
+    text(slide, "Can sustained research growth identify technologies before developer and mainstream media activity accelerates?", {
+      x: 0.55, y: 1.65, w: 12.2, h: 1.2,
+      fontFace: HEAD, fontSize: 26, color: C.text1,
     });
     const cols = [
-      ["Unit of analysis", "One technology per calendar month.\n11 technologies, 24 months.\nPublications, PushEvents, and unique article URLs."],
-      ["What this is not", "Not customers, deployments, commercial value, or scientific truth.\nA negative Hype Gap is not an investment signal."],
+      ["Measured", "Monthly publications, public PushEvents, and GDELT article URLs. The media mix includes technical blogs, trade sites, and press releases."],
+      ["Interpretation", "Technology-specific associations. No universal sequence, and no validated prediction claim."],
     ];
     cols.forEach((col, i) => {
       const x = 0.55 + i * 6.4;
@@ -382,18 +381,18 @@ async function main() {
       });
     });
     cite(slide,
-      "Technology selection uses the full discovery window. Do not present this as a historical real-time investment screen. The project compares publications, PushEvents and unique normalized article URLs.",
-      ["PROJECT_CONTEXT.md §§1–3", "config/project.yml"]);
+      "The media mix includes technical blogs, trade sites and press releases. A strictly mainstream-editorial-only result is not established. The unit remains one technology per calendar month.",
+      ["PROJECT_CONTEXT.md §1", "docs/report/signalfusion_report.md"]);
   }
 
   {
     const slide = contentSlide("Method",
-      "Production transforms connect the source layers",
-      "Python and PySpark keep acquisition, matching and scoring separate");
+      "The source layers preserve identity and coverage",
+      "Production Python and PySpark build reproducible monthly tables");
     const stages = [
-      ["01", "Bronze", "OpenAlex snapshots\nGH Archive events\nGDELT raw exports"],
-      ["02", "Silver", "Canonical technology matches\nSource IDs and exclusions\nCoverage evidence"],
-      ["03", "Gold", "Monthly features in Parquet\nR, D, M and TMI\nRankings and lag summaries"],
+      ["01", "Bronze", "OpenAlex snapshots\nGH Archive events\nGDELT exports and publisher evidence"],
+      ["02", "Silver", "Canonical matches\nSource IDs and exclusions\nExplicit quarantines"],
+      ["03", "Gold", "Monthly Parquet\nFrozen R, D and M scores\nTMI, rankings and lags"],
     ];
     stages.forEach((st, i) => {
       const x = 0.55 + i * 4.2;
@@ -416,19 +415,19 @@ async function main() {
         fontSize: 16, color: C.text2,
       });
     });
-    text(slide, "SentenceTransformers and Chroma suggest aliases. Reviewed rules determine the matches. Notebooks stay exploratory.", {
+    text(slide, "Chroma proposes terminology. Reviewed rules determine the matches. Notebooks stay exploratory.", {
       x: 0.55, y: 5.0, w: 12.2, h: 0.85,
       fontSize: 18, color: C.text1,
     });
     cite(slide,
-      "Explain where raw provenance is retained and why the Gold table stays at one row per technology-month. Notebooks remain exploratory. No streaming or orchestration system is required.",
-      ["docs/steps_1_12.md", "docs/steps_15_22.md"]);
+      "Notebooks remain exploratory. This is batch-first and uses no streaming or orchestration dependency. The Gold table stays at one row per technology-month.",
+      ["docs/steps_1_12.md", "config/dictionary_lock.json"]);
   }
 
   {
     const slide = contentSlide("Method",
       "The shortlist stays inside the corrected Top 50",
-      "Eight quarterly primary-topic snapshots, reproducible locally");
+      "The cohort and discovery filters remain unchanged");
     const steps = [
       ["4,516", "Metadata topics", "Including zero-count groups"],
       ["3,406", "Pass the filters", "Volume and positive growth"],
@@ -473,49 +472,49 @@ async function main() {
         fontFace: HEAD, fontSize: 18, color: C.text1,
       });
     });
-    text(slide, "Every candidate has a recorded disposition. These snapshots are local inputs, not a fresh global API census.", {
+    text(slide, "Every candidate has a recorded disposition. Discovery uses frozen quarterly snapshots, not a new global API refresh.", {
       x: 0.55, y: 6.05, w: 12.2, h: 0.55,
       fontSize: 15, color: C.text2,
     });
     cite(slide,
-      "State filters: Year 1 at least 50, Year 2 at least 100, positive annual growth, at least three positive corresponding-quarter comparisons. Ranking is annual growth descending, then topic ID. Frozen contributor snapshots support local reproduction, not a new global refresh.",
-      ["docs/steps_1_12.md", "outputs/tables/discovery/exact-20261124/top50_review.csv"]);
+      "Discovery uses complete-quarter contributor snapshots. It is reproducible from those frozen inputs, not a new global API refresh. Filters remain Year 1 at least 50, Year 2 at least 100, positive annual growth, and at least three positive corresponding-quarter comparisons. Every selected technology ranks within the Top 50.",
+      ["outputs/tables/discovery/exact-20261124/top50_topics.csv", "docs/steps_1_12.md"]);
   }
 
   {
     const slide = contentSlide("Method",
-      "The dictionary fixes cross-source identity",
-      "Version 1.0.0 keeps source-specific aliases and context rules");
+      "Contextual aliases recover the confirmed research misses",
+      "Dictionary 1.1.1 preserves the same technology definitions");
     const cols = [
-      ["Alias discovery", "Pinned all-MiniLM-L6-v2.\nPersistent Chroma index.\n631 proposals, each with a disposition."],
-      ["Matching rules", "226 source-scoped rows.\nSix explicit ambiguous-acronym rejections.\nUnmatched and ambiguous records stay in the audit log."],
+      ["13 / 13", "Original misses recovered. Sixteen contextual research phrases address vocabulary and language gaps."],
+      ["Scope controls", "Known genre errors are excluded. Insufficient evidence stays quarantined. GitHub and media aliases remain unchanged."],
     ];
     cols.forEach((col, i) => {
       const x = 0.55 + i * 6.4;
       round(slide, x, 1.7, 6.1, 2.85, { name: col[0] });
       text(slide, col[0], {
-        x: x + 0.35, y: 1.95, w: 5.4, h: 0.5,
-        fontFace: HEAD, fontSize: 24, color: C.text1,
+        x: x + 0.35, y: 1.95, w: 5.4, h: 0.55,
+        fontFace: HEAD, fontSize: 26, color: C.accent1,
       });
       text(slide, col[1], {
-        x: x + 0.35, y: 2.6, w: 5.4, h: 1.65,
-        fontSize: 18, color: C.text2,
+        x: x + 0.35, y: 2.65, w: 5.4, h: 1.6,
+        fontSize: 18, color: C.text1,
       });
     });
     round(slide, 0.55, 4.8, 12.2, 1.35, { name: "Rule boundary", shadow: false });
-    text(slide, "Vector distance proposes terminology. It never sets a count or a score. Assistant review is not independent human validation.", {
+    text(slide, "Alias matching stays inside the acquired primary-topic pools. Recovering these 13 records is not an estimate of corpus recall.", {
       x: 0.85, y: 5.05, w: 11.6, h: 0.9,
       fontSize: 18, color: C.text1, valign: "middle",
     });
     cite(slide,
-      "Vector distance proposes terminology but never sets counts or scores. Assistant review is not independent human validation. Source identifiers are preserved.",
-      ["docs/steps_1_12.md", "config/dictionary_lock.json"]);
+      "Alias matching stays inside acquired primary-topic pools. Recovery of these records is not an estimate of corpus recall. Vector distance still proposes terminology and never sets a count or a score.",
+      ["config/dictionary_lock.json", "outputs/tables/remediation/step23-20261201-v1_1/known_findings_checks.csv"]);
   }
 
   {
     const slide = contentSlide("Method",
-      "Global bounds put the signals on a common scale",
-      "Logarithm, exact P5 and P95, then clip to 0–100");
+      "The frozen equations remain unchanged",
+      "Global percentile calibration is refrozen for the corrected inputs");
     round(slide, 0.55, 1.62, 12.2, 1.55, { name: "Formula", shadow: false });
     text(slide, "x_log  =  log(1 + x)", {
       x: 0.85, y: 1.75, w: 11.6, h: 0.48,
@@ -559,9 +558,9 @@ async function main() {
       options: { fill: { color: "E7F0F2" }, color: "0F766E", bold: true, fontFace: BODY, fontSize: 12, border: hairline("0F766E"), margin: [5, 8, 5, 8], align: "left" },
     }));
     const raw = [
-      ["R", "publication_count", "0.000000", "4.324692", "264"],
+      ["R", "publication_count", "0.000000", "4.604347", "264"],
       ["D", "push_events", "0.000000", "5.472060", "253"],
-      ["M", "unique_articles", "0.000000", "3.736465", "242"],
+      ["M", "unique_articles", "0.000000", "3.712337", "242"],
     ];
     const rows = [header, ...raw.map((r) => r.map((cell) => ({
       text: cell,
@@ -574,14 +573,14 @@ async function main() {
       objectName: "Normalization bounds",
     });
     cite(slide,
-      "Equal weights are the project convention, not learned causal weights. A score of 100 can conceal further raw growth. Percentile bounds are global per metric across the selected technologies and the full reference period, using exact continuous linear percentiles over non-NULL counts. Calibration is retrospective, not leakage-free forecasting.",
-      ["outputs/tables/analytics/momentum-20261201-v2/normalization_bounds.json", "PROJECT_CONTEXT.md frozen formulas"]);
+      "Each historical version retains its own bounds. Between-version differences combine source corrections and recalibration. Equal weights remain the project convention. A score of 100 can conceal further raw growth. This is retrospective calibration, not leakage-free forecasting.",
+      ["outputs/tables/analytics/remediated-final-20261201/normalization_bounds.json"]);
   }
 
   {
     const slide = contentSlide("Method",
-      "Unknown source coverage remains missing",
-      "June 2025 developer hours and June–July 2025 media coverage");
+      "Unknown source periods remain missing",
+      "Source coverage gaps propagate into composite scores");
     const stats = [
       ["264", "Technology-month rows", "The grid keeps every selected month."],
       ["242", "Known TMI values", "A missing component removes TMI."],
@@ -604,17 +603,17 @@ async function main() {
       });
     });
     round(slide, 0.55, 5.1, 12.2, 1.55, { name: "Null rule", fill: C.accent1 });
-    text(slide, "Missing primary counts stay NULL.", {
+    text(slide, "June 2025 developer and June–July 2025 media gaps stay NULL.", {
       x: 0.9, y: 5.28, w: 11.5, h: 0.45,
       fontFace: HEAD, fontSize: 22, color: C.background1,
     });
-    text(slide, "They are never replaced with zero. Observed lower bounds are kept separately. Optional December fork gaps do not invalidate primary PushEvents.", {
+    text(slide, "Zero means a known absence inside complete coverage. Missing counts are never replaced with zero. Optional December fork gaps do not invalidate primary PushEvents.", {
       x: 0.9, y: 5.78, w: 11.5, h: 0.65,
       fontSize: 16, color: C.background2,
     });
     cite(slide,
-      "The 77 undefined changes include startup months and dependencies on source gaps. June 2025 developer coverage lacks two hours. June and July 2025 media coverage is incomplete. Optional December fork counts remain NULL because three records are unattributable, while PushEvents remain usable.",
-      ["docs/steps_15_22.md", "outputs/tables/analytics/momentum-20261201-v2/technology_scores.csv"]);
+      "Zero means known absence in complete coverage. Optional December fork gaps do not invalidate primary PushEvents. The 77 undefined three-month changes include startup months and dependencies on the source gaps. Observed lower bounds remain separate.",
+      ["docs/steps_15_22.md", "outputs/tables/analytics/remediated-final-20261201/validation.json"]);
   }
 
   // ---------------------------------------------------------------------------
@@ -622,67 +621,65 @@ async function main() {
 
   {
     const slide = contentSlide("Results",
-      "Only access control has positive eligible momentum",
-      "Latest TMI ≥ 30, sorted by three-month change. Negative movers stay eligible.");
+      "Recent change determines the eligible rank order",
+      "October 2026. TMI at least 30. Negative changes stay in the list.");
     imageIn(slide, "emerging_ranking", { x: 0.35, y: 1.55, w: 8.7, h: 5.2 },
-      "Horizontal bar chart of October 2026 three-month TMI change. Access control systems is +12.07. The other five eligible technologies are negative, down to −21.41.");
+      "Horizontal bar chart of October 2026 three-month TMI change after corrections. Access control is +11.94 and constraint programming is a small positive. Five other eligible technologies are negative.");
     round(slide, 9.15, 1.7, 3.65, 4.95, { name: "Ranking reading" });
     text(slide, "How to read it", {
       x: 9.4, y: 1.9, w: 3.2, h: 0.35,
       fontFace: HEAD, fontSize: 16, color: C.text1,
     });
-    text(slide, "+12.07", {
+    text(slide, "+11.94", {
       x: 9.4, y: 2.35, w: 3.2, h: 0.55,
       fontFace: HEAD, fontSize: 28, color: C.accent1,
     });
-    text(slide, "Access control, July to October. Media +9.80, research +2.26, developer activity 0.", {
+    text(slide, "Access control leads. Constraint programming is also positive, at +0.21. Read that small move cautiously.", {
       x: 9.4, y: 2.95, w: 3.2, h: 1.25,
       fontSize: 14, color: C.text2,
     });
-    text(slide, "Not a ranking by the level of TMI. Five technologies sit below 30 and do not enter.", {
-      x: 9.4, y: 4.35, w: 3.2, h: 1.15,
+    text(slide, "Seven technologies qualify. Four sit below TMI 30 and do not enter.", {
+      x: 9.4, y: 4.35, w: 3.2, h: 1.05,
       fontSize: 14, color: C.text2,
     });
-    text(slide, "Multi-agent systems is near 99 and still falls 0.99.", {
+    text(slide, "Multi-agent systems is near 99 and falls 1.00.", {
       x: 9.4, y: 5.55, w: 3.2, h: 0.85,
       fontSize: 14, color: C.text1,
     });
     cite(slide,
-      "Negative movers remain eligible under the frozen ranking. The rank is not a list of all positive growth technologies or a ranking by current TMI. Access control’s increase is media 9.80, research 2.26, developer zero. Multi-agent systems remains near saturation; its raw publication increase does not raise an already clipped R score.",
-      ["outputs/tables/analytics/momentum-20261201-v2/emerging_ranking.csv"],
-      true);
+      "Retain negative changes as specified. Read small changes cautiously rather than call every eligible technology fast-growing. The rank is not a ranking by the current level of TMI.",
+      ["outputs/tables/analytics/remediated-final-20261201/emerging_ranking.csv"]);
   }
 
   {
     const slide = contentSlide("Results",
-      "The full cohort shows different activity trajectories",
-      "Global calibration. Gray cells are missing TMI, not zeros.");
+      "Monthly momentum differs across the cohort",
+      "Corrected scores preserve missing observations");
     imageIn(slide, "tmi_overview", { x: 0.4, y: 1.55, w: 12.5, h: 5.25 },
-      "Heatmap of monthly TMI for 11 technologies from November 2024 to October 2026. Multi-agent systems stays near 100. A gray band marks missing months around June 2025.");
+      "Heatmap of monthly TMI for 11 technologies from November 2024 to October 2026 after the dictionary 1.1.1 correction. Gray cells are missing scores.");
     cite(slide,
-      "Gray cells represent missing composite scores. Saturation and different repository coverage limit cross-technology interpretation. The full technology-month grid is retained.",
-      ["outputs/tables/analytics/momentum-20261201-v2/technology_scores.csv"],
-      true);
+      "Gray cells are NULL. High TMI can reflect mature activity, while clipped scores compress further raw growth.",
+      ["outputs/tables/analytics/remediated-final-20261201/technology_scores.csv"]);
   }
 
   {
     const slide = contentSlide("Results",
-      "Hype Gap describes a relative score balance",
-      "October 2026. Above the diagonal, media exceeds technical activity.");
+      "Hype Gap compares media with technical activity",
+      "October 2026, all 11 technologies");
     imageIn(slide, "hype_gap", { x: 0.3, y: 1.52, w: 6.7, h: 5.3 },
       "Scatter of October 2026 media score against technical activity. SF015 and SF002 sit above the diagonal. Most technologies sit on the axis of zero media.");
     const gaps = [
-      ["SF015", "Access control", "+16.11", true],
-      ["SF002", "Multi-agent systems", "+0.57", true],
-      ["SF018", "Scientific workflows", "−11.57", false],
-      ["SF019", "Math retrieval", "−20.68", false],
-      ["SF013", "Quasicrystals", "−31.45", false],
-      ["SF017", "Safety assurance", "−37.76", false],
-      ["SF014", "AI planning", "−41.33", false],
-      ["SF016", "Cognitive computing", "−43.04", false],
-      ["SF001", "Cellular automata", "−43.21", false],
-      ["SF004", "Evolutionary algorithms", "−55.81", false],
-      ["SF003", "Constraint programming", "−62.73", false],
+      ["SF015", "Access control", "+12.91", true],
+      ["SF002", "Multi-agent systems", "+0.55", true],
+      ["SF018", "Scientific workflows", "−9.27", false],
+      ["SF019", "Math retrieval", "−20.19", false],
+      ["SF017", "Safety assurance", "−33.90", false],
+      ["SF001", "Cellular automata", "−40.84", false],
+      ["SF016", "Cognitive computing", "−41.58", false],
+      ["SF014", "AI planning", "−46.09", false],
+      ["SF013", "Quasicrystals", "−50.00", false],
+      ["SF004", "Evolutionary algorithms", "−53.62", false],
+      ["SF003", "Constraint programming", "−75.02", false],
     ];
     const head = ["ID", "Technology", "Gap"].map((h) => ({
       text: h,
@@ -712,20 +709,19 @@ async function main() {
       fontFace: BODY,
     });
     cite(slide,
-      "The diagonal marks equal media and technical activity. Positive Hype Gap does not establish irrational attention, and negative values do not establish undervaluation. Low M can reflect matching and source limitations. Position describes a normalized balance only.",
-      ["outputs/charts/final/step26-20261201/hype_gap.csv"],
-      true);
+      "The diagonal is M equal to the mean of R and D. The score balance does not establish irrational hype or undervaluation. Low M can reflect coverage and naming limits.",
+      ["outputs/tables/analytics/remediated-final-20261201/technology_scores.csv"]);
   }
 
   {
     const slide = contentSlide("Results",
-      "Lag maxima vary across technologies and pairs",
-      "Signed Pearson r, lags 0–12, at least eight complete pairs");
+      "The lag results do not show one universal sequence",
+      "Calendar lags 0–12, at least eight complete pairs");
     imageIn(slide, "lead_lag", { x: 0.25, y: 1.52, w: 7.55, h: 5.3 },
       "Heatmap of exploratory lag maxima for research to developer, research to media, and developer to media. Peaks differ by technology. Some media cells are undefined.");
     const points = [
       ["No single sequence", "The selected peak changes with the technology and the pair. A positive lag compares the first signal now with the second later."],
-      ["One clear exception", "Scientific workflows: research to media peaks at 3 months, r = 0.72. Research to developer has no positive association."],
+      ["One clear exception", "Scientific workflows: research to media peaks at 3 months, r = 0.60. Research to developer has no positive association."],
       ["Undefined is real", "Constant-zero media makes both media lags undefined for cognitive computing and mathematical information retrieval."],
     ];
     points.forEach((p, i) => {
@@ -740,9 +736,8 @@ async function main() {
       });
     });
     cite(slide,
-      "Negative maxima mean no positive association. Constant media produces undefined peaks. Ties favor the smallest lag. Search-boundary peaks, multiple comparisons, small samples, trends and autocorrelation make these descriptive rather than causal. There is no significance claim. Full-window cohort selection and calibration make this retrospective analysis, not leakage-free forecasting.",
-      ["outputs/tables/analytics/momentum-20261201-v2/lead_lag_summary.csv"],
-      true);
+      "Maximum signed Pearson correlation is descriptive. Negative maxima mean no positive association. Constant series have undefined peaks. Boundary maxima and trying 13 lags limit inference. Ties favor the smallest lag.",
+      ["outputs/tables/analytics/remediated-final-20261201/lead_lag_summary.csv"]);
   }
 
   // ---------------------------------------------------------------------------
@@ -763,167 +758,99 @@ async function main() {
         fontFace: HEAD, fontSize: 18, color: C.text1,
       });
     });
-    cite(slide, cue, sources, true);
+    cite(slide, cue, sources);
   }
 
   caseChart("Case studies",
     "Multi-agent systems stays near the index ceiling",
-    "Raw publications rise while developer and media counts fall",
+    "Saturation makes raw-count evidence essential",
     "SF002_timeseries",
-    "Time series of R, D, M and TMI for multi-agent systems. Scores sit near 100 for most of 2026, with a gray coverage gap in mid-2025.",
+    "Corrected time series for multi-agent systems. Scores stay near the top of the index through 2026.",
     [
-      ["Publications", "97  →  180"],
-      ["PushEvents", "451  →  208"],
-      ["Article URLs", "74  →  40"],
-      ["Research score", "Stays clipped at 100"],
+      ["October TMI", "99.00"],
+      ["3-month change", "−1.00"],
+      ["Hype Gap", "+0.55"],
+      ["Contributions", "D −0.79, M −0.21"],
     ],
-    "July to October: publications 97 to 180, PushEvents 451 to 208, article URLs 74 to 40. R stays clipped at 100, so the publication increase does not raise TMI. October TMI is 99.01 and the three-month change is −0.99. The tested exclusions leave this case unchanged. Source examples establish topic relevance, not causality.",
+    "Current TMI 99.00; three-month change -1.00; Hype Gap +0.55. Contributions: D -0.79, M -0.21, R +0.00. Fixed public repositories and current source metadata limit interpretation.",
     [
-      "outputs/case_studies/step24-20261201/SF002_monthly_evidence.csv",
-      "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-      "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
+      "outputs/case_studies/step24-remediated-20261201/SF002_monthly_evidence.csv",
       "https://openalex.org/W7166539655",
       "https://github.com/microsoft/autogen",
       "https://www.floydct.com/online_features/press_releases/cognizant-leads-enterprises-into-next-generation-of-ai-adoption-with-neuro-ai-multi-agent-accelerator/article_d5872a87-780b-5461-a426-611cfe5c5a04.html",
     ]);
 
-  {
-    const slide = contentSlide("Case studies",
-      "One old article changes the evolutionary media lag",
-      "The research-to-media peak shifts from eight months to ten");
-    const header = ["Measure", "Baseline", "Five exclusions", "Also drop 2021 article"].map((h) => ({
-      text: h,
-      options: { fill: { color: "E7F0F2" }, color: "0F766E", bold: true, fontFace: BODY, fontSize: 14, border: hairline("0F766E"), margin: [8, 10, 8, 10] },
-    }));
-    const data = [
-      ["Research / media lag", "8 months", "8 months", "10 months"],
-      ["Pearson r", "0.548", "0.548", "0.449"],
-      ["October TMI", "37.21", "37.21", "37.21"],
-      ["3-month TMI change", "−13.08", "−13.08", "−13.08"],
-    ];
-    const rows = [header, ...data.map((r) => r.map((cell, idx) => ({
-      text: cell,
-      options: {
-        fill: { color: idx === 3 && (r[0].startsWith("Research") || r[0].startsWith("Pearson")) ? "F4E4DE" : "FFFFFF" },
-        color: "102433",
-        bold: idx === 0 || idx === 3,
-        fontFace: BODY,
-        fontSize: 16,
-        border: hairline(),
-        margin: [8, 10, 8, 10],
-      },
-    })))];
-    slide.addTable(rows, {
-      x: 0.55, y: 1.7, w: 12.2, h: 3.5,
-      colW: [3.3, 2.7, 3.0, 3.2],
-      objectName: "Evolutionary lag sensitivity",
-      fontFace: BODY,
-    });
-    round(slide, 0.55, 5.45, 12.2, 1.25, { name: "Dating note", shadow: false });
-    text(slide, "The publisher dates the tutorial to 2021. GDELT assigns its detection to September 2026. October TMI and the three-month change do not move.", {
-      x: 0.85, y: 5.65, w: 11.6, h: 0.9,
-      fontSize: 18, color: C.text1, valign: "middle",
-    });
-    cite(slide,
-      "Excluding the publisher-confirmed 2021 tutorial moves the R-to-M peak from eight to ten months. October TMI and its three-month change stay unchanged. Source examples establish topic relevance, not causality.",
-      [
-        "outputs/case_studies/step24-20261201/SF004_monthly_evidence.csv",
-        "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-        "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
-        "https://openalex.org/W4408806422",
-        "https://github.com/jenetics/jenetics",
-        "https://venturebeat.com/ai/how-sakana-ais-new-evolutionary-algorithm-builds-powerful-ai-models-without-expensive-retraining/",
-      ],
-      true);
-  }
+  caseChart("Case studies",
+    "Evolutionary activity diverges across sources",
+    "Old-article exclusions change the historical media series",
+    "SF004_timeseries",
+    "Corrected time series for evolutionary algorithms. Media and developer scores fall while research moves the other way.",
+    [
+      ["October TMI", "35.75"],
+      ["3-month change", "−13.09"],
+      ["Developer", "−9.80"],
+      ["Media", "−6.22"],
+    ],
+    "Current TMI 35.75; three-month change -13.09; Hype Gap -53.62. Contributions: D -9.80, M -6.22, R +2.94. Fixed public repositories and current source metadata limit interpretation.",
+    [
+      "outputs/case_studies/step24-remediated-20261201/SF004_monthly_evidence.csv",
+      "https://openalex.org/W4408806422",
+      "https://github.com/jenetics/jenetics",
+      "https://venturebeat.com/ai/how-sakana-ais-new-evolutionary-algorithm-builds-powerful-ai-models-without-expensive-retraining/",
+    ]);
 
   caseChart("Case studies",
-    "Access control momentum is mainly media-led",
-    "Media contributes 9.80 of the 12.07-point TMI increase",
+    "Access control has positive recent momentum",
+    "Read the source contributions before inferring deployment",
     "SF015_timeseries",
-    "Time series for access control systems. Research stays high. Media rises into October 2026 while developer activity stays low.",
+    "Corrected time series for access control systems. The recent rise is mostly media, with a smaller research contribution.",
     [
-      ["Publications", "40  →  54"],
-      ["Article matches", "4  →  14"],
-      ["PushEvents", "Stay at 2"],
-      ["What D cannot see", "Private deployment"],
+      ["October TMI", "64.34"],
+      ["3-month change", "+11.94"],
+      ["Media", "+9.86"],
+      ["Research", "+2.08"],
     ],
-    "July to October publications rise from 40 to 54 and article matches from four to 14. PushEvents stay at two. Four public repositories cannot measure private enterprise deployment. October TMI is 61.74. Source examples establish topic relevance, not causality.",
+    "Current TMI 64.34; three-month change +11.94; Hype Gap +12.91. Contributions: D +0.00, M +9.86, R +2.08. Fixed public repositories and current source metadata limit interpretation.",
     [
-      "outputs/case_studies/step24-20261201/SF015_monthly_evidence.csv",
-      "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-      "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
+      "outputs/case_studies/step24-remediated-20261201/SF015_monthly_evidence.csv",
       "https://openalex.org/W7128959189",
       "https://github.com/apache/casbin",
       "https://www.infoworld.com/article/4122386/descope-introduces-agentic-identity-hub-2-0-for-managing-ai-agents.html",
     ]);
 
-  {
-    const slide = contentSlide("Case studies",
-      "Workflow systems still decline after exclusions",
-      "The July comparator changes. October TMI stays fixed.");
-    const header = ["Measure", "Baseline", "Five reviewed exclusions"].map((h) => ({
-      text: h,
-      options: { fill: { color: "E7F0F2" }, color: "0F766E", bold: true, fontFace: BODY, fontSize: 15, border: hairline("0F766E"), margin: [8, 12, 8, 12] },
-    }));
-    const data = [
-      ["July TMI", "58.53", "56.54"],
-      ["October TMI", "37.11", "37.11"],
-      ["3-month TMI change", "−21.41", "−19.42"],
-      ["Research / media lag", "3 months", "3 months"],
-    ];
-    const rows = [header, ...data.map((r) => r.map((cell, idx) => ({
-      text: cell,
-      options: {
-        fill: { color: idx === 2 && (r[0].startsWith("July") || r[0].startsWith("3-month")) ? "F4E4DE" : "FFFFFF" },
-        color: "102433",
-        bold: idx === 0 || idx === 2,
-        fontFace: BODY,
-        fontSize: 18,
-        border: hairline(),
-        margin: [10, 12, 10, 12],
-      },
-    })))];
-    slide.addTable(rows, {
-      x: 0.55, y: 1.7, w: 12.2, h: 3.55,
-      colW: [4.2, 4.0, 4.0],
-      objectName: "Workflow sensitivity",
-      fontFace: BODY,
-    });
-    round(slide, 0.55, 5.5, 12.2, 1.2, { name: "Direction note", shadow: false });
-    text(slide, "Two confirmed workflow media errors move the earlier month. The recent direction stays negative. Research to developer still has no positive association.", {
-      x: 0.85, y: 5.68, w: 11.6, h: 0.85,
-      fontSize: 18, color: C.text1, valign: "middle",
-    });
-    cite(slide,
-      "Removing two incorrect workflow media matches changes recent TMI movement from −21.41 to −19.42. R-to-M still peaks at three months, but R-to-D has no positive association. Source examples establish topic relevance, not causality.",
-      [
-        "outputs/case_studies/step24-20261201/SF018_monthly_evidence.csv",
-        "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-        "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
-        "https://openalex.org/W7202024966",
-        "https://github.com/broadinstitute/cromwell",
-        "https://campustechnology.com/articles/2026/07/01/anthropic-nvidia-move-ai-agents-deeper-into-scientific-workflows.aspx",
-      ],
-      true);
-  }
+  caseChart("Case studies",
+    "Workflow scope corrections affect recent change",
+    "Both the final month and its earlier comparator matter",
+    "SF018_timeseries",
+    "Corrected time series for scientific workflow systems. The recent decline is mostly developer activity.",
+    [
+      ["October TMI", "35.77"],
+      ["3-month change", "−16.75"],
+      ["Developer", "−15.14"],
+      ["Research", "−1.62"],
+    ],
+    "Current TMI 35.77; three-month change -16.75; Hype Gap -9.27. Contributions: D -15.14, M +0.00, R -1.62. Fixed public repositories and current source metadata limit interpretation.",
+    [
+      "outputs/case_studies/step24-remediated-20261201/SF018_monthly_evidence.csv",
+      "https://openalex.org/W7202024966",
+      "https://github.com/broadinstitute/cromwell",
+      "https://campustechnology.com/articles/2026/07/01/anthropic-nvidia-move-ai-agents-deeper-into-scientific-workflows.aspx",
+    ]);
 
   caseChart("Case studies",
     "Sparse coverage limits the math retrieval case",
-    "Zero matched media makes both media correlations undefined",
+    "Constant-zero matched media gives undefined media lags",
     "SF019_timeseries",
-    "Time series for mathematical information retrieval. Media is flat at zero. Research and TMI stay low, with a small rise in October 2026.",
+    "Corrected time series for mathematical information retrieval. Media stays at zero, so both media lags are undefined.",
     [
-      ["Publications in window", "13"],
-      ["October TMI", "13.79"],
-      ["3-month change", "+5.34"],
-      ["Ranking line", "Below TMI 30"],
+      ["October TMI", "13.46"],
+      ["3-month change", "+5.02"],
+      ["Research", "+5.02"],
+      ["Media lags", "Undefined"],
     ],
-    "Only 13 publications match across the window. One October paper versus zero in July drives the positive 5.34-point change. TMI 13.79 stays below the ranking threshold. MathSearch also includes Gerrit mirror activity. Source examples establish topic relevance, not causality.",
+    "Current TMI 13.46; three-month change +5.02; Hype Gap -20.19. Contributions: D +0.00, M +0.00, R +5.02. Fixed public repositories and current source metadata limit interpretation. MathSearch also includes Gerrit mirroring, and zero news matches do not establish zero attention.",
     [
-      "outputs/case_studies/step24-20261201/SF019_monthly_evidence.csv",
-      "outputs/case_studies/step24-20261201/lag_sensitivity.csv",
-      "outputs/case_studies/step24-20261201/sensitivity_monthly.csv",
+      "outputs/case_studies/step24-remediated-20261201/SF019_monthly_evidence.csv",
       "https://openalex.org/W7155056609",
       "https://github.com/wikimedia/mediawiki-extensions-MathSearch",
     ]);
@@ -933,63 +860,61 @@ async function main() {
 
   {
     const slide = contentSlide("Review",
-      "Source review found errors that need correction",
-      "Assistant checks are technology-stratified and unweighted");
-    const header = ["Counted sample", "Correct", "Incorrect", "Unclear", "Decided precision", "Of the sample"].map((h) => ({
+      "The correction review keeps its original denominators",
+      "These samples informed the fixes. They are not a post-correction holdout.");
+    const header = ["Additional review", "Correct", "Incorrect", "Unclear", "Reviewed"].map((h) => ({
       text: h,
-      options: { fill: { color: "E7F0F2" }, color: "0F766E", bold: true, fontFace: BODY, fontSize: 13, border: hairline("0F766E"), margin: [8, 8, 8, 8], align: "center" },
+      options: { fill: { color: "E7F0F2" }, color: "0F766E", bold: true, fontFace: BODY, fontSize: 15, border: hairline("0F766E"), margin: [10, 10, 10, 10], align: "center" },
     }));
     header[0].options.align = "left";
     const data = [
-      ["Research", "52", "0", "3", "52 / 52", "52 / 55"],
-      ["Repositories", "47", "0", "0", "47 / 47", "47 / 47"],
-      ["Media", "32", "5", "4", "32 / 37", "32 / 41"],
+      ["Research", "45", "4", "6", "55"],
+      ["Media", "26", "3", "1", "30"],
     ];
-    const rows = [header, ...data.map((r, ri) => r.map((cell, idx) => ({
+    const rows = [header, ...data.map((r) => r.map((cell, idx) => ({
       text: cell,
       options: {
-        fill: { color: ri === 2 ? "F4E4DE" : "FFFFFF" },
-        color: ri === 2 && idx === 2 ? "B4533A" : "102433",
-        bold: idx === 0 || ri === 2,
+        fill: { color: "FFFFFF" },
+        color: idx === 2 ? "B4533A" : "102433",
+        bold: idx === 0 || idx === 2,
         fontFace: BODY,
-        fontSize: 16,
+        fontSize: 18,
         align: idx === 0 ? "left" : "center",
         border: hairline(),
-        margin: [10, 8, 10, 8],
+        margin: [12, 10, 12, 10],
       },
     })))];
     slide.addTable(rows, {
-      x: 0.55, y: 1.65, w: 12.2, h: 2.7,
-      colW: [2.5, 1.7, 1.8, 1.6, 2.4, 2.2],
-      objectName: "Validation sample",
+      x: 0.55, y: 1.65, w: 12.2, h: 2.15,
+      colW: [3.4, 2.2, 2.2, 2.2, 2.2],
+      objectName: "Additional review",
       fontFace: BODY,
     });
     const notes = [
-      ["13 of 55", "Excluded research records look relevant. That spot check is a correction lead, not a recall estimate."],
-      ["Open", "Independent team review has not closed. The active baseline still contains the identified errors."],
+      ["14 removed", "Every incorrect or unclear record from this review is out of the primary counts."],
+      ["Not a holdout", "The original 198-record review is unchanged. These 85 records were labeled before the final correction."],
     ];
     notes.forEach((n, i) => {
       const x = 0.55 + i * 6.4;
-      round(slide, x, 4.6, 6.1, 2.05, { name: n[0] });
+      round(slide, x, 4.15, 6.1, 2.35, { name: n[0] });
       text(slide, n[0], {
-        x: x + 0.3, y: 4.78, w: 5.5, h: 0.45,
+        x: x + 0.3, y: 4.35, w: 5.5, h: 0.45,
         fontFace: HEAD, fontSize: 22, color: i === 0 ? C.accent3 : C.text1,
       });
       text(slide, n[1], {
-        x: x + 0.3, y: 5.35, w: 5.5, h: 1.05,
+        x: x + 0.3, y: 4.95, w: 5.5, h: 1.25,
         fontSize: 16, color: C.text2,
       });
     });
     cite(slide,
-      "Decided-sample precision is research 52/52, repositories 47/47, media 32/37. Confirmed-correct fractions across all sampled counted matches are research 52/55 (94.5%) and media 32/41 (78.0%). A separate excluded-research spot check has 13 relevant misses among 55 records, with 14 unclear. These checks do not estimate population accuracy or recall. Independent team review remains open. The current baseline retains identified errors.",
-      ["outputs/tables/validation/step23-20261201/REPORT.md"],
-      true);
+      "The original 198-record review remains unchanged. The additional 85 records were reviewed before the final correction. Do not present the retained sample as a 100 percent independent holdout result. All 14 incorrect or unclear records are no longer in primary counts.",
+      ["outputs/tables/remediation/step23-20261201-v1_1/fresh_review.csv"]);
   }
 
   {
     const slide = contentSlide("Review",
       "The benchmark uses actual source records",
-      "Identical projected records in each layout. No replicated rows.");
+      "Identical eight-column projection across the storage layouts");
     const nums = [
       ["197,569", "One source hour", "November 2024"],
       ["545,401", "Three source hours", "Nov 2024, April 2025, August 2025"],
@@ -1032,14 +957,14 @@ async function main() {
       fontSize: 15, color: C.text1, valign: "middle",
     });
     cite(slide,
-      "The benchmark projects eight common fields from original GH Archive JSON without replication. It measures local[2] with four shuffle partitions and adaptive execution disabled. Dataset reads and query planning occur inside the timed interval. The OS filesystem cache is not flushed. Conversion and write times are separate single observations. No cold-cache or cluster-scale claim. Three raw gzip inputs total 247.45 MiB. Earlier socket and schema-failed attempts are excluded.",
-      ["config/benchmark.yml", "outputs/tables/benchmark/step25-20261201/run.json"]);
+      "No row replication. This is local[2], with warm filesystem caches and four shuffle partitions. The benchmark raw source inputs are unchanged by the source-match corrections. Three raw gzip inputs total 247.45 MiB.",
+      ["outputs/tables/benchmark/step25-20261201/run.json"]);
   }
 
   {
     const slide = contentSlide("Review",
       "Parquet is faster for the larger scan in this run",
-      "Month partitioning adds overhead at this modest scale");
+      "Partitioning adds overhead at this modest scale");
     imageIn(slide, "benchmark_runtime", { x: 0.3, y: 1.55, w: 8.55, h: 5.2 },
       "Grouped bars of median Spark query seconds. On three hours, Parquet full scan is 0.209 seconds against CSV at 0.354. Partitioned Parquet is slower than unpartitioned Parquet.");
     round(slide, 8.95, 1.7, 3.85, 4.95, { name: "Runtime reading" });
@@ -1055,19 +980,19 @@ async function main() {
       x: 9.2, y: 4.05, w: 3.4, h: 1.25,
       fontSize: 15, color: C.text2,
     });
-    text(slide, "Spark input bytes are not disk I/O.", {
+    text(slide, "Task bytes are not physical disk reads.", {
       x: 9.2, y: 5.5, w: 3.4, h: 0.7,
       fontSize: 15, color: C.text2,
     });
     cite(slide,
-      "The larger full-scan Parquet speedup over CSV is 1.69 times. Inspect ranges in summary.csv. Partitioned Parquet is slower than unpartitioned for both larger queries. One-hour CSV is slightly faster. Spark input-byte counters are not physical disk I/O. Query-result digests agree across layouts, and exceptAll round trips verify the record multiset.",
+      "The larger full-scan Parquet speedup is 1.69 times. Partitioned Parquet is slower than unpartitioned here, and one-hour CSV is slightly faster. Task bytes are not physical disk reads.",
       ["outputs/tables/benchmark/step25-20261201/summary.csv"]);
   }
 
   {
     const slide = contentSlide("Review",
       "Parquet reduces projected storage by about 72%",
-      "Same eight-column projection. Sizes exclude sidecars and event logs.");
+      "Same records and columns, CSV versus Snappy Parquet");
     round(slide, 0.55, 1.65, 4.55, 5.0, { name: "Storage callout", fill: C.accent1 });
     text(slide, "72.4%", {
       x: 0.85, y: 1.95, w: 4.0, h: 1.0,
@@ -1084,7 +1009,7 @@ async function main() {
     imageIn(slide, "benchmark_storage", { x: 5.3, y: 1.7, w: 7.55, h: 4.95 },
       "Bar chart of storage. Three-hour CSV is 58.36 MiB. Parquet and month-partitioned Parquet are each 16.12 MiB.");
     cite(slide,
-      "Exact storage reduction is 72.4 percent for unpartitioned Parquet versus uncompressed CSV. All six record-multiset round trips and query-result checks pass. This comparison does not compare full raw JSON with a smaller projection. Column pruning and compressed columnar storage reduce measured input bytes. The evidence supports Parquet for storage and larger reads, and supports evaluating partition granularity against actual workloads rather than claiming universal speedups.",
+      "Exact larger-scale reduction is 72.4 percent. All six multiset round trips and query digests pass. This is not a full-JSON versus reduced-projection comparison.",
       ["outputs/tables/benchmark/step25-20261201/storage.csv"]);
   }
 
@@ -1093,11 +1018,11 @@ async function main() {
 
   {
     const slide = contentSlide("Close",
-      "The deliverables support a reproducible review",
-      "Scientific conclusions stay provisional until source corrections close");
+      "Known findings are handled, while limits stay visible",
+      "The remaining review tasks belong to Ankush");
     const cols = [
-      ["Delivered", "Frozen scores and ranked outputs.\nFive evidence-backed case studies.\nA measured Spark benchmark.\nFinal figures, report, and this deck.", C.accent1],
-      ["Still required", "Adjudicate the matching and timing findings.\nVersion the corrections and rebuild.\nFinish independent team validation.\nKeep the coverage and cohort limits in the story.", C.accent3],
+      ["Corrected and rebuilt", "Research and media source tables.\nFrozen bounds, scores and lags.\nFive cases, figures and report.", C.accent1],
+      ["Retained limits", "Missing archive and media coverage.\nUnavailable publisher dates.\nRetrospective cohort and calibration.\nIndependent review and print checks.", C.accent3],
     ];
     cols.forEach((col, i) => {
       const x = 0.55 + i * 6.4;
@@ -1117,23 +1042,23 @@ async function main() {
       });
     });
     cite(slide,
-      "The engineering artifacts are complete for review. Do not say the scientific definition of done has passed. Before definitive interpretation the team must adjudicate five media errors, research terminology misses, unclear scope, and publisher versus detection dates, then rebuild affected tables. Current source gaps, mirror event-ID limits, retrospective repository selection, full-window calibration and sparse series remain even after corrections.",
-      ["PROJECT_CONTEXT.md §23", "outputs/tables/validation/step23-20261201/REPORT.md"]);
+      "Operationally closed means errors are excluded, supported misses recovered and uncertainty quarantined. It does not mean all records are scientifically true or that early prediction is validated.",
+      ["outputs/tables/remediation/step23-20261201-v1_1/REPORT.md"]);
   }
 
   {
     const slide = pres.addSlide({ masterName: "close", sectionTitle: "Close" });
-    slide.addText("All figures trace back to saved evidence", { placeholder: "title" });
-    slide.addText("Reproduce the benchmark, regenerate the figures, then assemble the report.", { placeholder: "subtitle" });
+    slide.addText("The full plan has an auditable evidence trail", { placeholder: "title" });
+    slide.addText("Review the 28-step checklist alongside the source limitations.", { placeholder: "subtitle" });
     round(slide, 0.7, 2.1, 11.9, 2.55, { name: "Commands", fill: C.background1, shadow: false });
-    text(slide, "python -m signalfusion.evaluation.spark_benchmark\npython -m signalfusion.evaluation.final_charts\npython -m signalfusion.evaluation.final_report", {
+    text(slide, "python -m signalfusion.evaluation.verify_analytics\npython -m signalfusion.evaluation.case_studies\npython -m signalfusion.evaluation.final_report", {
       x: 1.0, y: 2.3, w: 11.3, h: 2.15,
-      fontFace: MONO, fontSize: 20, color: C.text1, valign: "middle",
+      fontFace: MONO, fontSize: 18, color: C.text1, valign: "middle",
     });
     const end = [
-      ["Pinned", "Use the locked environment and new run paths. Generators refuse to overwrite a run."],
-      ["Evidence", "The report indexes discovery, scoring, the source review, the cases, and the benchmark."],
-      ["Status", "Exploratory differences in activity. Not a causal lifecycle, and not an investment call."],
+      ["Pinned", "Use the pinned environment, frozen snapshots, and a new run path."],
+      ["Evidence", "Every score traces to source metrics, versioned matches, and saved files."],
+      ["Status", "Misses recovered and errors removed. Early prediction is not validated."],
     ];
     end.forEach((e, i) => {
       const x = 0.7 + i * 4.1;
@@ -1147,8 +1072,8 @@ async function main() {
       });
     });
     cite(slide,
-      "The report links to acquisition, integration and analytical reproduction instructions. Exact commands in the report also include pytest and the pinned interpreter. Speaker notes in this deck carry the source locators. Read the report for the full evidence index.",
-      ["docs/report/signalfusion_report.md", "README.md"]);
+      "The report includes exact reproduction commands and the project audit. Publisher re-polling creates a new evidence version. Presentation design and controls remain the approved HTML format.",
+      ["README.md", "outputs/tables/remediation/step23-20261201-v1_1/PROJECT_AUDIT.md"]);
   }
 
   await pres.writeFile({ fileName: OUT });
